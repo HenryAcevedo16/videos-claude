@@ -105,3 +105,18 @@ Lo que vamos aprendiendo al construir.
 - Lección: en las tomas cerradas los personajes tapan el suelo, y lo que se pone ahí no se ve. El detalle que de verdad se nota va ARRIBA (rayos, niebla, lianas) o en las tomas abiertas.
 - Lección: los objetos nuevos pueden tapar lo que la voz nombra (un helecho tapaba el águila): revisar las fotos de cada toma.
 - Grabar cuesta: unos 170 s para 50 s de video. El archivo pesa unos 60 MB; para el móvil se hace una copia comprimida (crf 26, unos 21 MB).
+
+## Final Fantasy X (short v1, aprobado)
+- Primer video de videojuego: Pixel sustituye a Chispa. Habla 2 veces y además dice el CTA antes de la última frase.
+- El encuadre vertical solo ve ~1.070 px de los 3.400 del lugar. Los letreros anchos (FINAL FANTASY X) hay que escribirlos en varias líneas. Las multitudes (estatuas de la plaza) se enseñan con un barrido lateral (`desde: 'izq', mira: 'der', mov: 'deslizar'`).
+- Las caras no deben quedar a la altura de los subtítulos (~66 % de la pantalla). Cuando hay grupos se baja la cámara con `dy` negativo para que las cabezas queden por debajo.
+- Para que un personaje salga delante de otros hay que darle más `y` (se dibujan de arriba abajo). En el CTA, Pixel quedaba detrás del sacerdote hasta que se movió a un hueco.
+- Novedades del motor:
+  - `color` por palabra en las letras;
+  - `glitch` en `anim` (lo usa Pixel);
+  - el efecto `bit8` en musica.py.
+- Las tomas se escriben con el segundo en que TERMINAN (`toma(fin, {...})`), y la duración se calcula sola. Así es más difícil equivocarse con la suma.
+- Lo que quedó flojo:
+  - en "volvía" los ojos del monstruo aún están apagados (se ponen rojos 1 s después);
+  - el brazo de Pixel no apunta al botón (lo hace la flecha).
+- Grabar: unos 59 MB. Para el móvil: `-b:v 3400k`, 25,8 MB.

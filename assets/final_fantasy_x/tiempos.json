@@ -1,0 +1,935 @@
+{
+ "duracion": 58.929,
+ "palabras": [
+  {
+   "palabra": "Durante",
+   "ini": 0.0,
+   "fin": 0.8
+  },
+  {
+   "palabra": "mil",
+   "ini": 0.8,
+   "fin": 1.02
+  },
+  {
+   "palabra": "años,",
+   "ini": 1.02,
+   "fin": 1.3
+  },
+  {
+   "palabra": "un",
+   "ini": 1.38,
+   "fin": 1.48
+  },
+  {
+   "palabra": "mundo",
+   "ini": 1.48,
+   "fin": 1.72
+  },
+  {
+   "palabra": "entero",
+   "ini": 1.72,
+   "fin": 2.06
+  },
+  {
+   "palabra": "le",
+   "ini": 2.06,
+   "fin": 2.22
+  },
+  {
+   "palabra": "rezó",
+   "ini": 2.22,
+   "fin": 2.54
+  },
+  {
+   "palabra": "a",
+   "ini": 2.54,
+   "fin": 2.62
+  },
+  {
+   "palabra": "un",
+   "ini": 2.62,
+   "fin": 2.76
+  },
+  {
+   "palabra": "dios…",
+   "ini": 2.76,
+   "fin": 3.1
+  },
+  {
+   "palabra": "que",
+   "ini": 3.1,
+   "fin": 3.36
+  },
+  {
+   "palabra": "era",
+   "ini": 3.36,
+   "fin": 3.5
+  },
+  {
+   "palabra": "el",
+   "ini": 3.5,
+   "fin": 3.62
+  },
+  {
+   "palabra": "monstruo",
+   "ini": 3.62,
+   "fin": 4.02
+  },
+  {
+   "palabra": "que",
+   "ini": 4.02,
+   "fin": 4.1
+  },
+  {
+   "palabra": "lo",
+   "ini": 4.1,
+   "fin": 4.2
+  },
+  {
+   "palabra": "estaba",
+   "ini": 4.2,
+   "fin": 4.44
+  },
+  {
+   "palabra": "destruyendo.",
+   "ini": 4.44,
+   "fin": 5.14
+  },
+  {
+   "palabra": "Esto",
+   "ini": 5.3,
+   "fin": 5.56
+  },
+  {
+   "palabra": "pasa",
+   "ini": 5.56,
+   "fin": 5.78
+  },
+  {
+   "palabra": "en",
+   "ini": 5.78,
+   "fin": 5.96
+  },
+  {
+   "palabra": "el",
+   "ini": 5.96,
+   "fin": 6.08
+  },
+  {
+   "palabra": "mundo",
+   "ini": 6.08,
+   "fin": 6.26
+  },
+  {
+   "palabra": "de",
+   "ini": 6.26,
+   "fin": 6.46
+  },
+  {
+   "palabra": "Final",
+   "ini": 6.46,
+   "fin": 6.7
+  },
+  {
+   "palabra": "Fantasy",
+   "ini": 6.7,
+   "fin": 6.98
+  },
+  {
+   "palabra": "X.",
+   "ini": 6.98,
+   "fin": 7.36
+  },
+  {
+   "palabra": "Una",
+   "ini": 7.68,
+   "fin": 7.86
+  },
+  {
+   "palabra": "de",
+   "ini": 7.86,
+   "fin": 7.98
+  },
+  {
+   "palabra": "las",
+   "ini": 7.98,
+   "fin": 8.12
+  },
+  {
+   "palabra": "historias",
+   "ini": 8.12,
+   "fin": 8.52
+  },
+  {
+   "palabra": "más",
+   "ini": 8.52,
+   "fin": 8.7
+  },
+  {
+   "palabra": "oscuras",
+   "ini": 8.7,
+   "fin": 9.1
+  },
+  {
+   "palabra": "de",
+   "ini": 9.1,
+   "fin": 9.26
+  },
+  {
+   "palabra": "un",
+   "ini": 9.26,
+   "fin": 9.34
+  },
+  {
+   "palabra": "videojuego.",
+   "ini": 9.34,
+   "fin": 9.88
+  },
+  {
+   "palabra": "Hace",
+   "ini": 10.28,
+   "fin": 10.48
+  },
+  {
+   "palabra": "mil",
+   "ini": 10.48,
+   "fin": 10.7
+  },
+  {
+   "palabra": "años,",
+   "ini": 10.7,
+   "fin": 11.0
+  },
+  {
+   "palabra": "dos",
+   "ini": 11.1,
+   "fin": 11.2
+  },
+  {
+   "palabra": "ciudades",
+   "ini": 11.2,
+   "fin": 11.58
+  },
+  {
+   "palabra": "estaban",
+   "ini": 11.58,
+   "fin": 11.94
+  },
+  {
+   "palabra": "en",
+   "ini": 11.94,
+   "fin": 12.12
+  },
+  {
+   "palabra": "guerra:",
+   "ini": 12.12,
+   "fin": 12.36
+  },
+  {
+   "palabra": "Bevelle,",
+   "ini": 12.64,
+   "fin": 12.94
+  },
+  {
+   "palabra": "con",
+   "ini": 13.12,
+   "fin": 13.22
+  },
+  {
+   "palabra": "sus",
+   "ini": 13.22,
+   "fin": 13.38
+  },
+  {
+   "palabra": "máquinas,",
+   "ini": 13.38,
+   "fin": 13.8
+  },
+  {
+   "palabra": "y",
+   "ini": 14.12,
+   "fin": 14.2
+  },
+  {
+   "palabra": "Zanarkand,",
+   "ini": 14.2,
+   "fin": 14.68
+  },
+  {
+   "palabra": "con",
+   "ini": 14.84,
+   "fin": 14.88
+  },
+  {
+   "palabra": "sus",
+   "ini": 14.88,
+   "fin": 15.02
+  },
+  {
+   "palabra": "invocadores.",
+   "ini": 15.02,
+   "fin": 15.56
+  },
+  {
+   "palabra": "Y",
+   "ini": 15.9,
+   "fin": 16.0
+  },
+  {
+   "palabra": "Zanarkand",
+   "ini": 16.0,
+   "fin": 16.5
+  },
+  {
+   "palabra": "iba",
+   "ini": 16.5,
+   "fin": 16.62
+  },
+  {
+   "palabra": "perdiendo.",
+   "ini": 16.62,
+   "fin": 17.14
+  },
+  {
+   "palabra": "Muy",
+   "ini": 17.46,
+   "fin": 17.58
+  },
+  {
+   "palabra": "rápido.",
+   "ini": 17.58,
+   "fin": 17.9
+  },
+  {
+   "palabra": "¿Y",
+   "ini": 18.5,
+   "fin": 18.74
+  },
+  {
+   "palabra": "no",
+   "ini": 18.74,
+   "fin": 18.86
+  },
+  {
+   "palabra": "podían",
+   "ini": 18.86,
+   "fin": 19.16
+  },
+  {
+   "palabra": "darle",
+   "ini": 19.16,
+   "fin": 19.44
+  },
+  {
+   "palabra": "a",
+   "ini": 19.44,
+   "fin": 19.58
+  },
+  {
+   "palabra": "reiniciar?",
+   "ini": 19.58,
+   "fin": 20.16
+  },
+  {
+   "palabra": "Su",
+   "ini": 20.88,
+   "fin": 21.1
+  },
+  {
+   "palabra": "líder,",
+   "ini": 21.1,
+   "fin": 21.32
+  },
+  {
+   "palabra": "Yu",
+   "ini": 21.42,
+   "fin": 21.54
+  },
+  {
+   "palabra": "Yevon,",
+   "ini": 21.54,
+   "fin": 21.9
+  },
+  {
+   "palabra": "hizo",
+   "ini": 22.0,
+   "fin": 22.14
+  },
+  {
+   "palabra": "algo",
+   "ini": 22.14,
+   "fin": 22.36
+  },
+  {
+   "palabra": "mucho",
+   "ini": 22.36,
+   "fin": 22.6
+  },
+  {
+   "palabra": "peor.",
+   "ini": 22.6,
+   "fin": 22.96
+  },
+  {
+   "palabra": "Convirtió",
+   "ini": 23.12,
+   "fin": 23.56
+  },
+  {
+   "palabra": "a",
+   "ini": 23.56,
+   "fin": 23.62
+  },
+  {
+   "palabra": "los",
+   "ini": 23.62,
+   "fin": 23.7
+  },
+  {
+   "palabra": "supervivientes",
+   "ini": 23.7,
+   "fin": 24.28
+  },
+  {
+   "palabra": "en",
+   "ini": 24.28,
+   "fin": 24.48
+  },
+  {
+   "palabra": "piedra",
+   "ini": 24.48,
+   "fin": 24.74
+  },
+  {
+   "palabra": "viva",
+   "ini": 24.74,
+   "fin": 25.02
+  },
+  {
+   "palabra": "y",
+   "ini": 25.02,
+   "fin": 25.12
+  },
+  {
+   "palabra": "los",
+   "ini": 25.12,
+   "fin": 25.24
+  },
+  {
+   "palabra": "obligó",
+   "ini": 25.24,
+   "fin": 25.58
+  },
+  {
+   "palabra": "a",
+   "ini": 25.58,
+   "fin": 25.64
+  },
+  {
+   "palabra": "soñar",
+   "ini": 25.64,
+   "fin": 25.96
+  },
+  {
+   "palabra": "su",
+   "ini": 25.96,
+   "fin": 26.14
+  },
+  {
+   "palabra": "ciudad",
+   "ini": 26.14,
+   "fin": 26.44
+  },
+  {
+   "palabra": "para",
+   "ini": 26.44,
+   "fin": 26.62
+  },
+  {
+   "palabra": "siempre.",
+   "ini": 26.62,
+   "fin": 27.0
+  },
+  {
+   "palabra": "Y",
+   "ini": 27.24,
+   "fin": 27.34
+  },
+  {
+   "palabra": "para",
+   "ini": 27.34,
+   "fin": 27.46
+  },
+  {
+   "palabra": "protegerla,",
+   "ini": 27.46,
+   "fin": 28.06
+  },
+  {
+   "palabra": "creó",
+   "ini": 28.2,
+   "fin": 28.32
+  },
+  {
+   "palabra": "una",
+   "ini": 28.32,
+   "fin": 28.44
+  },
+  {
+   "palabra": "armadura",
+   "ini": 28.44,
+   "fin": 28.76
+  },
+  {
+   "palabra": "gigante:",
+   "ini": 28.76,
+   "fin": 29.26
+  },
+  {
+   "palabra": "Sinh.",
+   "ini": 29.26,
+   "fin": 29.68
+  },
+  {
+   "palabra": "Pero",
+   "ini": 29.68,
+   "fin": 29.98
+  },
+  {
+   "palabra": "Yu",
+   "ini": 29.98,
+   "fin": 30.12
+  },
+  {
+   "palabra": "Yevon",
+   "ini": 30.12,
+   "fin": 30.4
+  },
+  {
+   "palabra": "se",
+   "ini": 30.4,
+   "fin": 30.56
+  },
+  {
+   "palabra": "perdió",
+   "ini": 30.56,
+   "fin": 30.86
+  },
+  {
+   "palabra": "dentro",
+   "ini": 30.86,
+   "fin": 31.06
+  },
+  {
+   "palabra": "de",
+   "ini": 31.06,
+   "fin": 31.28
+  },
+  {
+   "palabra": "ella.",
+   "ini": 31.28,
+   "fin": 31.48
+  },
+  {
+   "palabra": "Ya",
+   "ini": 31.68,
+   "fin": 31.76
+  },
+  {
+   "palabra": "no",
+   "ini": 31.76,
+   "fin": 31.88
+  },
+  {
+   "palabra": "pensaba.",
+   "ini": 31.88,
+   "fin": 32.3
+  },
+  {
+   "palabra": "Solo",
+   "ini": 32.54,
+   "fin": 32.72
+  },
+  {
+   "palabra": "destruía.",
+   "ini": 32.72,
+   "fin": 33.28
+  },
+  {
+   "palabra": "Y",
+   "ini": 33.68,
+   "fin": 33.78
+  },
+  {
+   "palabra": "mientras",
+   "ini": 33.78,
+   "fin": 34.02
+  },
+  {
+   "palabra": "Sinh",
+   "ini": 34.02,
+   "fin": 34.2
+  },
+  {
+   "palabra": "arrasaba",
+   "ini": 34.2,
+   "fin": 34.6
+  },
+  {
+   "palabra": "el",
+   "ini": 34.6,
+   "fin": 34.72
+  },
+  {
+   "palabra": "mundo,",
+   "ini": 34.72,
+   "fin": 34.9
+  },
+  {
+   "palabra": "nació",
+   "ini": 35.06,
+   "fin": 35.24
+  },
+  {
+   "palabra": "una",
+   "ini": 35.24,
+   "fin": 35.42
+  },
+  {
+   "palabra": "religión",
+   "ini": 35.42,
+   "fin": 35.8
+  },
+  {
+   "palabra": "con",
+   "ini": 35.8,
+   "fin": 35.98
+  },
+  {
+   "palabra": "su",
+   "ini": 35.98,
+   "fin": 36.12
+  },
+  {
+   "palabra": "nombre:",
+   "ini": 36.12,
+   "fin": 36.36
+  },
+  {
+   "palabra": "Yevon.",
+   "ini": 36.36,
+   "fin": 36.84
+  },
+  {
+   "palabra": "Decía",
+   "ini": 36.96,
+   "fin": 37.28
+  },
+  {
+   "palabra": "que",
+   "ini": 37.28,
+   "fin": 37.42
+  },
+  {
+   "palabra": "Sinh",
+   "ini": 37.42,
+   "fin": 37.62
+  },
+  {
+   "palabra": "era",
+   "ini": 37.62,
+   "fin": 37.76
+  },
+  {
+   "palabra": "un",
+   "ini": 37.76,
+   "fin": 37.88
+  },
+  {
+   "palabra": "castigo",
+   "ini": 37.88,
+   "fin": 38.24
+  },
+  {
+   "palabra": "por",
+   "ini": 38.24,
+   "fin": 38.42
+  },
+  {
+   "palabra": "los",
+   "ini": 38.42,
+   "fin": 38.56
+  },
+  {
+   "palabra": "pecados",
+   "ini": 38.56,
+   "fin": 38.96
+  },
+  {
+   "palabra": "de",
+   "ini": 38.96,
+   "fin": 39.08
+  },
+  {
+   "palabra": "la",
+   "ini": 39.08,
+   "fin": 39.18
+  },
+  {
+   "palabra": "gente.",
+   "ini": 39.18,
+   "fin": 39.44
+  },
+  {
+   "palabra": "¿Y",
+   "ini": 39.86,
+   "fin": 40.3
+  },
+  {
+   "palabra": "nadie",
+   "ini": 40.3,
+   "fin": 40.48
+  },
+  {
+   "palabra": "se",
+   "ini": 40.48,
+   "fin": 40.66
+  },
+  {
+   "palabra": "pasó",
+   "ini": 40.66,
+   "fin": 40.86
+  },
+  {
+   "palabra": "al",
+   "ini": 40.86,
+   "fin": 41.04
+  },
+  {
+   "palabra": "jefe",
+   "ini": 41.04,
+   "fin": 41.22
+  },
+  {
+   "palabra": "final?",
+   "ini": 41.22,
+   "fin": 41.54
+  },
+  {
+   "palabra": "Sí:",
+   "ini": 42.26,
+   "fin": 42.56
+  },
+  {
+   "palabra": "los",
+   "ini": 42.78,
+   "fin": 42.86
+  },
+  {
+   "palabra": "invocadores.",
+   "ini": 42.86,
+   "fin": 43.54
+  },
+  {
+   "palabra": "Viajaban",
+   "ini": 43.96,
+   "fin": 44.3
+  },
+  {
+   "palabra": "por",
+   "ini": 44.3,
+   "fin": 44.48
+  },
+  {
+   "palabra": "todo",
+   "ini": 44.48,
+   "fin": 44.68
+  },
+  {
+   "palabra": "el",
+   "ini": 44.68,
+   "fin": 44.88
+  },
+  {
+   "palabra": "mundo,",
+   "ini": 44.88,
+   "fin": 45.1
+  },
+  {
+   "palabra": "sacrificaban",
+   "ini": 45.48,
+   "fin": 45.92
+  },
+  {
+   "palabra": "su",
+   "ini": 45.92,
+   "fin": 46.1
+  },
+  {
+   "palabra": "vida",
+   "ini": 46.1,
+   "fin": 46.34
+  },
+  {
+   "palabra": "y",
+   "ini": 46.34,
+   "fin": 46.52
+  },
+  {
+   "palabra": "lo",
+   "ini": 46.52,
+   "fin": 46.66
+  },
+  {
+   "palabra": "derrotaban.",
+   "ini": 46.66,
+   "fin": 46.88
+  },
+  {
+   "palabra": "Pero",
+   "ini": 47.4,
+   "fin": 47.56
+  },
+  {
+   "palabra": "Sinh",
+   "ini": 47.56,
+   "fin": 47.76
+  },
+  {
+   "palabra": "siempre",
+   "ini": 47.76,
+   "fin": 48.16
+  },
+  {
+   "palabra": "volvía.",
+   "ini": 48.16,
+   "fin": 48.68
+  },
+  {
+   "palabra": "Porque",
+   "ini": 48.92,
+   "fin": 49.12
+  },
+  {
+   "palabra": "Yu",
+   "ini": 49.12,
+   "fin": 49.36
+  },
+  {
+   "palabra": "Yevon",
+   "ini": 49.36,
+   "fin": 49.76
+  },
+  {
+   "palabra": "se",
+   "ini": 49.76,
+   "fin": 49.9
+  },
+  {
+   "palabra": "metía",
+   "ini": 49.9,
+   "fin": 50.22
+  },
+  {
+   "palabra": "dentro",
+   "ini": 50.22,
+   "fin": 50.44
+  },
+  {
+   "palabra": "del",
+   "ini": 50.44,
+   "fin": 50.72
+  },
+  {
+   "palabra": "arma",
+   "ini": 50.72,
+   "fin": 50.92
+  },
+  {
+   "palabra": "que",
+   "ini": 50.92,
+   "fin": 51.1
+  },
+  {
+   "palabra": "lo",
+   "ini": 51.1,
+   "fin": 51.22
+  },
+  {
+   "palabra": "había",
+   "ini": 51.22,
+   "fin": 51.42
+  },
+  {
+   "palabra": "vencido.",
+   "ini": 51.42,
+   "fin": 51.88
+  },
+  {
+   "palabra": "Síguenos",
+   "ini": 52.56,
+   "fin": 53.0
+  },
+  {
+   "palabra": "para",
+   "ini": 53.0,
+   "fin": 53.24
+  },
+  {
+   "palabra": "más",
+   "ini": 53.24,
+   "fin": 53.42
+  },
+  {
+   "palabra": "historias",
+   "ini": 53.42,
+   "fin": 53.9
+  },
+  {
+   "palabra": "oscuras",
+   "ini": 53.9,
+   "fin": 54.32
+  },
+  {
+   "palabra": "de",
+   "ini": 54.32,
+   "fin": 54.48
+  },
+  {
+   "palabra": "videojuegos.",
+   "ini": 54.48,
+   "fin": 55.16
+  },
+  {
+   "palabra": "Mil",
+   "ini": 55.72,
+   "fin": 55.98
+  },
+  {
+   "palabra": "años",
+   "ini": 55.98,
+   "fin": 56.18
+  },
+  {
+   "palabra": "de",
+   "ini": 56.18,
+   "fin": 56.36
+  },
+  {
+   "palabra": "oraciones…",
+   "ini": 56.36,
+   "fin": 56.74
+  },
+  {
+   "palabra": "al",
+   "ini": 56.74,
+   "fin": 57.0
+  },
+  {
+   "palabra": "monstruo.",
+   "ini": 57.0,
+   "fin": 57.6
+  }
+ ]
+}

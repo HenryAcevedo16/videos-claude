@@ -51,7 +51,7 @@ function dibujarPersonaje(p, t) {
   const salto = a.salto ?? (caminando ? Math.abs(Math.sin(t * Math.PI * 4)) * 14 : 0);
   const inclinar = a.inclinar ?? (caminando ? 3 * m : 0);
   const paso = a.paso ?? (caminando ? Math.sin(t * Math.PI * 4) : 0);
-  const svg = d.dibujar({ t: t + (p.fase ?? 0), cara, pose, hablando: habla, inclinar, salto, paso, sombras: p.sombras,
+  const svg = d.dibujar({ t: t + (p.fase ?? 0), cara, pose, hablando: habla, inclinar, salto, paso, sombras: p.sombras, glitch: a.glitch ?? 0,
     mirada: p.mirada ?? 0, giroCabeza: a.giroCabeza ?? tramo(p.cabeza ?? [{ desde: 0, a: 0 }], t).a });
   const sombra = `<ellipse cx="${x}" cy="${y + 4}" rx="${120 * e}" ry="${20 * e}" fill="#000" opacity="${Math.max(0.05, 0.22 - salto * 0.006)}"/>`;
   return sombra + `<g transform="translate(${r1(x)} ${r1(y)}) scale(${m * e} ${e}) translate(${-d.pie.x} ${-d.pie.y})">${svg}</g>`;

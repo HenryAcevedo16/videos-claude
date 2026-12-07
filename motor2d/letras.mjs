@@ -43,7 +43,7 @@ export function capaLetras(grupos, t, formato, W, H) {
     const cx = x + anchos[i] / 2;
     const u = frena(clamp((t - p.t) / 0.16, 0, 1));
     const esc = (p.clave ? 1.45 : 1.18) + ((1) - (p.clave ? 1.45 : 1.18)) * u;
-    const color = p.clave ? '#ff3b30' : '#ffffff';
+    const color = p.color ?? (p.clave ? '#ff3b30' : '#ffffff');
     const texto = p.w.toUpperCase().replace(/&/g, '&amp;').replace(/</g, '&lt;');
     const base = `x="${cx}" y="${y}" text-anchor="middle" font-family="${FUENTE}" font-weight="900" font-size="${tam[i]}"`;
     s += `<g transform="translate(${cx} ${y - tam[i] * 0.35}) scale(${esc}) translate(${-cx} ${-(y - tam[i] * 0.35)})">

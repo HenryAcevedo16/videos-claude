@@ -34,6 +34,8 @@ y lo que el dueño del canal aprobó o pidió cambiar. Lo aprobado como **nivel 
 1. **Duración:** short **45–60 s** (máximo 95 s). Vertical 9:16.
 2. **Primera frase = gancho:** una escena o un hecho raro, **sin presentación** ("¡Varo, devuélveme mis legiones!"). Nada de "hola", "hoy les cuento".
 3. **Un protagonista** que "vive" la historia, y **Chispa** (personaje de la casa) que comenta 1–2 veces con una pregunta corta ("¿Qué pasó?", "¿Qué podría salir mal?").
+   - **En los videos de videojuegos, Chispa no sale: la sustituye PIXEL** (ficha en la regla 5.11). En los de historia sigue Chispa.
+   - Pixel: **1–2 intervenciones**, frases de **8 palabras como máximo**, lenguaje gamer natural (jefe final, reiniciar, partida, nerfeo, lag, speedrun). **Nunca explica la historia:** solo pregunta o reacciona, y el narrador responde. Curioso y bromista, nunca cruel. Aparte de esas 1–2, Pixel puede decir **el CTA** ("Síguenos para más…") justo antes de la última frase del narrador: delante de un lugar del video, señalando el botón de suscribirse sin taparlo, con el letrero SÍGUENOS en cian (aprobado en Final Fantasy X).
 4. **Un chiste o sorpresa cada 5–10 s.** Un contador o reloj que avanza (años, días, soldados) si la historia lo permite.
 5. **Final con remate fuerte** en la última frase. Si se puede, que **enlace con el principio** (bucle). Sin "mira mi otro video".
 6. **Verdad:**
@@ -50,7 +52,7 @@ y lo que el dueño del canal aprobó o pidió cambiar. Lo aprobado como **nivel 
 
 ## 3. Voz (audio hablado)
 1. **Narrador:** voz Fish Audio **"Esqueleto voz"**, id `a335d470fff248e8890dce6550a2874b`.
-2. **Voz de personaje** (un grito, una frase): otra voz de Fish. Por ejemplo, Anthony Mora `53042fcee6b84e138e72db017d9e50a6` para Augusto. Para gritar, el texto empieza con `(shouting)`. Chispa usa la voz del narrador.
+2. **Voz de personaje** (un grito, una frase): otra voz de Fish. Por ejemplo, Anthony Mora `53042fcee6b84e138e72db017d9e50a6` para Augusto. Para gritar, el texto empieza con `(shouting)`. Chispa usa la voz del narrador. **Pixel** usa la voz del narrador **más aguda y con un efecto digital ligero** (ffmpeg: subir el tono ~4 semitonos con `asetrate`+`atempo` sin cambiar la velocidad, y un `acrusher` suave), para que se distinga claramente del narrador.
 3. Comando: `python -I herramientas/voz_fish.py <id> <texto_tts.txt> <salida.mp3>`.
    - La clave se lee de la variable `FISH_API_KEY`.
    - **Nunca se escribe la clave en un archivo.**
@@ -81,6 +83,7 @@ y lo que el dueño del canal aprobó o pidió cambiar. Lo aprobado como **nivel 
    | caída o vuelo | `vuelo` |
    | explosión | `explosion` |
    | subir escaleras | `pasos` |
+   | Pixel aparece o desaparece | `bit8` (sonido corto de 8 bits) |
 7. Los efectos van en `cfg.efectos` de la escena: `{ tipo, t, dura?, vol? }`.
 
 ## 5. Personajes
@@ -108,6 +111,13 @@ y lo que el dueño del canal aprobó o pidió cambiar. Lo aprobado como **nivel 
     - se dibuja en `motor2d/personajes/<grupo>.mjs`;
     - se revisa con `node herramientas/ver_personajes2d.mjs salida.png modulo.mjs:export ... --combos cara/pose,...`;
     - se comprueba que la **boca se vea** (barbas y cascos no la tapan) y que los accesorios **toquen** la cabeza (nada flotando).
+11. **PIXEL** (`motor2d/personajes/pixel.mjs`), el personaje de la casa en los **videos de videojuegos**:
+    - **cabeza redonda blanca como los demás personajes** (radio 95) y un **cuerpecito cuadrado hecho de píxeles**; **flota** (no tiene piernas, sombra en el suelo);
+    - dos **ojos grandes de píxel**, **antena corta** con punta morada y **bracitos finos**;
+    - colores **cian y morado**, borde negro grueso y un **brillo suave** alrededor; mismo estilo plano y textura del canal;
+    - **diseño propio:** no se parece a ningún personaje conocido de videojuegos;
+    - **entra y sale con glitch** corto (parpadeo y franjas de píxeles desplazadas: estado `glitch` 0→1) y el sonido `bit8`;
+    - caras: `normal, feliz, sorpresa, pensando, susto, malvado`; poses: `normal, arriba, senala, encoge, pensar`.
 
 ## 6. Lugares (escenarios)
 1. **Tamaño:** escenario **ancho de 3400 × 1920** unidades, para recortar en vertical y en horizontal.
@@ -178,7 +188,8 @@ y lo que el dueño del canal aprobó o pidió cambiar. Lo aprobado como **nivel 
 ## 9. Letras (subtítulos)
 1. Salen solas de los tiempos de la voz (`letras.mjs`): **1–3 palabras por grupo**, **MAYÚSCULAS blancas** con borde negro y centradas un poco abajo (66 % de la altura en vertical).
 2. **Palabra clave en rojo** (`#ff3b30`), más grande y con un "pop". Se elige 1 por frase (`CLAVES`): nombres, números, la palabra del chiste.
-3. Si un grupo no cabe a lo ancho, se encoge solo. **Ninguna letra se corta ni se tapa con un letrero.**
+3. **Las frases de Pixel van en cian** (`#2fd6ea`) en lugar de blanco, para que se sepa quién habla. En el código: cada palabra puede llevar `color` (ver `escenas2d/final_fantasy_x.mjs`).
+4. Si un grupo no cabe a lo ancho, se encoge solo. **Ninguna letra se corta ni se tapa con un letrero.**
 
 ## 10. Chistes y letreros de pantalla (`encima`)
 1. **Mínimo 3 por short**, estilo videojuego:

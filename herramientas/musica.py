@@ -169,7 +169,16 @@ def espadas(dura=1.6):  # choques de metal
     return out
 
 
-EFECTOS = {'lluvia': lluvia, 'trueno': trueno, 'espadas': espadas, 'corte': corte, 'explosion': explosion, 'vuelo': vuelo, 'campana': campana, 'portazo': portazo, 'toldo': toldo, 'golpe': golpe, 'pasos': pasos}
+def bit8(dura=0.5):  # Pixel entra o sale: escala rápida de ondas cuadradas (sonido de consola antigua)
+    n = int(dura * SR); out = np.zeros(n); paso = 0.05
+    for k, m in enumerate([72, 76, 79, 84, 88, 91, 96, 100][:max(2, int(dura / paso))]):
+        j = int(k * paso * SR); L = int(0.07 * SR); t = np.arange(L) / SR
+        onda = np.sign(np.sin(2 * np.pi * nota(m) * t)) * np.exp(-t * 18)
+        out[j:j + L] += onda[:max(0, min(L, n - j))] * 0.35 if j + L <= n else 0
+    return out
+
+
+EFECTOS = {'bit8': bit8, 'lluvia': lluvia, 'trueno': trueno, 'espadas': espadas, 'corte': corte, 'explosion': explosion, 'vuelo': vuelo, 'campana': campana, 'portazo': portazo, 'toldo': toldo, 'golpe': golpe, 'pasos': pasos}
 
 
 def mascara(n, tramos):  # 1 normal, 0 en los tramos, con bordes suaves de 0.15 s
