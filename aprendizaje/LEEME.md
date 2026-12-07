@@ -120,3 +120,15 @@ Lo que vamos aprendiendo al construir.
   - en "volvía" los ojos del monstruo aún están apagados (se ponen rojos 1 s después);
   - el brazo de Pixel no apunta al botón (lo hace la flecha).
 - Grabar: unos 59 MB. Para el móvil: `-b:v 3400k`, 25,8 MB.
+
+## Scorpion (short v1, aprobado)
+- Segundo video de videojuego. Todo de diseño propio: `personajes/scorpion.mjs` (ninjas con capucha y máscara que tapan la boca; el espectro con ojos blancos y llamas; vista de espaldas con `espalda: true`; siluetas negras para el gancho) y `lugares/scorpion.mjs` (duelo fuego/hielo, cartel, recreativa, casa japonesa normal/ruinas/en llamas, bambú helado, portal de fuego, arena, guarida verde).
+- Un mismo lugar puede usarse con varios nombres (`sombrasA`, `sombrasB`…): así cada toma tiene solo sus personajes y no aparecen los de otra escena.
+- **`textLength` no funciona al grabar** (el programa que convierte el SVG en imagen lo ignora): los letreros anchos se ajustan bajando el tamaño de letra. MORTAL KOMBAT cupo con letra 178.
+- Dos personajes juntos en vertical: a más de ~600 unidades de distancia se cortan por los lados. Se acercan antes de grabar.
+- Las caras caían a la altura de los subtítulos en tomas abiertas: se arregla con `dy` positivo (la cámara mira más abajo y los personajes suben).
+- Voz: dos partes cortaban la última palabra (−15 dB al final); se regeneraron hasta bajar de −40 dB. Whisper juntó la primera frase en 0,4 s: se repartió a mano.
+- `herramientas/hoja_fotos.mjs` junta las fotos de todas las tomas en una o dos hojas para revisarlas de un vistazo.
+- Medidas: 57,6 s · 19,8 cortes/min · 28,2 cambios/min (algo bajo) · toma más larga 4,8 s · brillo 99,5 (un poco oscuro: casi todo pasa de noche o en sombras).
+- Lo que quedó flojo: Scorpion aparece de golpe en el portal (no camina); MISIÓN COMPLETADA al romperse mezcla los trozos de las dos líneas; el subtítulo pisa un poco las espadas del cartel.
+- Grabar: 205 s para 57,6 s de video; 50 MB. Móvil con `-b:v 3400k`: 25,4 MB.

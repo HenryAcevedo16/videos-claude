@@ -1,0 +1,845 @@
+{
+ "duracion": 56.629,
+ "palabras": [
+  {
+   "palabra": "Scorpion",
+   "ini": 0.16,
+   "fin": 0.54
+  },
+  {
+   "palabra": "pasó",
+   "ini": 0.54,
+   "fin": 0.8
+  },
+  {
+   "palabra": "años",
+   "ini": 0.8,
+   "fin": 1.05
+  },
+  {
+   "palabra": "odiando",
+   "ini": 1.05,
+   "fin": 1.43
+  },
+  {
+   "palabra": "al",
+   "ini": 1.43,
+   "fin": 1.56
+  },
+  {
+   "palabra": "hombre",
+   "ini": 1.56,
+   "fin": 1.81
+  },
+  {
+   "palabra": "equivocado.",
+   "ini": 1.81,
+   "fin": 2.45
+  },
+  {
+   "palabra": "Esta",
+   "ini": 2.52,
+   "fin": 2.58
+  },
+  {
+   "palabra": "es",
+   "ini": 2.58,
+   "fin": 3.06
+  },
+  {
+   "palabra": "la",
+   "ini": 3.06,
+   "fin": 3.16
+  },
+  {
+   "palabra": "historia",
+   "ini": 3.16,
+   "fin": 3.46
+  },
+  {
+   "palabra": "de",
+   "ini": 3.46,
+   "fin": 3.68
+  },
+  {
+   "palabra": "uno",
+   "ini": 3.68,
+   "fin": 3.84
+  },
+  {
+   "palabra": "de",
+   "ini": 3.84,
+   "fin": 3.98
+  },
+  {
+   "palabra": "los",
+   "ini": 3.98,
+   "fin": 4.1
+  },
+  {
+   "palabra": "personajes",
+   "ini": 4.1,
+   "fin": 4.56
+  },
+  {
+   "palabra": "más",
+   "ini": 4.56,
+   "fin": 4.86
+  },
+  {
+   "palabra": "famosos",
+   "ini": 4.86,
+   "fin": 5.3
+  },
+  {
+   "palabra": "de",
+   "ini": 5.3,
+   "fin": 5.48
+  },
+  {
+   "palabra": "Mortal",
+   "ini": 5.48,
+   "fin": 5.7
+  },
+  {
+   "palabra": "Kombat,",
+   "ini": 5.7,
+   "fin": 6.16
+  },
+  {
+   "palabra": "el",
+   "ini": 6.36,
+   "fin": 6.46
+  },
+  {
+   "palabra": "videojuego",
+   "ini": 6.46,
+   "fin": 7.04
+  },
+  {
+   "palabra": "de",
+   "ini": 7.04,
+   "fin": 7.2
+  },
+  {
+   "palabra": "peleas.",
+   "ini": 7.2,
+   "fin": 7.66
+  },
+  {
+   "palabra": "Su",
+   "ini": 7.86,
+   "fin": 7.94
+  },
+  {
+   "palabra": "nombre",
+   "ini": 7.94,
+   "fin": 8.18
+  },
+  {
+   "palabra": "real",
+   "ini": 8.18,
+   "fin": 8.56
+  },
+  {
+   "palabra": "era",
+   "ini": 8.56,
+   "fin": 8.74
+  },
+  {
+   "palabra": "Hanzo",
+   "ini": 8.74,
+   "fin": 9.16
+  },
+  {
+   "palabra": "Hasashi,",
+   "ini": 9.16,
+   "fin": 9.7
+  },
+  {
+   "palabra": "ninja",
+   "ini": 9.88,
+   "fin": 10.16
+  },
+  {
+   "palabra": "del",
+   "ini": 10.16,
+   "fin": 10.4
+  },
+  {
+   "palabra": "clan",
+   "ini": 10.4,
+   "fin": 10.64
+  },
+  {
+   "palabra": "Shirai",
+   "ini": 10.64,
+   "fin": 11.08
+  },
+  {
+   "palabra": "Ryu.",
+   "ini": 11.08,
+   "fin": 11.46
+  },
+  {
+   "palabra": "Tenía",
+   "ini": 11.6,
+   "fin": 11.88
+  },
+  {
+   "palabra": "esposa",
+   "ini": 11.88,
+   "fin": 12.28
+  },
+  {
+   "palabra": "y",
+   "ini": 12.28,
+   "fin": 12.44
+  },
+  {
+   "palabra": "un",
+   "ini": 12.44,
+   "fin": 12.52
+  },
+  {
+   "palabra": "hijo",
+   "ini": 12.52,
+   "fin": 12.68
+  },
+  {
+   "palabra": "pequeño.",
+   "ini": 12.68,
+   "fin": 13.02
+  },
+  {
+   "palabra": "Un",
+   "ini": 13.6,
+   "fin": 13.76
+  },
+  {
+   "palabra": "día,",
+   "ini": 13.76,
+   "fin": 13.98
+  },
+  {
+   "palabra": "un",
+   "ini": 14.12,
+   "fin": 14.22
+  },
+  {
+   "palabra": "guerrero",
+   "ini": 14.22,
+   "fin": 14.56
+  },
+  {
+   "palabra": "del",
+   "ini": 14.56,
+   "fin": 14.7
+  },
+  {
+   "palabra": "clan",
+   "ini": 14.7,
+   "fin": 14.94
+  },
+  {
+   "palabra": "rival",
+   "ini": 14.94,
+   "fin": 15.18
+  },
+  {
+   "palabra": "lo",
+   "ini": 15.18,
+   "fin": 15.44
+  },
+  {
+   "palabra": "mató:",
+   "ini": 15.44,
+   "fin": 15.8
+  },
+  {
+   "palabra": "Sub-Zero.",
+   "ini": 16.02,
+   "fin": 16.62
+  },
+  {
+   "palabra": "¿Game",
+   "ini": 17.12,
+   "fin": 17.48
+  },
+  {
+   "palabra": "over",
+   "ini": 17.48,
+   "fin": 17.7
+  },
+  {
+   "palabra": "para",
+   "ini": 17.7,
+   "fin": 18.02
+  },
+  {
+   "palabra": "Hanzo?",
+   "ini": 18.02,
+   "fin": 18.5
+  },
+  {
+   "palabra": "No.",
+   "ini": 19.04,
+   "fin": 19.38
+  },
+  {
+   "palabra": "Hanzo",
+   "ini": 19.66,
+   "fin": 19.94
+  },
+  {
+   "palabra": "volvió",
+   "ini": 19.94,
+   "fin": 20.28
+  },
+  {
+   "palabra": "del",
+   "ini": 20.28,
+   "fin": 20.42
+  },
+  {
+   "palabra": "infierno",
+   "ini": 20.42,
+   "fin": 20.86
+  },
+  {
+   "palabra": "convertido",
+   "ini": 20.86,
+   "fin": 21.46
+  },
+  {
+   "palabra": "en",
+   "ini": 21.46,
+   "fin": 21.6
+  },
+  {
+   "palabra": "un",
+   "ini": 21.6,
+   "fin": 21.68
+  },
+  {
+   "palabra": "espectro",
+   "ini": 21.68,
+   "fin": 22.18
+  },
+  {
+   "palabra": "lleno",
+   "ini": 22.18,
+   "fin": 22.5
+  },
+  {
+   "palabra": "de",
+   "ini": 22.5,
+   "fin": 22.62
+  },
+  {
+   "palabra": "rabia.",
+   "ini": 22.62,
+   "fin": 23.04
+  },
+  {
+   "palabra": "Scorpion.",
+   "ini": 23.3,
+   "fin": 23.78
+  },
+  {
+   "palabra": "Cuando",
+   "ini": 24.0,
+   "fin": 24.04
+  },
+  {
+   "palabra": "llegó",
+   "ini": 24.04,
+   "fin": 24.3
+  },
+  {
+   "palabra": "a",
+   "ini": 24.3,
+   "fin": 24.46
+  },
+  {
+   "palabra": "casa,",
+   "ini": 24.46,
+   "fin": 24.66
+  },
+  {
+   "palabra": "encontró",
+   "ini": 24.82,
+   "fin": 25.12
+  },
+  {
+   "palabra": "a",
+   "ini": 25.12,
+   "fin": 25.2
+  },
+  {
+   "palabra": "su",
+   "ini": 25.2,
+   "fin": 25.3
+  },
+  {
+   "palabra": "clan",
+   "ini": 25.3,
+   "fin": 25.54
+  },
+  {
+   "palabra": "exterminado.",
+   "ini": 25.54,
+   "fin": 26.24
+  },
+  {
+   "palabra": "Su",
+   "ini": 26.42,
+   "fin": 26.52
+  },
+  {
+   "palabra": "esposa.",
+   "ini": 26.52,
+   "fin": 26.98
+  },
+  {
+   "palabra": "Su",
+   "ini": 27.22,
+   "fin": 27.36
+  },
+  {
+   "palabra": "hijo.",
+   "ini": 27.36,
+   "fin": 27.62
+  },
+  {
+   "palabra": "Todos",
+   "ini": 27.92,
+   "fin": 28.04
+  },
+  {
+   "palabra": "muertos.",
+   "ini": 28.04,
+   "fin": 28.5
+  },
+  {
+   "palabra": "Así",
+   "ini": 28.76,
+   "fin": 28.94
+  },
+  {
+   "palabra": "que",
+   "ini": 28.94,
+   "fin": 29.1
+  },
+  {
+   "palabra": "juró",
+   "ini": 29.1,
+   "fin": 29.38
+  },
+  {
+   "palabra": "venganza.",
+   "ini": 29.38,
+   "fin": 29.96
+  },
+  {
+   "palabra": "En",
+   "ini": 29.96,
+   "fin": 30.26
+  },
+  {
+   "palabra": "el",
+   "ini": 30.26,
+   "fin": 30.36
+  },
+  {
+   "palabra": "torneo",
+   "ini": 30.36,
+   "fin": 30.7
+  },
+  {
+   "palabra": "de",
+   "ini": 30.7,
+   "fin": 30.86
+  },
+  {
+   "palabra": "Mortal",
+   "ini": 30.86,
+   "fin": 31.1
+  },
+  {
+   "palabra": "Kombat",
+   "ini": 31.1,
+   "fin": 31.52
+  },
+  {
+   "palabra": "encontró",
+   "ini": 31.52,
+   "fin": 32.02
+  },
+  {
+   "palabra": "a",
+   "ini": 32.02,
+   "fin": 32.14
+  },
+  {
+   "palabra": "Sub-Zero.",
+   "ini": 32.14,
+   "fin": 32.62
+  },
+  {
+   "palabra": "Y",
+   "ini": 32.62,
+   "fin": 32.84
+  },
+  {
+   "palabra": "lo",
+   "ini": 32.84,
+   "fin": 33.0
+  },
+  {
+   "palabra": "mató.",
+   "ini": 33.0,
+   "fin": 33.36
+  },
+  {
+   "palabra": "¿Venganza",
+   "ini": 33.9,
+   "fin": 34.38
+  },
+  {
+   "palabra": "completada,",
+   "ini": 34.38,
+   "fin": 34.86
+  },
+  {
+   "palabra": "entonces?",
+   "ini": 34.86,
+   "fin": 35.2
+  },
+  {
+   "palabra": "No.",
+   "ini": 36.06,
+   "fin": 36.46
+  },
+  {
+   "palabra": "Sub-Zero",
+   "ini": 36.74,
+   "fin": 37.14
+  },
+  {
+   "palabra": "nunca",
+   "ini": 37.14,
+   "fin": 37.34
+  },
+  {
+   "palabra": "tocó",
+   "ini": 37.34,
+   "fin": 37.7
+  },
+  {
+   "palabra": "a",
+   "ini": 37.7,
+   "fin": 37.76
+  },
+  {
+   "palabra": "su",
+   "ini": 37.76,
+   "fin": 37.86
+  },
+  {
+   "palabra": "familia.",
+   "ini": 37.86,
+   "fin": 38.26
+  },
+  {
+   "palabra": "Fue",
+   "ini": 38.54,
+   "fin": 38.62
+  },
+  {
+   "palabra": "el",
+   "ini": 38.62,
+   "fin": 38.85
+  },
+  {
+   "palabra": "hechicero",
+   "ini": 38.85,
+   "fin": 39.08
+  },
+  {
+   "palabra": "Quan",
+   "ini": 39.08,
+   "fin": 39.32
+  },
+  {
+   "palabra": "Chi.",
+   "ini": 39.32,
+   "fin": 39.54
+  },
+  {
+   "palabra": "Él",
+   "ini": 39.74,
+   "fin": 39.84
+  },
+  {
+   "palabra": "masacró",
+   "ini": 39.84,
+   "fin": 40.24
+  },
+  {
+   "palabra": "a",
+   "ini": 40.24,
+   "fin": 40.34
+  },
+  {
+   "palabra": "todo",
+   "ini": 40.34,
+   "fin": 40.5
+  },
+  {
+   "palabra": "el",
+   "ini": 40.5,
+   "fin": 40.66
+  },
+  {
+   "palabra": "clan",
+   "ini": 40.66,
+   "fin": 40.9
+  },
+  {
+   "palabra": "y",
+   "ini": 40.9,
+   "fin": 41.16
+  },
+  {
+   "palabra": "le",
+   "ini": 41.16,
+   "fin": 41.26
+  },
+  {
+   "palabra": "hizo",
+   "ini": 41.26,
+   "fin": 41.44
+  },
+  {
+   "palabra": "creer",
+   "ini": 41.44,
+   "fin": 41.74
+  },
+  {
+   "palabra": "que",
+   "ini": 41.74,
+   "fin": 41.84
+  },
+  {
+   "palabra": "había",
+   "ini": 41.84,
+   "fin": 42.0
+  },
+  {
+   "palabra": "sido",
+   "ini": 42.0,
+   "fin": 42.26
+  },
+  {
+   "palabra": "Sub-Zero,",
+   "ini": 42.26,
+   "fin": 42.94
+  },
+  {
+   "palabra": "solo",
+   "ini": 42.94,
+   "fin": 43.16
+  },
+  {
+   "palabra": "para",
+   "ini": 43.16,
+   "fin": 43.36
+  },
+  {
+   "palabra": "tener",
+   "ini": 43.36,
+   "fin": 43.6
+  },
+  {
+   "palabra": "a",
+   "ini": 43.6,
+   "fin": 43.72
+  },
+  {
+   "palabra": "Scorpion",
+   "ini": 43.72,
+   "fin": 44.12
+  },
+  {
+   "palabra": "como",
+   "ini": 44.12,
+   "fin": 44.3
+  },
+  {
+   "palabra": "su",
+   "ini": 44.3,
+   "fin": 44.48
+  },
+  {
+   "palabra": "arma.",
+   "ini": 44.48,
+   "fin": 44.74
+  },
+  {
+   "palabra": "Años",
+   "ini": 45.04,
+   "fin": 45.26
+  },
+  {
+   "palabra": "de",
+   "ini": 45.26,
+   "fin": 45.44
+  },
+  {
+   "palabra": "odio.",
+   "ini": 45.44,
+   "fin": 45.76
+  },
+  {
+   "palabra": "Una",
+   "ini": 45.94,
+   "fin": 46.08
+  },
+  {
+   "palabra": "venganza",
+   "ini": 46.08,
+   "fin": 46.52
+  },
+  {
+   "palabra": "cumplida.",
+   "ini": 46.52,
+   "fin": 47.02
+  },
+  {
+   "palabra": "Y",
+   "ini": 47.26,
+   "fin": 47.3
+  },
+  {
+   "palabra": "el",
+   "ini": 47.3,
+   "fin": 47.42
+  },
+  {
+   "palabra": "verdadero",
+   "ini": 47.42,
+   "fin": 47.82
+  },
+  {
+   "palabra": "asesino",
+   "ini": 47.82,
+   "fin": 48.18
+  },
+  {
+   "palabra": "estuvo",
+   "ini": 48.18,
+   "fin": 48.5
+  },
+  {
+   "palabra": "siempre",
+   "ini": 48.5,
+   "fin": 48.8
+  },
+  {
+   "palabra": "a",
+   "ini": 48.8,
+   "fin": 49.04
+  },
+  {
+   "palabra": "su",
+   "ini": 49.04,
+   "fin": 49.08
+  },
+  {
+   "palabra": "lado.",
+   "ini": 49.08,
+   "fin": 49.38
+  },
+  {
+   "palabra": "Síguenos",
+   "ini": 50.02,
+   "fin": 50.42
+  },
+  {
+   "palabra": "para",
+   "ini": 50.42,
+   "fin": 50.62
+  },
+  {
+   "palabra": "más",
+   "ini": 50.62,
+   "fin": 50.8
+  },
+  {
+   "palabra": "historias",
+   "ini": 50.8,
+   "fin": 51.26
+  },
+  {
+   "palabra": "oscuras",
+   "ini": 51.26,
+   "fin": 51.7
+  },
+  {
+   "palabra": "de",
+   "ini": 51.7,
+   "fin": 51.86
+  },
+  {
+   "palabra": "videojuegos.",
+   "ini": 51.86,
+   "fin": 52.48
+  },
+  {
+   "palabra": "Por",
+   "ini": 53.24,
+   "fin": 53.52
+  },
+  {
+   "palabra": "eso",
+   "ini": 53.52,
+   "fin": 53.68
+  },
+  {
+   "palabra": "Scorpion",
+   "ini": 53.68,
+   "fin": 54.16
+  },
+  {
+   "palabra": "pasó",
+   "ini": 54.16,
+   "fin": 54.4
+  },
+  {
+   "palabra": "años",
+   "ini": 54.4,
+   "fin": 54.68
+  },
+  {
+   "palabra": "odiando",
+   "ini": 54.68,
+   "fin": 55.12
+  },
+  {
+   "palabra": "al",
+   "ini": 55.12,
+   "fin": 55.24
+  },
+  {
+   "palabra": "hombre",
+   "ini": 55.24,
+   "fin": 55.4
+  },
+  {
+   "palabra": "equivocado.",
+   "ini": 55.4,
+   "fin": 55.96
+  }
+ ]
+}
