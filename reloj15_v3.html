@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>El reloj · 15 s · v3</title>
+<style>
+  html, body { margin: 0; background: #000; }
+  #reloj15 { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+  #reloj15 canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+<script>
+  // HyperFrames espera a esta promesa antes de grabar (cargar texturas y personajes).
+  window.__hf = window.__hf || {}; window.__hf.buildReady = window.__hf.buildReady || {};
+  window.__hf.buildReady.motor = new Promise((ok) => { window.__motorListo = ok; });
+</script>
+</head><body>
+<div id="reloj15" data-composition-id="reloj15" data-start="0" data-duration="15.8" data-width="1080" data-height="1920" data-no-timeline>
+  <canvas id="mundo" width="1080" height="1920"></canvas>
+  <canvas id="letras" width="1080" height="1920"></canvas>
+  <div style="position:absolute;left:0;top:0;opacity:0;font-family:Montserrat;font-weight:900;font-size:40px">Aa ñ á é í ó ú</div>
+  <audio id="voz" class="clip" src="assets/reloj15/mezcla.mp3" data-start="0" data-duration="15.8" data-track-index="2"></audio>
+</div>
+<script type="module">
+  import { crearEscena } from './motor/escena.js';
+  import { crearAzotea } from './motor/lugares/azotea.js';
+  import { chispa } from './motor/personajes/chispa.js';
+  import { ladron, guardia } from './motor/personajes/extras.js';
+  import { crearLetras } from './motor/letras.js';
+  import { conBrillo } from './motor/efectos.js';
+  import guion from './assets/reloj15/palabras.js';
+
+  // v3: cada cosa que nombra la voz SE VE en ese momento (la toma llega ~0.15 s antes de la palabra).
+  const plan = [
+    { mov: 'entre', dura: 1.0, b: 'reloj', peso: 0.35, desde: 4.6, hasta: 4.0, ang: -0.35, alto: -0.6, fov: 58 },    // 0.0 "Paró el RELOJ"
+    { mov: 'avance', dura: 1.3, a: 'reloj', desde: 16, hasta: 4.5, altoDesde: -5, alto: -0.5, fov: 48 },            // 1.0 "de la TORRE a propósito"
+    { mov: 'vuelo', dura: 1.4, a: 'ladron2', ang: 0.35, dist: 4.2, alto: 0.6, medio: [2.5, 3, -9], fov: 56 },          // 2.3 "y así atrapó"
+    { mov: 'orbita', dura: 1.3, a: 'ladron1', desde: 0.35, hasta: -0.15, dist: 6, alto: 0.6, fov: 56 },              // 3.7 "a una banda de LADRONES"
+    { mov: 'cara', dura: 1.6, ang: 0.25, desde: 3.2, hasta: 2.4 },                                                     // 5.0 "O eso cuenta la LEYENDA"
+    { mov: 'retroceso', dura: 0.75, ang: 0.5, desde: 6, hasta: 13, altoDesde: 2, alto: 7 },                            // 6.6 "de esta CIUDAD"
+    { mov: 'avance', dura: 2.2, ang: -0.3, desde: 6.5, hasta: 3.8, altoDesde: 1, alto: 0.2 },                          // 7.35 "Verás, aquí todo se hacía al ritmo de"
+    { mov: 'detalle', dura: 0.9, a: 'campana', dist: 6, alto: -1.6, ang: -0.25, fov: 45 },                             // 9.55 "esa CAMPANA"
+    { mov: 'orbita', dura: 1.2, a: 'tiendas', desde: 0.8, hasta: 1.2, dist: 7, alto: 1.4, fov: 58 },                   // 10.45 "se abrían las TIENDAS"
+    { mov: 'detalle', dura: 1.3, a: 'puerta', dist: 4, alto: 0.4, ang: 0.7, fov: 52 },                              // 11.65 "se cerraban las PUERTAS"
+    { mov: 'detalle', dura: 1.1, a: 'reloj', dist: 3.4, alto: -0.4, ang: -0.1, fov: 42 },                              // 12.95 "y a MEDIANOCHE"
+    { mov: 'avance', dura: 1.75, a: 'guardia1', ang: 0.25, desde: 7, hasta: 3.8, altoDesde: 2, alto: 0.3, fov: 52 },   // 14.05 "los GUARDIAS cambiaban de turno"
+  ];
+  const caras = [
+    { desde: 0, cara: 'sorpresa', pose: 'arriba' }, { desde: 4.9, cara: 'presumida', pose: 'jarras' },
+    { desde: 7.3, cara: 'normal', pose: 'explica' }, { desde: 8.4, cara: 'normal', pose: 'senala' }, { desde: 13.1, cara: 'susto', pose: 'arriba' },
+  ];
+  const extras = [
+    { id: 'ladron1', personaje: ladron('#c0392b', 'a'), marca: 'ladron1', altura: 2.2, caras: [{ desde: 3.8, cara: 'susto', pose: 'arriba' }] },
+    { id: 'ladron2', personaje: ladron('#2a2a2a', 'b'), marca: 'ladron2', altura: 2.3, caras: [{ desde: 4.0, cara: 'sorpresa', pose: 'arriba' }] },
+    { id: 'ladron3', personaje: ladron('#2e7d4f', 'c'), marca: 'ladron3', altura: 2.1, caras: [{ desde: 4.25, cara: 'susto', pose: 'arriba' }] },
+    { id: 'guardia1', personaje: guardia, marca: 'guardia1', altura: 2.4, caras: [{ desde: 14.6, cara: 'presumida', pose: 'explica' }] },
+    { id: 'guardia2', personaje: guardia, marca: 'guardia2', altura: 2.35, caras: [{ desde: 14.3, cara: 'sorpresa', pose: 'senala' }] },
+  ];
+
+  await document.fonts.load('900 90px Montserrat').catch(() => {});
+  const motor = await crearEscena({
+    canvas: document.getElementById('mundo'), ancho: 1080, alto: 1920,
+    lugar: crearAzotea({ reloj: { hora: 11, minuto: 59 }, eventos: { toldos: 10.6, puertas: 11.85, campana: 9.5 } }),
+    personaje: chispa, luz: 'dorada', exposicion: 1.0, transicion: 0.45, plan, caras, extras, efectos: conBrillo(),
+  });
+  const letras = crearLetras(document.getElementById('letras'), guion.palabras, { tam: 0.072, alto: 0.72 });
+  const pintar = (t) => { motor.render(t); letras.dibujar(t); };
+  window.addEventListener('hf-seek', (e) => pintar(e.detail.time));
+  window.pintar = pintar; window.motor = motor;
+  pintar(0);
+  window.__motorListo();
+</script>
+</body></html>

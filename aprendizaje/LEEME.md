@@ -1,0 +1,107 @@
+# aprendizaje
+
+Lo que vamos aprendiendo al construir.
+
+## Decisiones tomadas
+- **Personaje:** Chispa, la historiadora. Levita turquesa, pañuelo, pluma, pergamino y anteojos redondos. Su rasgo único es el mechón en forma de rayo.
+- **Hogar:** la azotea al atardecer, sobre una ciudad de tejados rojos con torres de reloj.
+- **Lo que más te gustó:** los cambios de cámara y los movimientos. La cámara es la pieza prioritaria del motor.
+
+## Estilo Historically (diciembre 2026) — decisiones nuevas
+- **Personaje:** Chispa redibujada en plano 2D, contorno negro grueso, cabeza blanca. 5 caras: normal, sorpresa, feliz, susto, enojo. Archivo: `personajes_v2/dibujar.mjs` (exporta `PERSONAJES`).
+- **Hogar:** B · El archivo (su biblioteca): estantes, ventana en arco con la ciudad, escritorio con globo, pergaminos y vela, alfombra roja. Archivo: `lugares_v2/dibujar_lugares.mjs` (`archivo()`).
+- **Cómo se mueve Historically (visto a 6 imágenes/seg, `investigacion/analisis/historically/movimiento/`):** es 2D de "recortables": cabeza, brazos y objetos son piezas que giran sobre un punto (el rey echa la cabeza atrás, el brazo sube el muslo de pollo). El fondo va en capas que se deslizan a distinta velocidad (lo de delante más rápido) y la cámara hace zoom o paneo suave. Los personajes "rebotan" un poco al caminar. Las palabras del subtítulo entran una a una y la palabra clave aparece grande y se encoge.
+- **Motor 2D de prueba** (`motor2d/`, ver su LEEME): una sola escena sirve en vertical y horizontal porque el lugar es ancho y la cámara apunta a marcas. Videos: `salidas/prueba2d_short.mp4` y `salidas/prueba2d_largo.mp4`. Si no gusta, se vuelve al 3D.
+- Lecciones de la prueba: el ancho de las letras se calculaba corto y se pegaban ("SUGLOBO"); de noche el tinte azul fuerte apagaba la cara (bajado a 0.3); "entre" dos marcas muy separadas aleja demasiado la cámara en vertical.
+- Descartados: Tito (cartero con bigote), Nube (exploradora con búho), la azotea plana y la torre del reloj por dentro.
+
+## Cosas técnicas que aprendimos
+- Las páginas 3D **necesitan un servidor local** (`python -m http.server 5173` en la carpeta del proyecto). Si se abren como archivo, no cargan Three.js.
+- El personaje es una **hoja plana que siempre gira hacia la cámara**. Así se ve 2D dentro del mundo 3D, igual que en el canal de referencia.
+- Si la cámara se aleja, el lugar necesita objetos **en todas las direcciones**. Si no, se ve el vacío.
+- Los objetos pequeños (palitos, tubos) se ven mal en primer plano: hay que hacerlos más gruesos.
+- `lugares_prueba.html` es la prueba vieja de los 3 lugares. El motor de verdad está en `motor/`.
+
+## Lo que aprendimos en la escena de 15 s (v1 → v2)
+- **Ritmo:** el canal cambia de encuadre cada ~2.5 s. Nuestra v1 cambiaba cada ~7.7 s y se sentía lenta.
+- **Enseñar lo que se dice:** si la voz dice "ladrones", la cámara tiene que estar viendo ladrones. La v1 se quedaba en la azotea.
+- **Empezar con el personaje:** la v1 abría con un reloj quieto; la v2 abre con Chispa y el reloj juntos.
+- **Luz más clara:** la v1 era más oscura y con mucha niebla rosa. La referencia es más luminosa.
+- **El resplandor (bloom) se pasa fácil:** quemaba las caras blancas. Hay que dejarlo solo para las luces.
+- **Letra de subtítulos:** Montserrat no cargaba al grabar y salía letra con serifa. Ahora hay letra de reserva gruesa.
+- **Falta todavía:** música de fondo, poses del personaje (brazos que se mueven) y efectos de velocidad.
+
+## v3: poses, música y "se ve lo que se dice"
+- **Pedido tuyo:** cuando la voz nombra algo, en pantalla tiene que verse ESO en ese momento. Cada toma se ata a una palabra (reloj, torre, ladrones, leyenda, ciudad, campana, tiendas, puertas, medianoche, guardias).
+- Si la historia nombra algo que el mundo no tiene (la campana), hay que construirlo antes de grabar.
+- Las puertas abrían hacia dentro de la pared y no se veían: revisar siempre de cerca lo que se mueve.
+- Mezcla usada (voz + música que se agacha + efectos):
+  `ffmpeg -i voz.mp3 -i fondo_musica.wav -i fondo_efectos.wav -filter_complex "[0:a]aresample=44100,asplit=2[v][vs];[1:a]volume=0.32[m];[m][vs]sidechaincompress=threshold=0.03:ratio=3:attack=20:release=300[md];[2:a]volume=0.45[fx];[v][md][fx]amix=inputs=3:normalize=0:duration=first,alimiter=limit=0.95" mezcla.mp3`
+
+## Historia completa del reloj (43 s) — aprobada
+- Video final: `salidas/reloj_completo.mp4` (copia para móvil: `salidas/reloj_completo_movil.mp4`). Escena: `reloj_completo.html`.
+- **Cámara calmada (te gustó así):** ~30 tomas en 43 s, pasos de 0.7 s, movimientos suaves, recorridos cortos. Unas 15 tomas por minuto.
+- La luz puede cambiar a mitad del video (tarde → noche → amanecer) y cada luz lleva su exposición.
+- Los extras pueden moverse (`pasos`, `mover`), esconderse (`aparece` con varios tramos) y tumbarse (`inclinar`).
+- Al publicar: en la descripción poner que es una **leyenda inventada**, no un hecho real.
+
+## Teutoburgo 15 s · de v1 a v2 (lo que aprendimos al compararnos con Historically)
+| Medida | Historically (muchas vistas) | v1 | v2 |
+|---|---|---|---|
+| Cortes secos por minuto | 9,5–23 | 36 | 20 |
+| Cambios de imagen por minuto | 16–42 | 68 | 40 |
+| Toma más larga | 3–6 s | 2,2 s | 4 s |
+| Brillo | 122–137 | 148 | 118 |
+| Saturación | 66–108 | 106 | 101 |
+- v1 cortaba demasiado y saltaba de lugar en lugar: cansa y no deja ver nada. **Regla: una toma por idea; el cambio va DENTRO de la toma** (zoom lento con `altoDesde`, temblor solo en el impacto con `golpes`, letreros que aparecen).
+- v1 era plana, de frente y muy clara. v2 añade sombras pintadas en los personajes (`sombras: true`), papel tapiz y vetas de madera, luz con volumen (arriba clara, abajo oscura) y ambientes nuevos: `interior`, `calido`, `pergamino`, `nublado`.
+- Cámara torcida (`giro`) solo en momentos de tensión; primer plano extremo de la puerta para el golpe.
+- Chiste de pantalla tipo videojuego (barra "DIGNIDAD" que baja con cada golpe): es lo que más se parece al humor del canal.
+- "Se ve lo que se dice": al decir "Germania" el letrero GERMANIA debe verse entero (había que alejar la cámara).
+- Lo que aún falta: muebles en perspectiva 3/4 y personajes de perfil o 3/4; ahora todo sigue de frente.
+
+## Teutoburgo · short completo (49,6 s) — escenas2d/teutoburgo_short.mjs
+- Se construye encima de la v2 aprobada: los 12,6 s primeros son la v2 y luego siguen 16 tomas nuevas.
+- Piezas nuevas reutilizables:
+  - personajes/germanos.mjs: varo, arminio (con casco que se quita), germano(n), suetonio
+  - caras nuevas: triste y malvado
+  - lugares/teutoburgo.mjs: campamento, y bosqueOscuro con ojos entre los árboles y restos de batalla
+  - el mapa tiene ahora la opción `desvio`
+  - luz `tormenta`
+  - sonidos lluvia, trueno y espadas
+- La lluvia se dibuja ENCIMA de la pantalla, no en el lugar: así se ve igual con cualquier zoom.
+- Los ojos del bosque iban en la capa del fondo y los tapaban los pinos del medio: lo que tiene que verse va en la capa de delante.
+- Medidas:
+  - cortes: 15 en 49,5 s (unos 18 por minuto)
+  - cambios de imagen: 38,8 por minuto
+  - brillo: 102, más oscuro que el canal (122–137) por la parte del bosque con tormenta
+
+## Textura y detalle ("que se vea pintado") — pedido del usuario
+- motor2d/textura.mjs:
+  - manchas, trazos (pinceladas), vetas, hierba, piedras, hojas, niebla;
+  - `texturizar(lugar, extra)` añade todo eso a cada capa sin tocar el dibujo original.
+- grabar.mjs pone un grano de papel encima de cada cuadro (mezcla soft-light), como si el dibujo estuviera sobre papel. Se apaga con `grano: 0`.
+- Primera prueba demasiado suave: a tamaño de móvil no se notaba. Hubo que subir la fuerza unas 1,8 veces.
+- Lo que más se nota:
+  - los pinos con pisos de ramas, luz y sombra;
+  - el mapa como pergamino manchado;
+  - los paneles y antorchas en la pared del palacio;
+  - la niebla entre capas;
+  - cajas, armas y leña en el campamento.
+- Cuidado: en suelos claros, muchas manchas oscuras parecen suciedad (se bajó en el palacio).
+- Grabar cuesta más: unos 104 s para 50 s de video (antes, 43 s).
+
+## Más detalle aún (short v3)
+- Profundidad: escena.mjs desenfoca las capas lejanas (p < 0,8 → 2,2 px) y las muy cercanas (p > 1,2 → 5 px). Se ajusta con `capa.desenfoque` y se apaga con `desenfoque: false`.
+- textura.mjs tiene ahora piezas de luz y vida que se mueven solas:
+  - rayos de luz, resplandor, humo, pájaros, polvo y salpicaduras;
+  - `niebla` puede moverse (`vel`).
+- Objetos nuevos:
+  - palacio: alfombra, plantas en urnas, mesa con jarra, lámparas colgantes, escudo con lanzas, fresco y jarrón delante;
+  - mapa: barco, monstruo marino, rosa de los vientos, aldeas, fuertes en el Rin y borde;
+  - campamento: torres con banderas, olla con humo, escudos apilados, cubo y pájaros;
+  - bosque: tronco caído, rocas con musgo, helechos, lianas, rayos de luz y niebla en movimiento;
+  - archivo: telaraña, papeles en el suelo y polvo en el rayo de luz.
+- Lección: en las tomas cerradas los personajes tapan el suelo, y lo que se pone ahí no se ve. El detalle que de verdad se nota va ARRIBA (rayos, niebla, lianas) o en las tomas abiertas.
+- Lección: los objetos nuevos pueden tapar lo que la voz nombra (un helecho tapaba el águila): revisar las fotos de cada toma.
+- Grabar cuesta: unos 170 s para 50 s de video. El archivo pesa unos 60 MB; para el móvil se hace una copia comprimida (crf 26, unos 21 MB).

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>Ver librería</title>
+<style>
+ body{margin:0;background:#15121a;color:#eee;font:14px/1.45 system-ui,sans-serif;display:flex;gap:16px;padding:12px;flex-wrap:wrap}
+ canvas{border-radius:14px;background:#000;display:block}
+ #panel{flex:1;min-width:260px;max-width:420px}
+ button{background:#2b2536;color:#eee;border:1px solid #4a4058;border-radius:8px;padding:5px 9px;margin:3px 3px 0 0;cursor:pointer;font:inherit}
+ button.on{background:#1fa7a8;border-color:#1fa7a8;color:#111}
+ #msg{color:#ffd23f;white-space:pre-wrap}
+</style></head><body>
+<canvas id="c"></canvas>
+<div id="panel"><h3>Librería · vistas de prueba</h3><div id="botones"></div><p id="msg"></p></div>
+<script type="importmap">{"imports":{"three":"../node_modules/three/build/three.module.js"}}</script>
+<script type="module">
+import { crearEscena } from '../motor/escena.js';
+import { crearMundoOnoda } from '../motor/lugares/onoda_mundo.js';
+import { onoda } from '../motor/personajes/onoda.js';
+import { comandanteLibro } from '../motor/personajes/onoda_extras.js';
+
+const P = new URLSearchParams(location.search);
+// cada vista dura 3 s; se llega a ella en t = 3·i + 1.0
+const tomas = [
+  ['desde la calle, entrando', { mov: 'fija', dura: 3, pos: [0, 1.7, 'lib_entrada'], a: 'lib_comandante', fov: 55 }],
+  ['avance hacia el mostrador', { mov: 'fija', dura: 3, pos: [100, 1.7, 9.5], hacia: [100, 1.5, 5.2], a: 'lib_comandante', fov: 52 }],
+  ['el comandante', { mov: 'cara', dura: 3, a: 'lib_comandanteCara', ang: 0.2 }],
+  ['los estantes', { mov: 'fija', dura: 3, pos: [100, 1.8, 2.2], a: 'lib_estantes', fov: 62 }],
+  ['mostrador y libros', { mov: 'detalle', dura: 3, a: 'lib_libros', dist: 2.2, alto: 0.7, ang: 0.4, fov: 48 }],
+  ['ventana y polvo', { mov: 'fija', dura: 3, pos: [102.5, 1.6, 1.5], a: 'lib_ventana', fov: 60 }],
+  ['la fachada y el cartel', { mov: 'fija', dura: 3, pos: [98.2, 1.8, 12], a: 'lib_cartel', fov: 50 }],
+  ['vista del cuarto desde la puerta', { mov: 'fija', dura: 3, pos: [100, 1.9, 3.0], a: 'lib_centro', fov: 70 }],
+  ['la escalera y el sillón', { mov: 'fija', dura: 3, pos: [97, 1.7, 1.0], a: 'lib_escalera', fov: 62 }],
+];
+const W = +(P.get('w') || 540), H = +(P.get('h') || 960);
+const canvas = document.getElementById('c');
+canvas.style.width = (P.get('w') ? W : 405) + 'px'; canvas.style.height = (P.get('w') ? H : 720) + 'px';
+if (P.get('w')) document.getElementById('panel').style.display = 'none';
+let motor;
+try {
+  // los ejes de las vistas con 'pos' dan x,y,z absolutos; 'lib_entrada' se resuelve más abajo
+  const mundo = crearMundoOnoda({});
+  const e = mundo.marcas.lib_entrada;
+  tomas[0][1].pos = [e.x, 1.7, e.z];
+  motor = await crearEscena({
+    canvas, ancho: W, alto: H, lugar: mundo, personaje: onoda, luz: 'interior', plan: tomas.map((x) => x[1]), caras: [{ desde: 0, cara: 'normal' }], transicion: 0.7,
+    extras: [{ id: 'lib_comandante', personaje: comandanteLibro, marca: 'lib_comandante', altura: 2.4, caras: [{ desde: 0, cara: 'sorpresa', pose: 'normal' }] }],
+  });
+  window.motor = motor;
+} catch (err) { document.getElementById('msg').textContent = 'ERROR: ' + err.message + '\n' + err.stack; throw err; }
+const botones = document.getElementById('botones');
+function ir(i, extra = 0) {
+  [...botones.children].forEach((b, k) => b.classList.toggle('on', k === i));
+  const t = i * 3 + 1.0 + extra; motor.render(t);
+  document.getElementById('msg').textContent = tomas[i][0] + '  (t = ' + t.toFixed(1) + ')';
+}
+tomas.forEach(([nombre], i) => { const b = document.createElement('button'); b.textContent = (i + 1) + ' ' + nombre; b.onclick = () => ir(i); botones.append(b); });
+window.ir = ir;
+ir(P.get('v') ? +P.get('v') : 0, P.get('e') ? +P.get('e') : 0);
+window.__listo = true;
+</script></body></html>

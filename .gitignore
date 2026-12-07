@@ -1,0 +1,26 @@
+# Programas que se reinstalan con "npm install"
+node_modules/
+
+# Videos de otros canales (solo para estudiar: NO son nuestros, no se suben)
+investigacion/videos/
+
+# Videos y audios grandes que se pueden volver a grabar con el motor
+# (los videos terminados se guardan aparte, por ejemplo en Google Drive)
+*.mp4
+*.mov
+*.webm
+*_musica.wav
+*_efectos.wav
+*_efectos.json
+
+# Fotogramas sueltos de prueba (se regeneran)
+aprendizaje/cuadros/
+aprendizaje/cuadros2/
+aprendizaje/**/movimiento/
+
+# Cosas del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.env

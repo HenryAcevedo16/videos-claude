@@ -1,0 +1,44 @@
+[
+ {
+  "id": "v2",
+  "dur_medida": 15.0,
+  "cortes_duros": 5,
+  "cambios_encuadre": 10,
+  "cambios_por_min": 40.0,
+  "seg_por_toma_mediana": 1.0,
+  "seg_por_toma_media": 1.34,
+  "toma_mas_larga": 3.0,
+  "camara_quieta_pct": 2.0,
+  "mov_camara_mediana_pxs": 0.0,
+  "mov_camara_p90_pxs": 36.0,
+  "brillo": 118.1,
+  "saturacion": 101.5,
+  "colores": [
+   "#503010",
+   "#301010",
+   "#90b050",
+   "#303030",
+   "#101010"
+  ],
+  "tiempos_cambio_s": [
+   1.0,
+   1.5,
+   2.0,
+   2.75,
+   5.25,
+   5.75,
+   6.75,
+   7.5,
+   10.5,
+   13.5
+  ],
+  "palabras": 0,
+  "palabras_por_seg": null,
+  "voz_empieza_s": null,
+  "voz_termina_s": null,
+  "pausa_max_s": 0.0,
+  "inicio": "",
+  "final": "",
+  "grupo": "medir2"
+ }
+]

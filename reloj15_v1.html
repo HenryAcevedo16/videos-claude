@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>El reloj · 15 s · v1</title>
+<style>
+  html, body { margin: 0; background: #000; }
+  #reloj15 { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+  #reloj15 canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script>
+<script>
+  // HyperFrames espera a esta promesa antes de grabar (cargar texturas y personaje).
+  window.__hf = window.__hf || {}; window.__hf.buildReady = window.__hf.buildReady || {};
+  window.__hf.buildReady.motor = new Promise((ok) => { window.__motorListo = ok; });
+</script>
+</head><body>
+<div id="reloj15" data-composition-id="reloj15" data-start="0" data-duration="15.8" data-width="1080" data-height="1920">
+  <canvas id="mundo" width="1080" height="1920"></canvas>
+  <canvas id="letras" width="1080" height="1920"></canvas>
+  <audio id="voz" class="clip" src="assets/reloj15/voz.mp3" data-start="0" data-duration="15.8" data-track-index="2"></audio>
+</div>
+<script type="module">
+  import { crearEscena } from './motor/escena.js';
+  import { crearAzotea } from './motor/lugares/azotea.js';
+  import { chispa } from './motor/personajes/chispa.js';
+  import { crearLetras } from './motor/letras.js';
+  import guion from './assets/reloj15/palabras.js';
+
+  // v1: primer intento siguiendo la hoja de reglas
+  const plan = [
+    { mov: 'detalle', dura: 3.6, a: 'reloj', dist: 6, alto: 0, ang: 0, fov: 40 },  // "Paró el reloj de la torre..."
+    { mov: 'revelar', dura: 3.6, desdeMirar: 'reloj' },                          // "...atrapó a una banda de ladrones"
+    { mov: 'retroceso', dura: 3.6, desde: 4, hasta: 10, alto: 3 },               // "Verás, aquí todo se hacía..."
+    { mov: 'avance', dura: 2.5, desde: 7, hasta: 4 },                            // "se abrían las tiendas..."
+    { mov: 'cara', dura: 2.5 },                                                  // "...a medianoche, los guardias"
+  ];
+  const caras = [{ desde: 0, cara: 'sorpresa' }, { desde: 2.8, cara: 'presumida' }, { desde: 7.4, cara: 'normal' }, { desde: 13.1, cara: 'susto' }];
+
+  await document.fonts.load('900 90px Montserrat').catch(() => {});
+  const motor = await crearEscena({
+    canvas: document.getElementById('mundo'), ancho: 1080, alto: 1920,
+    lugar: crearAzotea({ reloj: { hora: 11, minuto: 59 } }), personaje: chispa, luz: 'atardecer', plan, caras,
+  });
+  const letras = crearLetras(document.getElementById('letras'), guion.palabras);
+  const pintar = (t) => { motor.render(t); letras.dibujar(t); };
+  window.addEventListener('hf-seek', (e) => pintar(e.detail.time));
+  window.pintar = pintar;
+  pintar(0);
+  window.__motorListo();
+</script>
+</body></html>

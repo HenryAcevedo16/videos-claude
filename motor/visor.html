@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>Motor · visor</title>
+<style>
+ body{margin:0;background:#15121a;color:#eee;font:14px/1.45 system-ui,sans-serif;display:flex;gap:20px;padding:16px;flex-wrap:wrap}
+ canvas{width:405px;height:720px;border-radius:14px;background:#000;display:block}
+ #panel{max-width:380px;flex:1;min-width:280px}
+ h1{font-size:19px;margin:0 0 4px} .sub{color:#b9b2c6;margin:0 0 14px}
+ button{background:#2b2536;color:#eee;border:1px solid #4a4058;border-radius:8px;padding:6px 10px;cursor:pointer;font:inherit}
+ button.on{background:#1fa7a8;border-color:#1fa7a8;color:#111}
+ .fila{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+ input[type=range]{width:100%}
+ ol{padding-left:20px;margin:6px 0} li{padding:3px 6px;border-radius:6px} li.on{background:#1fa7a8;color:#111}
+ .t{font-variant-numeric:tabular-nums;color:#ffd23f}
+ h2{font-size:14px;margin:14px 0 4px;color:#c9c2d6}
+</style></head><body>
+<canvas id="c"></canvas>
+<div id="panel">
+ <h1>Motor · Chispa en la azotea</h1>
+ <p class="sub">Personaje, lugar, luz y cámara son piezas separadas en <code>motor/</code>.</p>
+ <div class="fila"><button id="play">⏸ Pausa</button><span>tiempo <span class="t" id="tt">0.0</span> / <span id="dur"></span> s</span></div>
+ <input type="range" id="barra" min="0" max="1000" value="0">
+ <h2>Tomas de cámara (cambia cada ~3.5 s, sin cortes)</h2>
+ <ol id="tomas"></ol>
+ <h2>Cara</h2>
+ <div class="fila" id="caras"></div>
+ <h2>Luz</h2>
+ <div class="fila" id="luces"></div>
+</div>
+<script type="importmap">{"imports":{"three":"../node_modules/three/build/three.module.js"}}</script>
+<script type="module">
+import { crearEscena } from './escena.js';
+import { crearAzotea } from './lugares/azotea.js';
+import { chispa } from './personajes/chispa.js';
+import { CARAS } from './personajes/base.js';
+
+const plan = [
+  { mov: 'revelar', dura: 3.5, desdeMirar: 'torre' },
+  { mov: 'avance', dura: 3.5, desde: 7, hasta: 3.8 },
+  { mov: 'orbita', dura: 3.5, desde: -0.9, hasta: 0.5 },
+  { mov: 'cara', dura: 3.0, ang: 0.6 },
+  { mov: 'detalle', dura: 3.0, a: 'catalejo', ang: 1.1, dist: 3.2, alto: 0.9 },
+  { mov: 'caida', dura: 3.5, desde: 7, hasta: 0.5, ang: -0.4 },
+  { mov: 'retroceso', dura: 4.0 },
+];
+const caras = [{ desde: 0, cara: 'normal' }, { desde: 7, cara: 'sorpresa' }, { desde: 10.5, cara: 'presumida' }, { desde: 16.5, cara: 'susto' }, { desde: 20, cara: 'normal' }];
+
+const params = new URLSearchParams(location.search);
+let luz = params.get('luz') || 'atardecer';
+const canvas = document.getElementById('c');
+const motor = await crearEscena({ canvas, ancho: 540, alto: 960, lugar: crearAzotea(), personaje: chispa, luz, plan, caras });
+window.motor = motor; // para grabar cuadro por cuadro después
+
+const $ = (id) => document.getElementById(id);
+$('dur').textContent = motor.duracion.toFixed(1);
+plan.forEach((p) => { const li = document.createElement('li'); li.textContent = `${p.mov} · ${p.dura}s`; $('tomas').append(li); });
+const lis = [...$('tomas').children];
+['auto', ...CARAS].forEach((c) => { const b = document.createElement('button'); b.textContent = c; b.onclick = () => { motor.fijarCara(c === 'auto' ? null : c); [...$('caras').children].forEach((x) => x.classList.toggle('on', x === b)); }; $('caras').append(b); if (c === 'auto') b.classList.add('on'); });
+['atardecer', 'mediodia', 'noche'].forEach((n) => { const b = document.createElement('button'); b.textContent = n; if (n === luz) b.classList.add('on'); b.onclick = () => { location.search = '?luz=' + n; }; $('luces').append(b); });
+
+let corriendo = true, t = 0, ultimo = performance.now();
+$('play').onclick = () => { corriendo = !corriendo; $('play').textContent = corriendo ? '⏸ Pausa' : '▶ Seguir'; };
+$('barra').oninput = (e) => { t = (e.target.value / 1000) * motor.duracion; };
+function cuadro(ahora) {
+  const dt = (ahora - ultimo) / 1000; ultimo = ahora;
+  if (corriendo) { t += dt; if (t > motor.duracion) t = 0; }
+  const info = motor.render(t);
+  $('tt').textContent = t.toFixed(1); $('barra').value = Math.round((t / motor.duracion) * 1000);
+  lis.forEach((li, i) => li.classList.toggle('on', i === info.indice));
+  requestAnimationFrame(cuadro);
+}
+requestAnimationFrame(cuadro);
+window.__listo = true;
+</script></body></html>

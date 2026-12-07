@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>Onoda, el soldado que no sabía que la guerra terminó</title>
+<style>
+  html, body { margin: 0; background: #000; }
+  #onoda { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+  #onoda canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+<script>
+  window.__hf = window.__hf || {}; window.__hf.buildReady = window.__hf.buildReady || {};
+  window.__hf.buildReady.motor = new Promise((ok) => { window.__motorListo = ok; });
+</script>
+</head><body>
+<div id="onoda" data-composition-id="onoda" data-start="0" data-duration="79" data-width="1080" data-height="1920" data-no-timeline>
+  <canvas id="mundo" width="1080" height="1920"></canvas>
+  <canvas id="letras" width="1080" height="1920"></canvas>
+  <div style="position:absolute;left:0;top:0;opacity:0;font-family:Montserrat;font-weight:900;font-size:40px">Aa ñ á é í ó ú</div>
+  <audio id="voz" class="clip" src="assets/onoda/mezcla.mp3" data-start="0" data-duration="79" data-track-index="2"></audio>
+</div>
+<script type="module">
+  import { crearEscena } from './motor/escena.js';
+  import { crearMundoOnoda } from './motor/lugares/onoda_mundo.js';
+  import { onoda } from './motor/personajes/onoda.js';
+  import { suzuki, comandanteLibro, comandanteOrden, companero, panda, yeti } from './motor/personajes/onoda_extras.js';
+  import { crearLetras } from './motor/letras.js';
+  import { conBrillo } from './motor/efectos.js';
+  import guion from './assets/onoda/palabras.js';
+
+  const FIN = 78.99;
+  // ---- eventos del mundo (segundos reales de la voz) ----
+  const lugar = crearMundoOnoda({
+    eventos: { humo: 12.5, avion: [14.3, 20.5], panfletos: true, lluvia: [22.3, 25.2],
+      rayas: [[0, 1], [29.6, 4], [35.9, 10], [37.06, 20], [37.8, 29]] },
+  });
+
+  // ---- plan: [empieza, toma]. Cada toma arranca ~0.15 s antes de la palabra que nombra. ----
+  const ALTA = { mov: 'fija', pos: [-8, 11, 14], hacia: [-7.2, 10.4, 12.8], a: 'claro', fov: 55 };
+  const S = [
+    [0.00, { mov: 'fija', pos: [0, 1.5, 9], hacia: [0.4, 1.5, 8.4], a: 'humo', fov: 58 }],                 // "Siguió peleando la SEGUNDA GUERRA"
+    [2.05, { mov: 'cara', ang: 0.3, desde: 2.8, hasta: 2.2 }],                                             // "veintinueve años después"
+    [4.15, { ...ALTA }],                                                                                     // "Verás, en 1944"
+    [6.65, { mov: 'avance', a: 'personaje', ang: 0.3, desde: 6, hasta: 4.4, altoDesde: 0.9, alto: 0.3, fov: 50 }], // "un oficial japonés llamado Hiroo ONODA"
+    [9.05, { mov: 'fija', pos: [-2, 1.9, 3], hacia: [-1.6, 1.9, 3.5], a: 'lancha', fov: 55 }],             // "llegó a una isla de FILIPINAS"
+    [10.35, { mov: 'detalle', a: 'orden', dist: 1.7, alto: 0.9, ang: 0.35, fov: 42 }],                      // "con una ORDEN clara: nunca te rindas"
+    [12.35, { mov: 'fija', pos: [0, 1.5, 9], hacia: [0.3, 1.5, 8.6], a: 'humo', fov: 58 }],                // "Meses después, la guerra terminó"
+    [14.25, { mov: 'fija', pos: [-3, 2, 14], hacia: [-2.4, 2, 13.4], a: 'avion', fov: 40 }],               // "Los AVIONES soltaron PANFLETOS"
+    [17.15, { mov: 'cara', ang: -0.3, desde: 2.8, hasta: 2.1, fov: 40 }],                                    // "pero Onoda pensó que era una trampa"
+    [19.15, { mov: 'fija', pos: [0, 2.0, 2], hacia: [0.4, 1.9, 1.4], a: 'fondo', fov: 58 }],               // "Así que se quedó en la SELVA"
+    [20.75, { mov: 'fija', pos: [3.2, 1.6, -0.6], hacia: [3.4, 1.6, -1.0], a: 'bananos', fov: 46 }],         // "Comía BANANAS y COCO"
+    [22.45, { mov: 'fija', pos: [-0.5, 1.8, -1.2], hacia: [-0.7, 1.8, -1.0], a: 'cueva', fov: 52 }],       // "dormía bajo la LLUVIA"
+    [23.65, { mov: 'cara', ang: 0.5, desde: 2.4, hasta: 1.9, fov: 40 }],                                     // "cada vez que oía PASOS, se escondía"
+    [24.85, { mov: 'fija', pos: [3.5, 1.7, 7.5], hacia: [3.9, 1.7, 7.0], a: 'campamento', fov: 55 }],      // "Al principio no estaba solo... sus COMPAÑEROS"
+    [28.05, { mov: 'detalle', a: 'comp2', dist: 4.2, alto: 0.6, ang: 0.3, fov: 50 }],                      // "se rindieron o murieron, uno por uno"
+    [29.65, { mov: 'retroceso', a: 'personaje', ang: 0.35, desde: 3, hasta: 9, altoDesde: 0.3, alto: 2.4, fov: 52 }], // "hacia 1972 se quedó COMPLETAMENTE SOLO"
+    [32.95, { mov: 'fija', pos: [2.5, 1.7, 6], hacia: [3.1, 1.7, 6.8], a: 'megafono', fov: 50 }],          // "su FAMILIA le habló por ALTAVOZ"
+    [35.75, { mov: 'fija', pos: [-1.4, 1.7, 7.6], hacia: [-1.1, 1.7, 7.9], a: 'tronco', fov: 45 }],       // "Pasaron diez años. Veinte. Casi treinta."
+    [38.35, { mov: 'avance', a: 'personaje', ang: 0.3, desde: 5, hasta: 3.8, altoDesde: 0.9, alto: 0.3, fov: 50 }], // "Su UNIFORME se rompió"
+    [39.75, { mov: 'cara', ang: 0.2, desde: 2.6, hasta: 1.9, fov: 40 }],                                     // "su BARBA creció"
+    [40.75, { mov: 'fija', pos: [2.2, 1.6, 2.5], hacia: [2.5, 1.6, 2.2], a: 'personaje', fov: 52 }],         // "pero él seguía montando GUARDIA"
+    [43.15, { ...ALTA }],                                                                                    // "Hasta que, en 1974"
+    [45.65, { mov: 'avance', a: 'suzuki', ang: -0.8, desde: 6, hasta: 4, altoDesde: 0.9, alto: 0.3, fov: 50 }], // "un joven aventurero llamado Norio SUZUKI"
+    [48.55, { mov: 'cara', a: 'suzukiCara', ang: -0.8, desde: 2.8, hasta: 2.1, fov: 40 }],                  // "Había salido de JAPÓN buscando tres cosas"
+    [50.95, { mov: 'fija', pos: [-1.5, 1.6, 18.5], hacia: [-1.5, 1.6, 17.7], a: 'fila', fov: 55 }],        // "al TENIENTE Onoda, un PANDA y al YETI. En ese orden"
+    [54.15, { mov: 'entre', a: 'personaje', b: 'suzuki', peso: 0.5, desde: 9, hasta: 8, ang: 0.6, alto: 0.9, fov: 52 }], // "encontró a Onoda primero. Se hicieron amigos"
+    [56.95, { mov: 'cara', ang: -0.25, desde: 2.7, hasta: 2.0, fov: 40 }],                     // "pero ni así se rindió: solo obedecería a..."
+    [59.35, { mov: 'cara', a: 'lib_comandanteCara', ang: 0.2, desde: 2.8, hasta: 2.0, fov: 40 }],         // "su COMANDANTE"  (librería, por dentro)
+    [61.05, { mov: 'fija', pos: [98.2, 1.8, 12], hacia: [98.6, 1.8, 11.3], a: 'lib_cartel', fov: 50 }], // "Japón fue a buscarlo... trabajando en una LIBRERÍA"
+    [63.95, { mov: 'avance', a: 'lib_comandante', ang: 0.2, desde: 5, hasta: 3.8, altoDesde: 0.9, alto: 0.3, fov: 52 }], // "El viejo COMANDANTE"
+    [64.80, { mov: 'fija', pos: [0, 1.7, 9.2], hacia: [0.2, 1.7, 8.6], a: 'comandanteClaro', fov: 55 }],    // "voló a la SELVA"
+    [65.95, { mov: 'entre', a: 'cmd', b: 'personaje', peso: 0.5, desde: 6, hasta: 5, ang: 0.4, alto: 0.6, fov: 52 }], // "se paró frente a Onoda"
+    [67.55, { mov: 'cara', a: 'cmdCara', ang: -0.25, desde: 2.6, hasta: 1.9, fov: 40 }],                    // "le leyó la ORDEN de PARAR"
+    [69.15, { mov: 'avance', a: 'personaje', ang: 0.3, desde: 7, hasta: 3.6, altoDesde: 1.2, alto: 0.3, fov: 50 }], // "Onoda salió de la JUNGLA con el UNIFORME remendado"
+    [72.05, { mov: 'detalle', a: 'personaje', dist: 3, alto: 0, ang: -0.5, fov: 40 }],                     // "pero con el FUSIL limpio, aceitado y listo"
+    [74.25, { mov: 'retroceso', a: 'personaje', ang: 0.3, desde: 3.4, hasta: 8, altoDesde: 0.4, alto: 2, fov: 52 }], // "Y así, veintinueve años tarde"
+    [75.95, { ...ALTA }],                                                                       // "la Segunda Guerra Mundial terminó"
+    [77.45, { mov: 'avance', a: 'lib_comandante', ang: 0.15, desde: 5, hasta: 3.8, altoDesde: 0.9, alto: 0.3, fov: 52 }], // "por orden de un LIBRERO"
+  ];
+  const plan = S.map(([t, toma], i) => ({ ...toma, dura: +((i + 1 < S.length ? S[i + 1][0] : FIN) - t).toFixed(3) }));
+  // el último plano antes de cada cambio de lugar corta (sin vuelo)
+  [56.95, 59.35, 61.05, 63.95, 75.95].forEach((t) => { plan[S.findIndex((x) => x[0] === t)].corte = true; });
+
+  const caras = [
+    { desde: 0, cara: 'normal', pose: 'normal' }, { desde: 17.2, cara: 'susto', pose: 'normal' }, { desde: 19.3, cara: 'normal' },
+    { desde: 23.6, cara: 'susto' }, { desde: 24.7, cara: 'normal' }, { desde: 33.9, cara: 'susto' }, { desde: 35.8, cara: 'normal' },
+    { desde: 66.0, cara: 'sorpresa' }, { desde: 67.9, cara: 'normal', pose: 'normal' }, { desde: 74.3, cara: 'presumida', pose: 'jarras' },
+  ];
+  const extras = [
+    { id: 'c1', personaje: companero(0, 'a'), marca: 'comp1', altura: 2.3, aparece: [24.85, 28.2], caras: [{ desde: 0, cara: 'normal' }, { desde: 27.6, cara: 'susto' }] },
+    { id: 'c2', personaje: companero(1, 'b'), marca: 'comp2', altura: 2.35, aparece: [24.85, 28.95], caras: [{ desde: 0, cara: 'presumida', pose: 'explica' }, { desde: 28.3, cara: 'susto' }] },
+    { id: 'c3', personaje: companero(2, 'c'), marca: 'comp3', altura: 2.25, aparece: [24.85, 29.4], caras: [{ desde: 0, cara: 'sorpresa' }, { desde: 28.9, cara: 'susto' }] },
+    { id: 'suzuki', personaje: suzuki, marca: 'suzukiClaro', altura: 2.4, aparece: [45.65, 59.3], caras: [{ desde: 0, cara: 'presumida', pose: 'senala' }, { desde: 54.3, cara: 'presumida', pose: 'jarras' }, { desde: 56.95, cara: 'normal' }] },
+    { id: 're', personaje: onoda, marca: 'retrato', altura: 1.5, aparece: [50.95, 59.3], caras: [{ desde: 0, cara: 'normal' }] },
+    { id: 'pa', personaje: panda, marca: 'panda', altura: 2.2, aparece: [52.05, 59.3], caras: [{ desde: 0, cara: 'normal' }] },
+    { id: 'ye', personaje: yeti, marca: 'yeti', altura: 2.5, aparece: [52.65, 59.3], caras: [{ desde: 0, cara: 'presumida' }] },
+    { id: 'lib_comandante', personaje: comandanteLibro, marca: 'lib_comandante', altura: 2.4, aparece: [[59.2, 64.85], [75.9, 79]], caras: [{ desde: 0, cara: 'sorpresa', pose: 'normal' }, { desde: 63.9, cara: 'normal', pose: 'explica' }, { desde: 77.4, cara: 'presumida', pose: 'jarras' }] },
+    { id: 'cmd', personaje: comandanteOrden, marca: 'comandanteClaro', altura: 2.4, aparece: [64.8, 74.3], caras: [{ desde: 0, cara: 'normal', pose: 'normal' }, { desde: 66.1, cara: 'normal', pose: 'explica' }, { desde: 67.6, cara: 'normal', pose: 'arriba' }, { desde: 69.0, cara: 'presumida', pose: 'jarras' }] },
+  ];
+
+  await document.fonts.load('900 90px Montserrat').catch(() => {});
+  const motor = await crearEscena({
+    canvas: document.getElementById('mundo'), ancho: 1080, alto: 1920, lugar, personaje: onoda,
+    luz: [{ desde: 0, nombre: 'dorada' }, { desde: 14.2, nombre: 'mediodia' }, { desde: 19.2, nombre: 'dorada' }, { desde: 22.3, nombre: 'atardecer' },
+      { desde: 24.85, nombre: 'dorada' }, { desde: 35.75, nombre: 'atardecer' }, { desde: 38.35, nombre: 'dorada' },
+      { desde: 59.3, nombre: 'interior' }, { desde: 61.0, nombre: 'dorada' }, { desde: 63.9, nombre: 'interior' }, { desde: 64.75, nombre: 'dorada' }, { desde: 75.9, nombre: 'interior' }],
+    exposicion: 1.0, transicion: 0.7, plan, caras, extras, efectos: conBrillo(),
+  });
+  const letras = crearLetras(document.getElementById('letras'), guion.palabras, { tam: 0.072, alto: 0.72 });
+  const pintar = (t) => { motor.render(t); letras.dibujar(t); };
+  window.addEventListener('hf-seek', (e) => pintar(e.detail.time));
+  window.pintar = pintar; window.motor = motor; window.plan = plan;
+  pintar(0);
+  window.__motorListo();
+</script>
+</body></html>

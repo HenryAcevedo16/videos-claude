@@ -1,0 +1,19 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Ver personaje</title>
+<style>body{margin:0;background:#9fd0f0;font:14px Arial;display:flex;flex-wrap:wrap;gap:12px;padding:12px}figure{margin:0;text-align:center}img{height:420px;background:#e9d9b0;border-radius:8px}</style>
+<script type="importmap">{"imports":{"three":"../node_modules/three/build/three.module.js"}}</script>
+<script type="module">
+import { svgPersonaje } from '../motor/personajes/base.js';
+import { onoda } from '../motor/personajes/onoda.js';
+import { suzuki, comandanteLibro, comandanteOrden, companero, panda, yeti } from '../motor/personajes/onoda_extras.js';
+const todos = { onoda, suzuki, comandante: comandanteLibro, orden: comandanteOrden, comp0: companero(0, 'a'), comp1: companero(1, 'b'), comp2: companero(2, 'c'), panda, yeti };
+const quien = todos[new URLSearchParams(location.search).get('p') || 'onoda'];
+const combos = [['normal','normal'],['sorpresa','arriba'],['presumida','jarras'],['susto','arriba'],['normal','senala'],['dormido','normal']];
+for (const [cara, pose] of combos) {
+  const f = document.createElement('figure');
+  const i = new Image(); i.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svgPersonaje(quien, cara, 600, pose));
+  f.append(i, Object.assign(document.createElement('div'), { textContent: `${cara} · ${pose}` }));
+  document.body.append(f);
+}
+</script>

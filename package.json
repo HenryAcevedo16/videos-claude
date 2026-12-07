@@ -1,0 +1,19 @@
+{
+  "name": "hsitoria-shorts",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@remotion/cli": "^4.0.548",
+    "hyperframes": "^0.10.15",
+    "remotion": "^4.0.548",
+    "three": "^0.187.0"
+  }
+}

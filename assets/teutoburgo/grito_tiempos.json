@@ -1,0 +1,25 @@
+{
+ "duracion": 2.534,
+ "palabras": [
+  {
+   "palabra": "¡Varo!",
+   "ini": 0.0,
+   "fin": 0.56
+  },
+  {
+   "palabra": "¡Devuélveme",
+   "ini": 0.88,
+   "fin": 1.42
+  },
+  {
+   "palabra": "mis",
+   "ini": 1.42,
+   "fin": 1.54
+  },
+  {
+   "palabra": "legiones!",
+   "ini": 1.54,
+   "fin": 2.06
+  }
+ ]
+}

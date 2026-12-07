@@ -1,0 +1,51 @@
+[
+ {
+  "id": "v1",
+  "dur_medida": 15.0,
+  "cortes_duros": 9,
+  "cambios_encuadre": 17,
+  "cambios_por_min": 68.0,
+  "seg_por_toma_mediana": 0.75,
+  "seg_por_toma_media": 0.82,
+  "toma_mas_larga": 2.2,
+  "camara_quieta_pct": 17.0,
+  "mov_camara_mediana_pxs": 2.0,
+  "mov_camara_p90_pxs": 26.6,
+  "brillo": 148.0,
+  "saturacion": 105.7,
+  "colores": [
+   "#101010",
+   "#90b070",
+   "#705030",
+   "#903030",
+   "#f0f0d0"
+  ],
+  "tiempos_cambio_s": [
+   0.25,
+   1.0,
+   1.5,
+   2.0,
+   2.75,
+   5.0,
+   5.5,
+   6.0,
+   6.75,
+   7.5,
+   8.25,
+   9.75,
+   10.5,
+   11.25,
+   12.25,
+   12.75,
+   13.25
+  ],
+  "palabras": 0,
+  "palabras_por_seg": null,
+  "voz_empieza_s": null,
+  "voz_termina_s": null,
+  "pausa_max_s": 0.0,
+  "inicio": "",
+  "final": "",
+  "grupo": "medir"
+ }
+]

@@ -1,0 +1,20 @@
+[
+  {"tipo": "golpe",   "t": 0.0,  "vol": 0.8},
+  {"tipo": "vuelo",   "t": 0.9,  "dura": 1.0, "vol": 0.5},
+  {"tipo": "vuelo",   "t": 1.9,  "dura": 1.1},
+  {"tipo": "golpe",   "t": 2.95, "vol": 0.7},
+  {"tipo": "vuelo",   "t": 5.45, "dura": 0.8, "vol": 0.6},
+  {"tipo": "campana", "t": 8.25},
+  {"tipo": "toldo",   "t": 9.4},
+  {"tipo": "portazo", "t": 11.2},
+  {"tipo": "tenso",   "t": 16.5, "dura": 17.8},
+  {"tipo": "golpe",   "t": 16.6, "vol": 0.8},
+  {"tipo": "campana", "t": 20.9, "vol": 0.35},
+  {"tipo": "pasos",   "t": 23.0, "dura": 1.8, "vol": 0.6},
+  {"tipo": "portazo", "t": 25.75, "vol": 0.9},
+  {"tipo": "golpe",   "t": 26.4, "vol": 0.5},
+  {"tipo": "silencio","t": 32.55, "dura": 1.7},
+  {"tipo": "golpe",   "t": 35.55, "vol": 0.5},
+  {"tipo": "campana", "t": 41.05, "vol": 0.8},
+  {"tipo": "golpe",   "t": 41.5, "vol": 0.7}
+]

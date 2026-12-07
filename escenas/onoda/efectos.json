@@ -1,0 +1,302 @@
+[
+{
+"tipo": "corte",
+"t": 1.93,
+"dura": 0.35,
+"vol": 0.55
+},
+{
+"tipo": "corte",
+"t": 4.03,
+"dura": 0.35,
+"vol": 0.55
+},
+{
+"tipo": "corte",
+"t": 6.53,
+"dura": 0.35,
+"vol": 0.55
+},
+{
+"tipo": "corte",
+"t": 8.93,
+"dura": 0.35,
+"vol": 0.55
+},
+{
+"tipo": "corte",
+"t": 10.23,
+"dura": 0.35,
+"vol": 0.55
+},
+{
+"tipo": "corte",
+"t": 12.23,
+"dura": 0.35,
+"vol": 0.55
+},
+{
+"tipo": "corte",
+"t": 14.13,
+"dura": 0.35,
+"vol": 0.55
+},
+{
+"tipo": "corte",
+"t": 17.03,
+"dura": 0.35,
+"vol": 0.55
+},
+{
+"tipo": "corte",
+"t": 19.03,
+"dura": 0.35,
+"vol": 0.55
+},
+{
+"tipo": "corte",
+"t": 20.63,
+"dura": 0.35,
+"vol": 0.55
+},
+{
+"tipo": "corte",
+"t": 22.33,
+"dura": 0.35,
+"vol": 0.55
+},
+{
+"tipo": "corte",
+"t": 23.53,
+"dura": 0.35,
+"vol": 0.55
+},
+{
+"tipo": "corte",
+"t": 24.73,
+"dura": 0.35,
+"vol": 0.55
+},
+{
+"tipo": "corte",
+"t": 27.93,
+"dura": 0.35,
+"vol": 0.55
+},
+{
+"tipo": "corte",
+"t": 29.53,
+"dura": 0.35,
+"vol": 0.55
+},
+{
+"tipo": "corte",
+"t": 32.83,
+"dura": 0.35,
+"vol": 0.55
+},
+{
+"tipo": "corte",
+"t": 34.53,
+"dura": 0.35,
+"vol": 0.55
+},
+{
+"tipo": "corte",
+"t": 35.63,
+"dura": 0.35,
+"vol": 0.55
+},
+{
+"tipo": "corte",
+"t": 38.23,
+"dura": 0.35,
+"vol": 0.55
+},
+{
+"tipo": "corte",
+"t": 39.63,
+"dura": 0.35,
+"vol": 0.55
+},
+{
+"tipo": "corte",
+"t": 40.63,
+"dura": 0.35,
+"vol": 0.55
+},
+{
+"tipo": "corte",
+"t": 43.03,
+"dura": 0.35,
+"vol": 0.55
+},
+{
+"tipo": "corte",
+"t": 45.53,
+"dura": 0.35,
+"vol": 0.55
+},
+{
+"tipo": "corte",
+"t": 48.43,
+"dura": 0.35,
+"vol": 0.55
+},
+{
+"tipo": "corte",
+"t": 50.83,
+"dura": 0.35,
+"vol": 0.55
+},
+{
+"tipo": "corte",
+"t": 54.03,
+"dura": 0.35,
+"vol": 0.55
+},
+{
+"tipo": "corte",
+"t": 56.83,
+"dura": 0.35,
+"vol": 0.55
+},
+{
+"tipo": "corte",
+"t": 59.23,
+"dura": 0.35,
+"vol": 0.55
+},
+{
+"tipo": "corte",
+"t": 60.33,
+"dura": 0.35,
+"vol": 0.55
+},
+{
+"tipo": "corte",
+"t": 61.93,
+"dura": 0.35,
+"vol": 0.55
+},
+{
+"tipo": "corte",
+"t": 63.83,
+"dura": 0.35,
+"vol": 0.55
+},
+{
+"tipo": "corte",
+"t": 64.68,
+"dura": 0.35,
+"vol": 0.55
+},
+{
+"tipo": "corte",
+"t": 65.83,
+"dura": 0.35,
+"vol": 0.55
+},
+{
+"tipo": "corte",
+"t": 67.43,
+"dura": 0.35,
+"vol": 0.55
+},
+{
+"tipo": "corte",
+"t": 69.03,
+"dura": 0.35,
+"vol": 0.55
+},
+{
+"tipo": "corte",
+"t": 70.43,
+"dura": 0.35,
+"vol": 0.55
+},
+{
+"tipo": "corte",
+"t": 71.93,
+"dura": 0.35,
+"vol": 0.55
+},
+{
+"tipo": "corte",
+"t": 74.13,
+"dura": 0.35,
+"vol": 0.55
+},
+{
+"tipo": "corte",
+"t": 75.83,
+"dura": 0.35,
+"vol": 0.55
+},
+{
+"tipo": "corte",
+"t": 77.33,
+"dura": 0.35,
+"vol": 0.55
+},
+{
+"tipo": "explosion",
+"t": 0.3,
+"vol": 0.7
+},
+{
+"tipo": "explosion",
+"t": 1.4,
+"vol": 0.7
+},
+{
+"tipo": "explosion",
+"t": 4.4,
+"vol": 0.7
+},
+{
+"tipo": "explosion",
+"t": 5.6,
+"vol": 0.7
+},
+{
+"tipo": "explosion",
+"t": 12.5,
+"vol": 0.7
+},
+{
+"tipo": "explosion",
+"t": 13.2,
+"vol": 0.7
+},
+{
+"tipo": "vuelo",
+"t": 14.3,
+"dura": 2.2
+},
+{
+"tipo": "pasos",
+"t": 23.8,
+"dura": 1.5
+},
+{
+"tipo": "tenso",
+"t": 35.8,
+"dura": 7.5
+},
+{
+"tipo": "vuelo",
+"t": 64.8,
+"dura": 1.6
+},
+{
+"tipo": "silencio",
+"t": 67.4,
+"dura": 1.6
+},
+{
+"tipo": "golpe",
+"t": 77.9,
+"dura": 0.8
+}
+]

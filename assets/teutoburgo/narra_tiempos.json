@@ -1,0 +1,115 @@
+{
+ "duracion": 8.751,
+ "palabras": [
+  {
+   "palabra": "El",
+   "ini": 0.0,
+   "fin": 0.3
+  },
+  {
+   "palabra": "hombre",
+   "ini": 0.3,
+   "fin": 0.54
+  },
+  {
+   "palabra": "más",
+   "ini": 0.54,
+   "fin": 0.76
+  },
+  {
+   "palabra": "poderoso",
+   "ini": 0.76,
+   "fin": 1.26
+  },
+  {
+   "palabra": "del",
+   "ini": 1.26,
+   "fin": 1.42
+  },
+  {
+   "palabra": "mundo,",
+   "ini": 1.42,
+   "fin": 1.78
+  },
+  {
+   "palabra": "gritando",
+   "ini": 2.0,
+   "fin": 2.38
+  },
+  {
+   "palabra": "contra",
+   "ini": 2.38,
+   "fin": 2.64
+  },
+  {
+   "palabra": "una",
+   "ini": 2.64,
+   "fin": 2.82
+  },
+  {
+   "palabra": "puerta.",
+   "ini": 2.82,
+   "fin": 3.18
+  },
+  {
+   "palabra": "¿Qué",
+   "ini": 3.6,
+   "fin": 3.7
+  },
+  {
+   "palabra": "pasó?",
+   "ini": 3.7,
+   "fin": 3.96
+  },
+  {
+   "palabra": "Año",
+   "ini": 4.38,
+   "fin": 4.6
+  },
+  {
+   "palabra": "9.",
+   "ini": 4.6,
+   "fin": 4.9
+  },
+  {
+   "palabra": "Tres",
+   "ini": 5.18,
+   "fin": 5.34
+  },
+  {
+   "palabra": "legiones",
+   "ini": 5.34,
+   "fin": 5.7
+  },
+  {
+   "palabra": "romanas",
+   "ini": 5.7,
+   "fin": 6.26
+  },
+  {
+   "palabra": "cruzan",
+   "ini": 6.26,
+   "fin": 6.66
+  },
+  {
+   "palabra": "Germania.",
+   "ini": 6.66,
+   "fin": 7.22
+  },
+  {
+   "palabra": "Unos",
+   "ini": 7.42,
+   "fin": 7.68
+  },
+  {
+   "palabra": "20.000",
+   "ini": 7.68,
+   "fin": 8.18
+  },
+  {
+   "palabra": "soldados.",
+   "ini": 8.18,
+   "fin": 8.62
+  }
+ ]
+}

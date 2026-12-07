@@ -1,0 +1,11 @@
+[
+  {"tipo": "golpe",   "t": 0.0,  "vol": 0.8},
+  {"tipo": "vuelo",   "t": 1.0,  "dura": 1.2, "vol": 0.5},
+  {"tipo": "vuelo",   "t": 2.3,  "dura": 1.5},
+  {"tipo": "golpe",   "t": 3.75, "vol": 0.7},
+  {"tipo": "vuelo",   "t": 6.55, "dura": 0.9, "vol": 0.6},
+  {"tipo": "campana", "t": 9.55},
+  {"tipo": "toldo",   "t": 10.6},
+  {"tipo": "portazo", "t": 12.3},
+  {"tipo": "golpe",   "t": 14.05, "vol": 0.6}
+]
