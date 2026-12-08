@@ -17,11 +17,11 @@ const RAIZ = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const [archivoEscena, formato = 'short', salida, ...resto] = process.argv.slice(2);
 const opt = {};
 for (let i = 0; i < resto.length; i += 2) opt[resto[i].replace(/^--/, '')] = resto[i + 1];
-const FPS = Number(opt.fps ?? 30);
+const FPS = Number(opt.fps ?? 60);
 
 const mod = await import(pathToFileURL(resolve(archivoEscena)).href);
 const cfg = mod.default(formato);
-const escena = crearEscena({ ...cfg, formato });
+const escena = cfg.crear ? cfg.crear(formato) : crearEscena({ ...cfg, formato });   // crear: escena propia (p. ej. 2.5D)
 const { W, H } = escena;
 
 // GRANO de papel: una textura fija (fina + manchas grandes) que se mezcla encima de cada cuadro,
@@ -59,6 +59,8 @@ const n = Math.round((hasta - desde) * FPS);
 mkdirSync(dirname(resolve(salida)), { recursive: true });
 const mudo = resolve(salida).replace(/\.mp4$/, '_mudo.mp4');
 const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', `${W}x${H}`, '-r', String(FPS), '-i', '-',
+  // desenfoque de movimiento: cada cuadro se mezcla con el anterior (lo quieto no cambia, lo rápido deja estela)
+  ...(FPS >= 50 ? ['-vf', 'tmix=frames=2'] : []),
   '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', mudo], { stdio: ['pipe', 'inherit', 'inherit'] });
 
 const inicio = Date.now();

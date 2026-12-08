@@ -20,14 +20,17 @@ import { luzEn, capaLuz, AMBIENTES } from './luz.mjs';
 import { agrupar, capaLetras } from './letras.mjs';
 import { poseEn } from './personajes/base.mjs';
 
-function posicion(p, t) {
-  let x = p.x, caminando = false;
+export function posicion(p, t) {
+  let x = p.x, caminando = false, recorrido = 0;
   for (const c of p.camina ?? []) {
-    if (t >= c.hasta) x = c.a;
-    else if (t > c.desde) { x = lerp(x, c.a, suave((t - c.desde) / (c.hasta - c.desde))); caminando = true; }
+    const nx = t >= c.hasta ? c.a : t > c.desde ? lerp(x, c.a, suave((t - c.desde) / (c.hasta - c.desde))) : x;
+    recorrido += Math.abs(nx - x);
+    if (t > c.desde && t < c.hasta) caminando = true;
+    x = nx;
   }
   const a = p.anim ? p.anim(t) : {};
-  return { x: x + (a.dx ?? 0), y: p.y + (a.dy ?? 0), caminando, a };
+  // el paso va con la distancia recorrida: así los pies no patinan al acelerar o frenar
+  return { x: x + (a.dx ?? 0), y: p.y + (a.dy ?? 0), caminando, a, fasePaso: recorrido / (30 * (p.escala ?? 1)) };
 }
 
 function marcasDePersonajes(personajes, t) {
@@ -42,19 +45,21 @@ function marcasDePersonajes(personajes, t) {
   return m;
 }
 
-function dibujarPersonaje(p, t) {
-  const { x, y, caminando, a } = posicion(p, t);
+export function dibujarPersonaje(p, t) {
+  const { x, y, caminando, a, fasePaso } = posicion(p, t);
   const e = p.escala ?? 1, m = p.mira ?? 1, d = p.def;
   const habla = (p.habla ?? []).some(([i, f]) => t >= i && t < f);
   const cara = tramo(p.caras ?? [{ desde: 0, cara: 'normal' }], t).cara;
   const pose = poseEn(p.poses ?? [{ desde: 0, pose: 'normal' }], t);
-  const salto = a.salto ?? (caminando ? Math.abs(Math.sin(t * Math.PI * 4)) * 14 : 0);
+  const salto = a.salto ?? (caminando ? Math.abs(Math.sin(fasePaso)) * 14 : 0);
   const inclinar = a.inclinar ?? (caminando ? 3 * m : 0);
-  const paso = a.paso ?? (caminando ? Math.sin(t * Math.PI * 4) : 0);
+  const paso = a.paso ?? (caminando ? Math.sin(fasePaso) : 0);
   const svg = d.dibujar({ t: t + (p.fase ?? 0), cara, pose, hablando: habla, inclinar, salto, paso, sombras: p.sombras, glitch: a.glitch ?? 0,
     mirada: p.mirada ?? 0, giroCabeza: a.giroCabeza ?? tramo(p.cabeza ?? [{ desde: 0, a: 0 }], t).a });
   const sombra = `<ellipse cx="${x}" cy="${y + 4}" rx="${120 * e}" ry="${20 * e}" fill="#000" opacity="${Math.max(0.05, 0.22 - salto * 0.006)}"/>`;
-  return sombra + `<g transform="translate(${r1(x)} ${r1(y)}) scale(${m * e} ${e}) translate(${-d.pie.x} ${-d.pie.y})">${svg}</g>`;
+  // aplastar y estirar (a.aplasta: + aplasta, - estira) conservando el volumen, desde los pies
+  const k = a.aplasta ?? 0, sx = 1 + k * 0.6, sy = 1 - k;
+  return sombra + `<g transform="translate(${r1(x)} ${r1(y)}) scale(${m * e * sx} ${e * sy}) translate(${-d.pie.x} ${-d.pie.y})">${svg}</g>`;
 }
 
 export function crearEscena(cfg) {
@@ -96,7 +101,7 @@ export function crearEscena(cfg) {
           ? aqui.slice().sort((a, b) => posicion(a, t).y - posicion(b, t).y).map((p) => dibujarPersonaje(p, t)).join('')
           : c.dibujar(L, t);
         // desenfoque (profundidad): capa.desenfoque = píxeles de pantalla; se puede apagar con cfg.desenfoque = false
-        const blur = cfg.desenfoque === false ? 0 : (c.desenfoque ?? (c.p < 0.8 ? 2.2 : c.p > 1.2 ? 5 : 0));
+        const blur = cfg.desenfoque === false ? 0 : (c.desenfoque ?? (c.p < 0.3 ? 3.5 : c.p < 0.8 ? 2.2 : c.p > 1.2 ? 9 : 0));
         const g = `<g transform="${vista(c.p).tr}">${contenido}</g>`;
         capas += blur ? `<filter id="dof_${c.nombre}" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="${blur}"/></filter><g filter="url(#dof_${c.nombre})">${g}</g>` : g;
       }
@@ -105,8 +110,11 @@ export function crearEscena(cfg) {
         const { lx, ly } = vista(p);
         return { x: W / 2 + (b.x - lx) * cam.zoom, y: H / 2 + (b.y - ly) * cam.zoom, r: b.r * cam.zoom };
       });
-      const girar = cam.giro ? `rotate(${cam.giro} ${W / 2} ${H / 2}) translate(${W / 2} ${H / 2}) scale(1.08) translate(${-W / 2} ${-H / 2})` : '';
-      cuerpo = `<rect width="${W}" height="${H}" fill="#1b1b1f"/><g transform="${girar}">${capas}</g>${capaLuz(L, W, H, brillos)}`;
+      const girar = cam.giro ? `rotate(${cam.giro} ${W / 2} ${H / 2}) translate(${W / 2} ${H / 2}) scale(${1 + Math.min(0.08, Math.abs(cam.giro) * 0.06)}) translate(${-W / 2} ${-H / 2})` : '';
+      // barrido entre tomas: desenfoque horizontal fuerte mientras la cámara sale o entra disparada
+      const b = Math.abs(cam.barrido ?? 0);
+      const filtroBarrido = b > 0.05 ? `<filter id="barrido" x="-10%" y="0" width="120%" height="100%"><feGaussianBlur stdDeviation="${(b * b * 60).toFixed(1)} 0"/></filter>` : '';
+      cuerpo = `<rect width="${W}" height="${H}" fill="#1b1b1f"/>${filtroBarrido}<g ${filtroBarrido ? 'filter="url(#barrido)"' : ''}><g transform="${girar}">${capas}</g></g>${capaLuz(L, W, H, brillos)}`;
     }
     return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
       ${cuerpo}

@@ -58,7 +58,7 @@ y lo que el dueño del canal aprobó o pidió cambiar. Lo aprobado como **nivel 
    - La clave se lee de la variable `FISH_API_KEY`.
    - **Nunca se escribe la clave en un archivo.**
 4. Tiempos de cada palabra: `python -I herramientas/tiempos_palabras.py <voz.mp3> <guion.txt> <tiempos.json>`. **Todo el video se ata a estos tiempos.**
-5. Ritmo objetivo: **3–3.9 palabras/s** (el canal). Ahora vamos a ~2.3: es aceptable, pero no más lento. Ningún silencio de más de **1.2 s**.
+5. Ritmo objetivo: **3–3.9 palabras/s** (el canal). Ahora vamos a ~2.3: es aceptable, pero no más lento. **Sin pausas largas** (el dueño las siente): ningún silencio de más de **0,25 s**. Si solo habla el narrador, se graba **de corrido en una sola toma** (no por trozos pegados) y luego se acortan las pausas: `python -I herramientas/quitar_pausas.py <toma.mp3> <voz.wav>` (deja cada pausa en 0,14 s).
 6. La voz se monta en un solo archivo con ffmpeg (`adelay` para colocar cada parte). El grito lleva eco (`aecho`).
 7. Volumen final: media cerca de **−17 dB**, pico máximo **−0.5 dB** (lo hace `grabar.mjs` con limitador).
 
@@ -122,6 +122,7 @@ y lo que el dueño del canal aprobó o pidió cambiar. Lo aprobado como **nivel 
 
 ## 6. Lugares (escenarios)
 1. **Tamaño:** escenario **ancho de 3400 × 1920** unidades, para recortar en vertical y en horizontal.
+   - **Pedido del dueño:** el Short es **vertical**. Todo lo importante (listas, números, letreros, recuadros, filas de bloques) se dibuja dentro de una franja de unos **900 de ancho** alrededor de lo que mira la cámara. Si se dibuja a lo ancho, en el video queda cortado por los lados y parece un video horizontal recortado.
 2. **Capas con paralaje:**
 
    | Capa | Factor | Qué lleva |
@@ -208,6 +209,7 @@ y lo que el dueño del canal aprobó o pidió cambiar. Lo aprobado como **nivel 
 - [ ] Hay **una foto por toma** (`grabar.mjs ... --fotos t1,t2,...`), revisada en una hoja.
 - [ ] En cada palabra importante se ve lo que se dice, **entero** (rótulos, caras, objetos).
 - [ ] Ninguna letra ni letrero se corta o se pisa con otro.
+- [ ] Nada importante se sale por los lados del vertical (si se corta, se estrecha el dibujo o se aleja la cámara).
 - [ ] Nada flota (cascos, coronas, penachos) y las bocas se ven.
 - [ ] Las tomas suman exactamente la duración (`dura`) y la voz termina antes del final.
 - [ ] La música se calla donde toca y cada impacto tiene su sonido.

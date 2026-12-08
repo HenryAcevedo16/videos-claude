@@ -132,3 +132,12 @@ Lo que vamos aprendiendo al construir.
 - Medidas: 57,6 s · 19,8 cortes/min · 28,2 cambios/min (algo bajo) · toma más larga 4,8 s · brillo 99,5 (un poco oscuro: casi todo pasa de noche o en sombras).
 - Lo que quedó flojo: Scorpion aparece de golpe en el portal (no camina); MISIÓN COMPLETADA al romperse mezcla los trozos de las dos líneas; el subtítulo pisa un poco las espadas del cartel.
 - Grabar: 205 s para 57,6 s de video; 50 MB. Móvil con `-b:v 3400k`: 25,4 MB.
+
+## Minecraft · pack.png (short v2, aprobado)
+- Primer video **solo con narrador** (sin Pixel). La voz se graba en **una sola toma** y se le quitan las pausas largas con `herramientas/quitar_pausas.py` (cada pausa queda en 0,14 s). Al pegar varias partes la voz cambiaba de tono.
+- Todo de diseño propio, nada oficial de Minecraft: `personajes/packpng.mjs` (youtuber con cámara y voluntarios con portátil) y `lugares/packpng.mjs` (paisaje de bloques, lista de mundos inventada, calendario, semilla que brota, sala de computadoras, monitor, plano de reconstrucción y comparación).
+- **v1 rechazada:** se veía como un video horizontal recortado. Los dibujos estaban hechos a lo ancho y en vertical se cortaban por los lados (la lista, los números, las filas de bloques y el recuadro de la nube). En la v2 se estrechó todo a unos 900 de ancho y se alejó la cámara. Ahora es regla (sección 6 y lista de revisión).
+- Los números largos (19 cifras) necesitan letra de 86 o menos para caber en el monitor.
+- Los personajes en la sala van a `y: 1520` para que los subtítulos no les tapen la cara.
+- Grabar: 407 s para 66 s a 60 fps; 75 MB. Copia móvil con `-b:v 3400k`: 29 MB.
+- Lo que quedó flojo: las tomas de la lista y del monitor se mueven menos que las del paisaje; el cartel de MISIÓN queda pegado al borde derecho.

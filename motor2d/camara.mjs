@@ -87,12 +87,30 @@ export function camaraEn(plan, t, lugar, formato, extra = {}) {
   }
   // golpe: arranca 12 % más cerca y vuelve rápido
   if (toma.golpe) alto *= lerp(0.88, 1, frena(clamp((t - t0) / 0.3, 0, 1)));
+  // golpes de zoom en los impactos: entra rápido (0,08 s) y frena suave (0,5 s)
+  for (const h of toma.zooms ?? []) {
+    const d = t - h;
+    if (d > -0.08 && d < 0.5) alto *= 1 - 0.14 * (d < 0 ? frena((d + 0.08) / 0.08) : 1 - frena(d / 0.5));
+  }
+
+  // la cámara nunca está del todo quieta: deriva lenta a un lado (alterna en cada toma) y balanceo leve
+  const deriva = toma.deriva ?? 0.035;
+  cx += (i % 2 ? 1 : -1) * alto * aspecto * deriva * (us - 0.5);
+  cy += Math.sin(t * 0.9) * alto * 0.004;
 
   // nunca enseñar fuera del escenario
   alto = Math.min(alto, lugar.alto, lugar.ancho / aspecto);
   const ancho = alto * aspecto;
   cx = clamp(cx, ancho / 2, lugar.ancho - ancho / 2);
   cy = clamp(cy, alto / 2, lugar.alto - alto / 2);
+
+  // barrido en los cortes: la cámara sale disparada hacia un lado y la siguiente toma entra desde el otro
+  const B = 0.1, quedan = t0 + toma.dura - t, pasado = t - t0;
+  let barrido = 0;
+  if (i < plan.length - 1 && quedan < B) barrido = 1 - quedan / B;
+  else if (i > 0 && pasado < B) barrido = -(1 - pasado / B);
+  if ((barrido > 0 ? toma : plan[i - 1])?.corteSeco) barrido = 0;   // corteSeco: true en la toma = corte seco al salir de ella
+  cx += Math.sign(barrido) * barrido * barrido * ancho * 0.45;
 
   // temblor
   let sx = 0, sy = 0;
@@ -101,5 +119,5 @@ export function camaraEn(plan, t, lugar, formato, extra = {}) {
     const k = (toma.golpes ? 1.4 * enGolpe : toma.sacudida) * alto * 0.012 * (toma.golpes ? 1 : (1 - u * 0.6));
     sx = k * Math.sin(t * 61) * Math.sin(t * 7.3); sy = k * Math.cos(t * 53) * Math.sin(t * 5.1 + 1);
   }
-  return { cx: cx + sx, cy: cy + sy, alto, zoom: H / alto, giro: toma.giro ?? 0, toma: i, W, H };
+  return { cx: cx + sx, cy: cy + sy, alto, zoom: H / alto, giro: (toma.giro ?? 0) + Math.sin(t * 0.6 + i) * 0.35, toma: i, W, H, barrido };
 }
