@@ -1,0 +1,825 @@
+{
+ "duracion": 56.4,
+ "palabras": [
+  {
+   "palabra": "Sesenta",
+   "ini": 0.0,
+   "fin": 0.62
+  },
+  {
+   "palabra": "dólares",
+   "ini": 0.62,
+   "fin": 0.98
+  },
+  {
+   "palabra": "por",
+   "ini": 0.98,
+   "fin": 1.28
+  },
+  {
+   "palabra": "tres",
+   "ini": 1.28,
+   "fin": 1.5
+  },
+  {
+   "palabra": "juegos",
+   "ini": 1.5,
+   "fin": 1.72
+  },
+  {
+   "palabra": "clásicos…",
+   "ini": 1.72,
+   "fin": 2.62
+  },
+  {
+   "palabra": "y",
+   "ini": 2.62,
+   "fin": 2.62
+  },
+  {
+   "palabra": "al",
+   "ini": 2.62,
+   "fin": 2.76
+  },
+  {
+   "palabra": "día",
+   "ini": 2.76,
+   "fin": 2.86
+  },
+  {
+   "palabra": "siguiente",
+   "ini": 2.86,
+   "fin": 3.14
+  },
+  {
+   "palabra": "desaparecieron",
+   "ini": 3.14,
+   "fin": 3.98
+  },
+  {
+   "palabra": "de",
+   "ini": 3.98,
+   "fin": 4.1
+  },
+  {
+   "palabra": "la",
+   "ini": 4.1,
+   "fin": 4.22
+  },
+  {
+   "palabra": "tienda.",
+   "ini": 4.22,
+   "fin": 4.54
+  },
+  {
+   "palabra": "Noviembre",
+   "ini": 4.84,
+   "fin": 5.3
+  },
+  {
+   "palabra": "de",
+   "ini": 5.3,
+   "fin": 5.44
+  },
+  {
+   "palabra": "2021:",
+   "ini": 5.44,
+   "fin": 6.2
+  },
+  {
+   "palabra": "llega",
+   "ini": 6.2,
+   "fin": 6.8
+  },
+  {
+   "palabra": "la",
+   "ini": 6.94,
+   "fin": 7.0
+  },
+  {
+   "palabra": "versión",
+   "ini": 7.0,
+   "fin": 7.32
+  },
+  {
+   "palabra": "«definitiva»",
+   "ini": 7.32,
+   "fin": 7.94
+  },
+  {
+   "palabra": "de",
+   "ini": 7.94,
+   "fin": 8.12
+  },
+  {
+   "palabra": "tres",
+   "ini": 8.12,
+   "fin": 8.49
+  },
+  {
+   "palabra": "GTA",
+   "ini": 8.49,
+   "fin": 8.86
+  },
+  {
+   "palabra": "de",
+   "ini": 8.86,
+   "fin": 9.06
+  },
+  {
+   "palabra": "PlayStation",
+   "ini": 9.06,
+   "fin": 9.36
+  },
+  {
+   "palabra": "2.",
+   "ini": 9.36,
+   "fin": 9.96
+  },
+  {
+   "palabra": "A",
+   "ini": 10.12,
+   "fin": 10.28
+  },
+  {
+   "palabra": "la",
+   "ini": 10.28,
+   "fin": 10.36
+  },
+  {
+   "palabra": "izquierda,",
+   "ini": 10.36,
+   "fin": 10.84
+  },
+  {
+   "palabra": "el",
+   "ini": 11.06,
+   "fin": 11.18
+  },
+  {
+   "palabra": "original.",
+   "ini": 11.18,
+   "fin": 11.48
+  },
+  {
+   "palabra": "A",
+   "ini": 11.94,
+   "fin": 12.04
+  },
+  {
+   "palabra": "la",
+   "ini": 12.04,
+   "fin": 12.12
+  },
+  {
+   "palabra": "derecha,",
+   "ini": 12.12,
+   "fin": 12.56
+  },
+  {
+   "palabra": "la",
+   "ini": 12.86,
+   "fin": 12.9
+  },
+  {
+   "palabra": "versión",
+   "ini": 12.9,
+   "fin": 13.24
+  },
+  {
+   "palabra": "«definitiva».",
+   "ini": 13.24,
+   "fin": 13.94
+  },
+  {
+   "palabra": "Los",
+   "ini": 14.16,
+   "fin": 14.3
+  },
+  {
+   "palabra": "personajes",
+   "ini": 14.3,
+   "fin": 14.8
+  },
+  {
+   "palabra": "parecían",
+   "ini": 14.8,
+   "fin": 15.28
+  },
+  {
+   "palabra": "muñecos",
+   "ini": 15.28,
+   "fin": 15.78
+  },
+  {
+   "palabra": "de",
+   "ini": 15.78,
+   "fin": 15.9
+  },
+  {
+   "palabra": "plastilina",
+   "ini": 15.9,
+   "fin": 16.4
+  },
+  {
+   "palabra": "derretidos.",
+   "ini": 16.4,
+   "fin": 17.0
+  },
+  {
+   "palabra": "La",
+   "ini": 17.22,
+   "fin": 17.32
+  },
+  {
+   "palabra": "lluvia",
+   "ini": 17.32,
+   "fin": 17.62
+  },
+  {
+   "palabra": "era",
+   "ini": 17.62,
+   "fin": 17.74
+  },
+  {
+   "palabra": "tan",
+   "ini": 17.74,
+   "fin": 17.94
+  },
+  {
+   "palabra": "espesa",
+   "ini": 17.94,
+   "fin": 18.34
+  },
+  {
+   "palabra": "que",
+   "ini": 18.34,
+   "fin": 18.44
+  },
+  {
+   "palabra": "no",
+   "ini": 18.44,
+   "fin": 18.56
+  },
+  {
+   "palabra": "se",
+   "ini": 18.56,
+   "fin": 18.7
+  },
+  {
+   "palabra": "veía",
+   "ini": 18.7,
+   "fin": 18.98
+  },
+  {
+   "palabra": "nada…",
+   "ini": 18.98,
+   "fin": 19.54
+  },
+  {
+   "palabra": "menos",
+   "ini": 19.54,
+   "fin": 19.84
+  },
+  {
+   "palabra": "sobre",
+   "ini": 19.84,
+   "fin": 20.14
+  },
+  {
+   "palabra": "el",
+   "ini": 20.14,
+   "fin": 20.32
+  },
+  {
+   "palabra": "agua,",
+   "ini": 20.32,
+   "fin": 20.52
+  },
+  {
+   "palabra": "donde",
+   "ini": 20.82,
+   "fin": 20.9
+  },
+  {
+   "palabra": "desaparecía.",
+   "ini": 20.9,
+   "fin": 21.68
+  },
+  {
+   "palabra": "En",
+   "ini": 21.94,
+   "fin": 22.08
+  },
+  {
+   "palabra": "San",
+   "ini": 22.08,
+   "fin": 22.2
+  },
+  {
+   "palabra": "Andreas,",
+   "ini": 22.2,
+   "fin": 22.58
+  },
+  {
+   "palabra": "un",
+   "ini": 22.88,
+   "fin": 23.02
+  },
+  {
+   "palabra": "puente",
+   "ini": 23.02,
+   "fin": 23.26
+  },
+  {
+   "palabra": "era",
+   "ini": 23.26,
+   "fin": 23.44
+  },
+  {
+   "palabra": "invisible…",
+   "ini": 23.44,
+   "fin": 24.18
+  },
+  {
+   "palabra": "pero",
+   "ini": 24.18,
+   "fin": 24.38
+  },
+  {
+   "palabra": "se",
+   "ini": 24.38,
+   "fin": 24.54
+  },
+  {
+   "palabra": "podía",
+   "ini": 24.54,
+   "fin": 24.82
+  },
+  {
+   "palabra": "cruzar.",
+   "ini": 24.82,
+   "fin": 25.24
+  },
+  {
+   "palabra": "Los",
+   "ini": 25.24,
+   "fin": 25.72
+  },
+  {
+   "palabra": "letreros,",
+   "ini": 25.72,
+   "fin": 26.32
+  },
+  {
+   "palabra": "mejorados",
+   "ini": 26.48,
+   "fin": 26.84
+  },
+  {
+   "palabra": "con",
+   "ini": 26.84,
+   "fin": 27.04
+  },
+  {
+   "palabra": "inteligencia",
+   "ini": 27.04,
+   "fin": 27.6
+  },
+  {
+   "palabra": "artificial,",
+   "ini": 27.6,
+   "fin": 28.04
+  },
+  {
+   "palabra": "salieron",
+   "ini": 28.34,
+   "fin": 28.6
+  },
+  {
+   "palabra": "con",
+   "ini": 28.6,
+   "fin": 28.78
+  },
+  {
+   "palabra": "faltas",
+   "ini": 28.78,
+   "fin": 29.2
+  },
+  {
+   "palabra": "de",
+   "ini": 29.2,
+   "fin": 29.28
+  },
+  {
+   "palabra": "ortografía.",
+   "ini": 29.28,
+   "fin": 29.94
+  },
+  {
+   "palabra": "Y",
+   "ini": 30.16,
+   "fin": 30.26
+  },
+  {
+   "palabra": "fallos",
+   "ini": 30.26,
+   "fin": 30.58
+  },
+  {
+   "palabra": "de",
+   "ini": 30.58,
+   "fin": 30.68
+  },
+  {
+   "palabra": "los",
+   "ini": 30.68,
+   "fin": 30.8
+  },
+  {
+   "palabra": "juegos",
+   "ini": 30.8,
+   "fin": 31.04
+  },
+  {
+   "palabra": "originales",
+   "ini": 31.04,
+   "fin": 31.72
+  },
+  {
+   "palabra": "seguían",
+   "ini": 31.72,
+   "fin": 32.02
+  },
+  {
+   "palabra": "ahí,",
+   "ini": 32.02,
+   "fin": 32.28
+  },
+  {
+   "palabra": "casi",
+   "ini": 32.44,
+   "fin": 32.6
+  },
+  {
+   "palabra": "20",
+   "ini": 32.6,
+   "fin": 32.92
+  },
+  {
+   "palabra": "años",
+   "ini": 32.92,
+   "fin": 33.16
+  },
+  {
+   "palabra": "después.",
+   "ini": 33.16,
+   "fin": 33.5
+  },
+  {
+   "palabra": "Los",
+   "ini": 33.86,
+   "fin": 34.02
+  },
+  {
+   "palabra": "jugadores",
+   "ini": 34.02,
+   "fin": 34.42
+  },
+  {
+   "palabra": "le",
+   "ini": 34.42,
+   "fin": 34.66
+  },
+  {
+   "palabra": "dieron",
+   "ini": 34.66,
+   "fin": 34.84
+  },
+  {
+   "palabra": "un",
+   "ini": 34.84,
+   "fin": 35.06
+  },
+  {
+   "palabra": "0,5",
+   "ini": 35.24,
+   "fin": 35.76
+  },
+  {
+   "palabra": "de",
+   "ini": 35.76,
+   "fin": 35.96
+  },
+  {
+   "palabra": "10,",
+   "ini": 35.96,
+   "fin": 36.22
+  },
+  {
+   "palabra": "una",
+   "ini": 36.42,
+   "fin": 36.6
+  },
+  {
+   "palabra": "de",
+   "ini": 36.6,
+   "fin": 36.72
+  },
+  {
+   "palabra": "las",
+   "ini": 36.72,
+   "fin": 36.84
+  },
+  {
+   "palabra": "notas",
+   "ini": 36.84,
+   "fin": 37.18
+  },
+  {
+   "palabra": "más",
+   "ini": 37.18,
+   "fin": 37.36
+  },
+  {
+   "palabra": "bajas",
+   "ini": 37.36,
+   "fin": 37.7
+  },
+  {
+   "palabra": "de",
+   "ini": 37.7,
+   "fin": 37.8
+  },
+  {
+   "palabra": "la",
+   "ini": 37.8,
+   "fin": 37.88
+  },
+  {
+   "palabra": "historia.",
+   "ini": 37.88,
+   "fin": 38.18
+  },
+  {
+   "palabra": "En",
+   "ini": 38.56,
+   "fin": 38.72
+  },
+  {
+   "palabra": "PC,",
+   "ini": 38.72,
+   "fin": 38.94
+  },
+  {
+   "palabra": "Rockstar",
+   "ini": 39.5,
+   "fin": 39.82
+  },
+  {
+   "palabra": "lo",
+   "ini": 39.82,
+   "fin": 40.02
+  },
+  {
+   "palabra": "retiró:",
+   "ini": 40.02,
+   "fin": 40.48
+  },
+  {
+   "palabra": "dentro",
+   "ini": 40.74,
+   "fin": 41.06
+  },
+  {
+   "palabra": "había",
+   "ini": 41.06,
+   "fin": 41.24
+  },
+  {
+   "palabra": "archivos",
+   "ini": 41.24,
+   "fin": 41.64
+  },
+  {
+   "palabra": "que",
+   "ini": 41.64,
+   "fin": 41.84
+  },
+  {
+   "palabra": "no",
+   "ini": 41.84,
+   "fin": 41.98
+  },
+  {
+   "palabra": "debían",
+   "ini": 41.98,
+   "fin": 42.26
+  },
+  {
+   "palabra": "estar.",
+   "ini": 42.26,
+   "fin": 42.58
+  },
+  {
+   "palabra": "Volvió",
+   "ini": 42.94,
+   "fin": 43.24
+  },
+  {
+   "palabra": "unos",
+   "ini": 43.24,
+   "fin": 43.4
+  },
+  {
+   "palabra": "días",
+   "ini": 43.4,
+   "fin": 43.66
+  },
+  {
+   "palabra": "después,",
+   "ini": 43.66,
+   "fin": 44.06
+  },
+  {
+   "palabra": "y",
+   "ini": 44.34,
+   "fin": 44.46
+  },
+  {
+   "palabra": "Rockstar",
+   "ini": 44.46,
+   "fin": 44.82
+  },
+  {
+   "palabra": "pidió",
+   "ini": 44.82,
+   "fin": 45.16
+  },
+  {
+   "palabra": "perdón",
+   "ini": 45.16,
+   "fin": 45.52
+  },
+  {
+   "palabra": "en",
+   "ini": 45.52,
+   "fin": 45.66
+  },
+  {
+   "palabra": "público.",
+   "ini": 45.66,
+   "fin": 46.02
+  },
+  {
+   "palabra": "Y",
+   "ini": 46.32,
+   "fin": 46.38
+  },
+  {
+   "palabra": "regaló",
+   "ini": 46.38,
+   "fin": 46.74
+  },
+  {
+   "palabra": "los",
+   "ini": 46.74,
+   "fin": 46.9
+  },
+  {
+   "palabra": "juegos",
+   "ini": 46.9,
+   "fin": 47.08
+  },
+  {
+   "palabra": "antiguos",
+   "ini": 47.08,
+   "fin": 47.68
+  },
+  {
+   "palabra": "a",
+   "ini": 47.68,
+   "fin": 47.8
+  },
+  {
+   "palabra": "quienes",
+   "ini": 47.8,
+   "fin": 47.9
+  },
+  {
+   "palabra": "lo",
+   "ini": 47.9,
+   "fin": 48.14
+  },
+  {
+   "palabra": "compraron",
+   "ini": 48.14,
+   "fin": 48.62
+  },
+  {
+   "palabra": "en",
+   "ini": 48.62,
+   "fin": 48.76
+  },
+  {
+   "palabra": "PC.",
+   "ini": 48.76,
+   "fin": 49.02
+  },
+  {
+   "palabra": "Síguenos",
+   "ini": 49.38,
+   "fin": 49.74
+  },
+  {
+   "palabra": "para",
+   "ini": 49.74,
+   "fin": 50.04
+  },
+  {
+   "palabra": "más",
+   "ini": 50.04,
+   "fin": 50.24
+  },
+  {
+   "palabra": "historias",
+   "ini": 50.24,
+   "fin": 50.74
+  },
+  {
+   "palabra": "de",
+   "ini": 50.74,
+   "fin": 50.86
+  },
+  {
+   "palabra": "videojuegos.",
+   "ini": 50.86,
+   "fin": 51.5
+  },
+  {
+   "palabra": "Sesenta",
+   "ini": 51.5,
+   "fin": 52.0
+  },
+  {
+   "palabra": "dólares",
+   "ini": 52.0,
+   "fin": 52.52
+  },
+  {
+   "palabra": "por",
+   "ini": 52.52,
+   "fin": 52.76
+  },
+  {
+   "palabra": "la",
+   "ini": 52.76,
+   "fin": 52.9
+  },
+  {
+   "palabra": "versión",
+   "ini": 52.9,
+   "fin": 53.2
+  },
+  {
+   "palabra": "definitiva…",
+   "ini": 53.2,
+   "fin": 53.94
+  },
+  {
+   "palabra": "y",
+   "ini": 54.1,
+   "fin": 54.18
+  },
+  {
+   "palabra": "la",
+   "ini": 54.18,
+   "fin": 54.28
+  },
+  {
+   "palabra": "solución",
+   "ini": 54.28,
+   "fin": 54.86
+  },
+  {
+   "palabra": "fue",
+   "ini": 54.86,
+   "fin": 55.02
+  },
+  {
+   "palabra": "devolverte",
+   "ini": 55.02,
+   "fin": 55.66
+  },
+  {
+   "palabra": "la",
+   "ini": 55.66,
+   "fin": 55.76
+  },
+  {
+   "palabra": "vieja.",
+   "ini": 55.76,
+   "fin": 56.16
+  }
+ ]
+}

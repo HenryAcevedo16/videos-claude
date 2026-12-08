@@ -36,7 +36,7 @@ y lo que el dueño del canal aprobó o pidió cambiar. Lo aprobado como **nivel 
 2. **Primera frase = gancho:** una escena o un hecho raro, **sin presentación** ("¡Varo, devuélveme mis legiones!"). Nada de "hola", "hoy les cuento".
 3. **Un protagonista** que "vive" la historia, y **Chispa** (personaje de la casa) que comenta 1–2 veces con una pregunta corta ("¿Qué pasó?", "¿Qué podría salir mal?").
    - **En los videos de videojuegos, Chispa no sale: la sustituye PIXEL** (ficha en la regla 5.11). En los de historia sigue Chispa.
-   - **Si el dueño dice que Pixel no sale** (pack.png y Zelda), va solo el narrador y él dice el «Síguenos» al final.
+   - **Si el dueño dice que Pixel no sale** (pack.png, Zelda y toda la serie «Lanzamientos desastrosos»), va solo el narrador y él dice el «Síguenos» antes de la última frase.
    - Pixel: **1–2 intervenciones**, frases de **8 palabras como máximo**, lenguaje gamer natural (jefe final, reiniciar, partida, nerfeo, lag, speedrun). **Nunca explica la historia:** solo pregunta o reacciona, y el narrador responde. Curioso y bromista, nunca cruel. Aparte de esas 1–2, Pixel puede decir **el CTA** ("Síguenos para más…") justo antes de la última frase del narrador: delante de un lugar del video, señalando el botón de suscribirse sin taparlo, con el letrero SÍGUENOS en cian (aprobado en Final Fantasy X).
 4. **Un chiste o sorpresa cada 5–10 s.** Un contador o reloj que avanza (años, días, soldados) si la historia lo permite.
 5. **Final con remate fuerte** en la última frase. Si se puede, que **enlace con el principio** (bucle). Sin "mira mi otro video".
@@ -251,7 +251,8 @@ y lo que el dueño del canal aprobó o pidió cambiar. Lo aprobado como **nivel 
 ## 15. Videos en Blender (short de Zelda v1 aprobado, diciembre de 2026)
 1. Mismo estilo del canal: cabeza blanca, contorno negro, color plano de 3 tonos con textura. Personajes: `motor3d/personajes.py`.
 2. Un video = `motor3d/<tema>.py` (una función por toma, atada a los segundos de la voz) + `escenas2d/<tema>.mjs` (letras, letreros y sonido encima de los cuadros).
-3. Fotos de revisión: `blender --background --factory-startup --python motor3d/<tema>.py -- <carpeta> --fotos 1.0,5.2 --escala 30`. Sin `--fotos` renderiza todos los cuadros a 30 fps.
+3. En esta PC Blender está en `E:\New Folder\blender.exe` (no está en el PATH) y la carpeta de salida se pasa **con la ruta completa**.
+   Fotos de revisión: `blender --background --factory-startup --python motor3d/<tema>.py -- <carpeta> --fotos 1.0,5.2 --escala 30`. Sin `--fotos` renderiza todos los cuadros a 30 fps.
 4. Grabar: `ZELDA_CUADROS=<carpeta> node motor2d/grabar.mjs escenas2d/zelda.mjs short salidas/zelda_v1.mp4 --fps 30`.
 5. **Pedido del dueño:** que salga en pantalla **todo (o casi todo) lo que se menciona**.
 6. Nada oficial del juego del que se habla: personajes, objetos y carátulas de diseño propio.

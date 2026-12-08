@@ -149,3 +149,11 @@ Lo que vamos aprendiendo al construir.
 - Un objeto en la mano (ocarina) va **debajo de la boca** para no tapar la cara.
 - Medidas v1: 20 cortes (22 por minuto), 29 cambios por minuto, toma más larga 4,8 s.
 - Pendiente de mejorar: personajes pequeños en algunas tomas abiertas; caminan poco.
+
+## GTA Trilogy (Blender, serie «Lanzamientos desastrosos») — v1 aprobada
+
+- Solo narrador. 57 s, 21 tomas, voz con el modelo gratis de Fish (la clave de la sesión estaba caducada: sirvió la guardada en Windows).
+- Medidas v1: 19 cortes (20/min), 27 cambios de imagen por minuto (meta 30–42), brillo 148 (meta 100–140), volumen −17,2 dB.
+- Las letras van a un 66 % de la altura: al encuadrar cada toma hay que calcular que **no tapen caras** (subir o bajar el punto al que mira la cámara).
+- Un letrero de pantalla (arriba) y un letrero 3D de la escena se pisan: en esas tomas se quita uno de los dos.
+- En Blender, algo cercano a la cámara se ve enorme y se corta: el público de primer plano se acerca más al centro.
