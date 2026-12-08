@@ -141,3 +141,11 @@ Lo que vamos aprendiendo al construir.
 - Los personajes en la sala van a `y: 1520` para que los subtítulos no les tapen la cara.
 - Grabar: 407 s para 66 s a 60 fps; 75 MB. Copia móvil con `-b:v 3400k`: 29 MB.
 - Lo que quedó flojo: las tomas de la lista y del monitor se mueven menos que las del paisaje; el cartel de MISIÓN queda pegado al borde derecho.
+
+## Zelda (primer short en Blender, diciembre de 2026)
+- Blender sin ventana (`--background`) renderiza 1.665 cuadros en unos 12 minutos y no se corta como la conexión en vivo.
+- Las letras, letreros y sonidos se reutilizan: `escenas2d/zelda.mjs` pone los cuadros de Blender como imagen de fondo.
+- Los brazos y curvas con contorno deben ser mallas; si no, al girar el personaje salen manchas negras.
+- Un objeto en la mano (ocarina) va **debajo de la boca** para no tapar la cara.
+- Medidas v1: 20 cortes (22 por minuto), 29 cambios por minuto, toma más larga 4,8 s.
+- Pendiente de mejorar: personajes pequeños en algunas tomas abiertas; caminan poco.

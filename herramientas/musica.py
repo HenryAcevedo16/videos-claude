@@ -178,7 +178,18 @@ def bit8(dura=0.5):  # Pixel entra o sale: escala rápida de ondas cuadradas (so
     return out
 
 
-EFECTOS = {'bit8': bit8, 'lluvia': lluvia, 'trueno': trueno, 'espadas': espadas, 'corte': corte, 'explosion': explosion, 'vuelo': vuelo, 'campana': campana, 'portazo': portazo, 'toldo': toldo, 'golpe': golpe, 'pasos': pasos}
+def ocarina(dura=1.0):  # flauta de barro: cuatro notas propias (no es ninguna melodía conocida)
+    n = int(dura * SR); out = np.zeros(n); L = n // 4
+    for k, m in enumerate([76, 81, 79, 84]):
+        t = np.arange(L) / SR
+        f = nota(m) * (1 + 0.006 * np.sin(2 * np.pi * 5.5 * t))
+        fase = 2 * np.pi * np.cumsum(f) / SR
+        env_n = np.minimum(1, t / 0.04) * np.minimum(1, (t[-1] - t) / 0.05)
+        out[k * L:(k + 1) * L] = (np.sin(fase) + 0.12 * np.sin(2 * fase)) * env_n * 0.5
+    return out
+
+
+EFECTOS = {'ocarina': ocarina, 'bit8': bit8, 'lluvia': lluvia, 'trueno': trueno, 'espadas': espadas, 'corte': corte, 'explosion': explosion, 'vuelo': vuelo, 'campana': campana, 'portazo': portazo, 'toldo': toldo, 'golpe': golpe, 'pasos': pasos}
 
 
 def mascara(n, tramos):  # 1 normal, 0 en los tramos, con bordes suaves de 0.15 s

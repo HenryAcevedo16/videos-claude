@@ -1,0 +1,800 @@
+{
+ "duracion": 54.7,
+ "palabras": [
+  {
+   "palabra": "¿Por",
+   "ini": 0.0,
+   "fin": 0.2
+  },
+  {
+   "palabra": "qué",
+   "ini": 0.2,
+   "fin": 0.3
+  },
+  {
+   "palabra": "tantos",
+   "ini": 0.3,
+   "fin": 0.64
+  },
+  {
+   "palabra": "dicen",
+   "ini": 0.64,
+   "fin": 0.9
+  },
+  {
+   "palabra": "que",
+   "ini": 0.9,
+   "fin": 1.1
+  },
+  {
+   "palabra": "este",
+   "ini": 1.1,
+   "fin": 1.26
+  },
+  {
+   "palabra": "juego",
+   "ini": 1.26,
+   "fin": 1.48
+  },
+  {
+   "palabra": "de",
+   "ini": 1.48,
+   "fin": 1.66
+  },
+  {
+   "palabra": "1998",
+   "ini": 1.66,
+   "fin": 2.2
+  },
+  {
+   "palabra": "es",
+   "ini": 2.2,
+   "fin": 3.38
+  },
+  {
+   "palabra": "el",
+   "ini": 3.38,
+   "fin": 3.48
+  },
+  {
+   "palabra": "mejor",
+   "ini": 3.48,
+   "fin": 3.78
+  },
+  {
+   "palabra": "de",
+   "ini": 3.78,
+   "fin": 3.9
+  },
+  {
+   "palabra": "la",
+   "ini": 3.9,
+   "fin": 4.0
+  },
+  {
+   "palabra": "historia?",
+   "ini": 4.0,
+   "fin": 4.34
+  },
+  {
+   "palabra": "Hay",
+   "ini": 4.66,
+   "fin": 4.9
+  },
+  {
+   "palabra": "3",
+   "ini": 4.9,
+   "fin": 5.14
+  },
+  {
+   "palabra": "razones.",
+   "ini": 5.14,
+   "fin": 5.62
+  },
+  {
+   "palabra": "Primero,",
+   "ini": 5.96,
+   "fin": 6.34
+  },
+  {
+   "palabra": "enseñó",
+   "ini": 6.5,
+   "fin": 6.92
+  },
+  {
+   "palabra": "cómo",
+   "ini": 6.92,
+   "fin": 7.08
+  },
+  {
+   "palabra": "se",
+   "ini": 7.08,
+   "fin": 7.26
+  },
+  {
+   "palabra": "pelea",
+   "ini": 7.26,
+   "fin": 7.6
+  },
+  {
+   "palabra": "en",
+   "ini": 7.6,
+   "fin": 7.72
+  },
+  {
+   "palabra": "3D.",
+   "ini": 7.72,
+   "fin": 8.07
+  },
+  {
+   "palabra": "Antes",
+   "ini": 8.07,
+   "fin": 8.42
+  },
+  {
+   "palabra": "de",
+   "ini": 8.42,
+   "fin": 8.62
+  },
+  {
+   "palabra": "Ocarina,",
+   "ini": 8.62,
+   "fin": 9.04
+  },
+  {
+   "palabra": "pelear",
+   "ini": 9.28,
+   "fin": 9.54
+  },
+  {
+   "palabra": "en",
+   "ini": 9.54,
+   "fin": 9.72
+  },
+  {
+   "palabra": "3D",
+   "ini": 9.72,
+   "fin": 10.12
+  },
+  {
+   "palabra": "solía",
+   "ini": 10.12,
+   "fin": 10.48
+  },
+  {
+   "palabra": "ser",
+   "ini": 10.48,
+   "fin": 10.68
+  },
+  {
+   "palabra": "un",
+   "ini": 10.68,
+   "fin": 10.84
+  },
+  {
+   "palabra": "caos:",
+   "ini": 10.84,
+   "fin": 11.28
+  },
+  {
+   "palabra": "no",
+   "ini": 11.5,
+   "fin": 11.62
+  },
+  {
+   "palabra": "sabías",
+   "ini": 11.62,
+   "fin": 11.98
+  },
+  {
+   "palabra": "a",
+   "ini": 11.98,
+   "fin": 12.18
+  },
+  {
+   "palabra": "quién",
+   "ini": 12.18,
+   "fin": 12.26
+  },
+  {
+   "palabra": "estabas",
+   "ini": 12.26,
+   "fin": 12.68
+  },
+  {
+   "palabra": "atacando.",
+   "ini": 12.68,
+   "fin": 13.22
+  },
+  {
+   "palabra": "Nintendo",
+   "ini": 13.46,
+   "fin": 13.84
+  },
+  {
+   "palabra": "creó",
+   "ini": 13.84,
+   "fin": 14.26
+  },
+  {
+   "palabra": "el",
+   "ini": 14.26,
+   "fin": 14.38
+  },
+  {
+   "palabra": "Z-targeting:",
+   "ini": 14.38,
+   "fin": 15.26
+  },
+  {
+   "palabra": "fijas",
+   "ini": 15.46,
+   "fin": 15.76
+  },
+  {
+   "palabra": "a",
+   "ini": 15.76,
+   "fin": 15.88
+  },
+  {
+   "palabra": "un",
+   "ini": 15.88,
+   "fin": 15.98
+  },
+  {
+   "palabra": "enemigo,",
+   "ini": 15.98,
+   "fin": 16.38
+  },
+  {
+   "palabra": "la",
+   "ini": 16.6,
+   "fin": 16.76
+  },
+  {
+   "palabra": "cámara",
+   "ini": 16.76,
+   "fin": 17.04
+  },
+  {
+   "palabra": "se",
+   "ini": 17.04,
+   "fin": 17.24
+  },
+  {
+   "palabra": "fija",
+   "ini": 17.24,
+   "fin": 17.46
+  },
+  {
+   "palabra": "en",
+   "ini": 17.46,
+   "fin": 17.64
+  },
+  {
+   "palabra": "él,",
+   "ini": 17.64,
+   "fin": 17.78
+  },
+  {
+   "palabra": "y",
+   "ini": 18.02,
+   "fin": 18.06
+  },
+  {
+   "palabra": "puedes",
+   "ini": 18.06,
+   "fin": 18.26
+  },
+  {
+   "palabra": "girar",
+   "ini": 18.26,
+   "fin": 18.6
+  },
+  {
+   "palabra": "alrededor",
+   "ini": 18.6,
+   "fin": 18.92
+  },
+  {
+   "palabra": "sin",
+   "ini": 18.92,
+   "fin": 19.32
+  },
+  {
+   "palabra": "perderlo.",
+   "ini": 19.32,
+   "fin": 19.9
+  },
+  {
+   "palabra": "Segundo,",
+   "ini": 20.06,
+   "fin": 20.52
+  },
+  {
+   "palabra": "su",
+   "ini": 20.8,
+   "fin": 20.88
+  },
+  {
+   "palabra": "historia",
+   "ini": 20.88,
+   "fin": 21.22
+  },
+  {
+   "palabra": "no",
+   "ini": 21.22,
+   "fin": 21.4
+  },
+  {
+   "palabra": "envejece.",
+   "ini": 21.4,
+   "fin": 21.94
+  },
+  {
+   "palabra": "Link",
+   "ini": 22.26,
+   "fin": 22.44
+  },
+  {
+   "palabra": "pierde",
+   "ini": 22.44,
+   "fin": 22.78
+  },
+  {
+   "palabra": "su",
+   "ini": 22.78,
+   "fin": 22.94
+  },
+  {
+   "palabra": "infancia,",
+   "ini": 22.94,
+   "fin": 23.4
+  },
+  {
+   "palabra": "viaja",
+   "ini": 23.74,
+   "fin": 23.94
+  },
+  {
+   "palabra": "7",
+   "ini": 23.94,
+   "fin": 24.18
+  },
+  {
+   "palabra": "años",
+   "ini": 24.18,
+   "fin": 24.5
+  },
+  {
+   "palabra": "al",
+   "ini": 24.5,
+   "fin": 24.7
+  },
+  {
+   "palabra": "futuro,",
+   "ini": 24.7,
+   "fin": 25.04
+  },
+  {
+   "palabra": "y",
+   "ini": 25.36,
+   "fin": 25.46
+  },
+  {
+   "palabra": "Hyrule",
+   "ini": 25.46,
+   "fin": 25.8
+  },
+  {
+   "palabra": "cambia",
+   "ini": 25.8,
+   "fin": 26.26
+  },
+  {
+   "palabra": "contigo.",
+   "ini": 26.26,
+   "fin": 26.76
+  },
+  {
+   "palabra": "Los",
+   "ini": 27.04,
+   "fin": 27.24
+  },
+  {
+   "palabra": "templos,",
+   "ini": 27.24,
+   "fin": 27.76
+  },
+  {
+   "palabra": "la",
+   "ini": 27.98,
+   "fin": 28.06
+  },
+  {
+   "palabra": "música,",
+   "ini": 28.06,
+   "fin": 28.42
+  },
+  {
+   "palabra": "los",
+   "ini": 28.8,
+   "fin": 28.94
+  },
+  {
+   "palabra": "personajes…",
+   "ini": 28.94,
+   "fin": 29.5
+  },
+  {
+   "palabra": "28",
+   "ini": 29.82,
+   "fin": 30.16
+  },
+  {
+   "palabra": "años",
+   "ini": 30.16,
+   "fin": 30.48
+  },
+  {
+   "palabra": "después,",
+   "ini": 30.48,
+   "fin": 30.86
+  },
+  {
+   "palabra": "todavía",
+   "ini": 31.12,
+   "fin": 31.44
+  },
+  {
+   "palabra": "se",
+   "ini": 31.44,
+   "fin": 31.62
+  },
+  {
+   "palabra": "sienten",
+   "ini": 31.62,
+   "fin": 31.98
+  },
+  {
+   "palabra": "vivos.",
+   "ini": 31.98,
+   "fin": 32.48
+  },
+  {
+   "palabra": "Y",
+   "ini": 32.64,
+   "fin": 32.72
+  },
+  {
+   "palabra": "tercero,",
+   "ini": 32.72,
+   "fin": 33.24
+  },
+  {
+   "palabra": "los",
+   "ini": 33.4,
+   "fin": 33.54
+  },
+  {
+   "palabra": "números",
+   "ini": 33.54,
+   "fin": 33.86
+  },
+  {
+   "palabra": "lo",
+   "ini": 33.86,
+   "fin": 34.06
+  },
+  {
+   "palabra": "confirman.",
+   "ini": 34.06,
+   "fin": 34.64
+  },
+  {
+   "palabra": "Fue",
+   "ini": 34.84,
+   "fin": 34.98
+  },
+  {
+   "palabra": "el",
+   "ini": 34.98,
+   "fin": 35.08
+  },
+  {
+   "palabra": "primer",
+   "ini": 35.08,
+   "fin": 35.3
+  },
+  {
+   "palabra": "juego",
+   "ini": 35.3,
+   "fin": 35.64
+  },
+  {
+   "palabra": "con",
+   "ini": 35.64,
+   "fin": 35.88
+  },
+  {
+   "palabra": "40",
+   "ini": 35.88,
+   "fin": 36.2
+  },
+  {
+   "palabra": "de",
+   "ini": 36.2,
+   "fin": 36.34
+  },
+  {
+   "palabra": "40",
+   "ini": 36.34,
+   "fin": 36.56
+  },
+  {
+   "palabra": "en",
+   "ini": 36.56,
+   "fin": 36.82
+  },
+  {
+   "palabra": "la",
+   "ini": 36.82,
+   "fin": 36.9
+  },
+  {
+   "palabra": "revista",
+   "ini": 36.9,
+   "fin": 37.28
+  },
+  {
+   "palabra": "Famitsu,",
+   "ini": 37.28,
+   "fin": 37.84
+  },
+  {
+   "palabra": "y",
+   "ini": 37.84,
+   "fin": 38.12
+  },
+  {
+   "palabra": "99",
+   "ini": 38.12,
+   "fin": 38.68
+  },
+  {
+   "palabra": "de",
+   "ini": 38.68,
+   "fin": 38.92
+  },
+  {
+   "palabra": "100",
+   "ini": 38.92,
+   "fin": 39.16
+  },
+  {
+   "palabra": "en",
+   "ini": 39.16,
+   "fin": 39.34
+  },
+  {
+   "palabra": "Metacritic.",
+   "ini": 39.34,
+   "fin": 40.14
+  },
+  {
+   "palabra": "Vendió",
+   "ini": 40.26,
+   "fin": 40.66
+  },
+  {
+   "palabra": "unos",
+   "ini": 40.66,
+   "fin": 40.82
+  },
+  {
+   "palabra": "7,6",
+   "ini": 40.82,
+   "fin": 41.76
+  },
+  {
+   "palabra": "millones",
+   "ini": 41.76,
+   "fin": 42.02
+  },
+  {
+   "palabra": "de",
+   "ini": 42.02,
+   "fin": 42.32
+  },
+  {
+   "palabra": "copias.",
+   "ini": 42.32,
+   "fin": 42.76
+  },
+  {
+   "palabra": "Y",
+   "ini": 43.04,
+   "fin": 43.1
+  },
+  {
+   "palabra": "en",
+   "ini": 43.1,
+   "fin": 43.2
+  },
+  {
+   "palabra": "2026,",
+   "ini": 43.2,
+   "fin": 44.02
+  },
+  {
+   "palabra": "ni",
+   "ini": 44.26,
+   "fin": 44.36
+  },
+  {
+   "palabra": "GTA",
+   "ini": 44.36,
+   "fin": 44.62
+  },
+  {
+   "palabra": "VI,",
+   "ini": 44.62,
+   "fin": 45.08
+  },
+  {
+   "palabra": "que",
+   "ini": 45.2,
+   "fin": 45.28
+  },
+  {
+   "palabra": "también",
+   "ini": 45.28,
+   "fin": 45.6
+  },
+  {
+   "palabra": "tiene",
+   "ini": 45.6,
+   "fin": 45.76
+  },
+  {
+   "palabra": "99,",
+   "ini": 45.76,
+   "fin": 46.44
+  },
+  {
+   "palabra": "le",
+   "ini": 46.8,
+   "fin": 46.9
+  },
+  {
+   "palabra": "ha",
+   "ini": 46.9,
+   "fin": 46.98
+  },
+  {
+   "palabra": "quitado",
+   "ini": 46.98,
+   "fin": 47.32
+  },
+  {
+   "palabra": "el",
+   "ini": 47.32,
+   "fin": 47.44
+  },
+  {
+   "palabra": "trono.",
+   "ini": 47.44,
+   "fin": 47.9
+  },
+  {
+   "palabra": "No",
+   "ini": 48.02,
+   "fin": 48.18
+  },
+  {
+   "palabra": "es",
+   "ini": 48.18,
+   "fin": 48.3
+  },
+  {
+   "palabra": "nostalgia.",
+   "ini": 48.3,
+   "fin": 48.82
+  },
+  {
+   "palabra": "Es",
+   "ini": 49.12,
+   "fin": 49.24
+  },
+  {
+   "palabra": "que",
+   "ini": 49.24,
+   "fin": 49.38
+  },
+  {
+   "palabra": "cambió",
+   "ini": 49.38,
+   "fin": 49.7
+  },
+  {
+   "palabra": "las",
+   "ini": 49.7,
+   "fin": 49.84
+  },
+  {
+   "palabra": "reglas,",
+   "ini": 49.84,
+   "fin": 50.24
+  },
+  {
+   "palabra": "y",
+   "ini": 50.48,
+   "fin": 50.54
+  },
+  {
+   "palabra": "nadie",
+   "ini": 50.54,
+   "fin": 50.74
+  },
+  {
+   "palabra": "las",
+   "ini": 50.74,
+   "fin": 50.9
+  },
+  {
+   "palabra": "ha",
+   "ini": 50.9,
+   "fin": 51.02
+  },
+  {
+   "palabra": "vuelto",
+   "ini": 51.02,
+   "fin": 51.3
+  },
+  {
+   "palabra": "a",
+   "ini": 51.3,
+   "fin": 51.38
+  },
+  {
+   "palabra": "cambiar",
+   "ini": 51.38,
+   "fin": 51.58
+  },
+  {
+   "palabra": "igual.",
+   "ini": 51.58,
+   "fin": 51.88
+  },
+  {
+   "palabra": "¡Síguenos",
+   "ini": 52.28,
+   "fin": 52.66
+  },
+  {
+   "palabra": "para",
+   "ini": 52.66,
+   "fin": 52.92
+  },
+  {
+   "palabra": "más",
+   "ini": 52.92,
+   "fin": 53.12
+  },
+  {
+   "palabra": "historias",
+   "ini": 53.12,
+   "fin": 53.66
+  },
+  {
+   "palabra": "de",
+   "ini": 53.66,
+   "fin": 53.74
+  },
+  {
+   "palabra": "videojuegos!",
+   "ini": 53.74,
+   "fin": 54.52
+  }
+ ]
+}
