@@ -195,3 +195,12 @@ Lo que vamos aprendiendo al construir.
 - Dos palabras con el mismo tiempo («a internet») dejaban la primera pegada en pantalla hasta el final: cada palabra empieza al menos 0,06 s después de la anterior.
 - Revisar que la cámara no quede dentro de un objeto (una palmera, el rizo delante del letrero del cielo).
 - Render: 62 s a 60 fps en unos 13 minutos (GPU por software). Volumen medio −18,3 dB.
+
+## Oppenheimer · parte 2 (v1, diciembre de 2026)
+- Mismo estilo que la parte 1 (motor 2D, solo narrador). Voz a pedido del dueño: Fish "voz de locutor" `3f45a7fd7a614655a61eb7027b955783` con `s2.1-pro-free` (la cuenta no tenía saldo).
+- Nuevos: `personajes/oppenheimer2.mjs` y `lugares/oppenheimer2.mjs` (expediente, desfile, junta, calle, audiencia, veredicto, pasillo, oficina).
+- Las letras caen a ~65 % del alto: las caras y los textos de los dibujos tienen que quedar encima o debajo de esa franja (se ajusta con `dy` o con la `y` del personaje).
+- El destello de `desierto({ luz })` deja la pantalla casi blanca ~1 s: si no es a propósito, `luz` se pone antes de que empiece la toma.
+- La prueba de estilo «maqueta» (`hyperframes/maqueta_prueba`) se mostró y el dueño prefirió seguir con el estilo de siempre.
+- Medidas: 56,8 s · 21 tomas · 60 fps · audio −17,7 dB de media y −2,2 de pico · 62 MB; copia móvil 25 MB. Grabar tardó 385 s.
+- Quedó flojo: el calendario de semanas se corta arriba en una toma y el sello RETIRADO queda un momento detrás de las letras.

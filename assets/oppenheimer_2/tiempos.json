@@ -1,0 +1,900 @@
+{
+ "duracion": 56.4,
+ "palabras": [
+  {
+   "palabra": "Le",
+   "ini": 0.0,
+   "fin": 0.24
+  },
+  {
+   "palabra": "dio",
+   "ini": 0.24,
+   "fin": 0.44
+  },
+  {
+   "palabra": "a",
+   "ini": 0.44,
+   "fin": 0.54
+  },
+  {
+   "palabra": "su",
+   "ini": 0.54,
+   "fin": 0.66
+  },
+  {
+   "palabra": "país",
+   "ini": 0.66,
+   "fin": 0.94
+  },
+  {
+   "palabra": "la",
+   "ini": 0.94,
+   "fin": 1.12
+  },
+  {
+   "palabra": "bomba",
+   "ini": 1.12,
+   "fin": 1.46
+  },
+  {
+   "palabra": "más",
+   "ini": 1.46,
+   "fin": 1.68
+  },
+  {
+   "palabra": "poderosa",
+   "ini": 1.68,
+   "fin": 2.16
+  },
+  {
+   "palabra": "de",
+   "ini": 2.16,
+   "fin": 2.28
+  },
+  {
+   "palabra": "la",
+   "ini": 2.28,
+   "fin": 2.38
+  },
+  {
+   "palabra": "historia…",
+   "ini": 2.38,
+   "fin": 2.7
+  },
+  {
+   "palabra": "y",
+   "ini": 2.98,
+   "fin": 3.06
+  },
+  {
+   "palabra": "su",
+   "ini": 3.06,
+   "fin": 3.2
+  },
+  {
+   "palabra": "país",
+   "ini": 3.2,
+   "fin": 3.4
+  },
+  {
+   "palabra": "lo",
+   "ini": 3.4,
+   "fin": 3.58
+  },
+  {
+   "palabra": "acusó",
+   "ini": 3.58,
+   "fin": 3.96
+  },
+  {
+   "palabra": "de",
+   "ini": 3.96,
+   "fin": 4.08
+  },
+  {
+   "palabra": "no",
+   "ini": 4.08,
+   "fin": 4.22
+  },
+  {
+   "palabra": "ser",
+   "ini": 4.22,
+   "fin": 4.44
+  },
+  {
+   "palabra": "de",
+   "ini": 4.44,
+   "fin": 4.6
+  },
+  {
+   "palabra": "fiar.",
+   "ini": 4.6,
+   "fin": 4.86
+  },
+  {
+   "palabra": "Segunda",
+   "ini": 5.02,
+   "fin": 5.38
+  },
+  {
+   "palabra": "parte",
+   "ini": 5.38,
+   "fin": 5.66
+  },
+  {
+   "palabra": "de",
+   "ini": 5.66,
+   "fin": 5.86
+  },
+  {
+   "palabra": "la",
+   "ini": 5.86,
+   "fin": 5.94
+  },
+  {
+   "palabra": "historia",
+   "ini": 5.94,
+   "fin": 6.26
+  },
+  {
+   "palabra": "de",
+   "ini": 6.26,
+   "fin": 6.44
+  },
+  {
+   "palabra": "Oppenheimer.",
+   "ini": 6.44,
+   "fin": 6.98
+  },
+  {
+   "palabra": "Después",
+   "ini": 7.22,
+   "fin": 7.48
+  },
+  {
+   "palabra": "de",
+   "ini": 7.48,
+   "fin": 7.68
+  },
+  {
+   "palabra": "la",
+   "ini": 7.68,
+   "fin": 7.78
+  },
+  {
+   "palabra": "prueba",
+   "ini": 7.78,
+   "fin": 8.02
+  },
+  {
+   "palabra": "en",
+   "ini": 8.02,
+   "fin": 8.2
+  },
+  {
+   "palabra": "el",
+   "ini": 8.2,
+   "fin": 8.3
+  },
+  {
+   "palabra": "desierto,",
+   "ini": 8.3,
+   "fin": 8.72
+  },
+  {
+   "palabra": "Oppenheimer",
+   "ini": 9.04,
+   "fin": 9.48
+  },
+  {
+   "palabra": "era",
+   "ini": 9.48,
+   "fin": 9.76
+  },
+  {
+   "palabra": "un",
+   "ini": 9.76,
+   "fin": 9.98
+  },
+  {
+   "palabra": "héroe",
+   "ini": 9.98,
+   "fin": 10.22
+  },
+  {
+   "palabra": "nacional.",
+   "ini": 10.22,
+   "fin": 10.56
+  },
+  {
+   "palabra": "Lo",
+   "ini": 10.9,
+   "fin": 10.98
+  },
+  {
+   "palabra": "llamaban",
+   "ini": 10.98,
+   "fin": 11.36
+  },
+  {
+   "palabra": "el",
+   "ini": 11.36,
+   "fin": 11.56
+  },
+  {
+   "palabra": "padre",
+   "ini": 11.56,
+   "fin": 11.78
+  },
+  {
+   "palabra": "de",
+   "ini": 11.78,
+   "fin": 11.96
+  },
+  {
+   "palabra": "la",
+   "ini": 11.96,
+   "fin": 12.1
+  },
+  {
+   "palabra": "bomba",
+   "ini": 12.1,
+   "fin": 12.4
+  },
+  {
+   "palabra": "atómica.",
+   "ini": 12.4,
+   "fin": 12.86
+  },
+  {
+   "palabra": "Pero",
+   "ini": 13.02,
+   "fin": 13.18
+  },
+  {
+   "palabra": "entonces",
+   "ini": 13.18,
+   "fin": 13.54
+  },
+  {
+   "palabra": "hizo",
+   "ini": 13.54,
+   "fin": 13.94
+  },
+  {
+   "palabra": "algo",
+   "ini": 13.94,
+   "fin": 14.16
+  },
+  {
+   "palabra": "que",
+   "ini": 14.16,
+   "fin": 14.32
+  },
+  {
+   "palabra": "molestó",
+   "ini": 14.32,
+   "fin": 14.76
+  },
+  {
+   "palabra": "a",
+   "ini": 14.76,
+   "fin": 14.86
+  },
+  {
+   "palabra": "mucha",
+   "ini": 14.86,
+   "fin": 15.06
+  },
+  {
+   "palabra": "gente",
+   "ini": 15.06,
+   "fin": 15.42
+  },
+  {
+   "palabra": "poderosa:",
+   "ini": 15.42,
+   "fin": 16.0
+  },
+  {
+   "palabra": "se",
+   "ini": 16.18,
+   "fin": 16.3
+  },
+  {
+   "palabra": "opuso",
+   "ini": 16.3,
+   "fin": 16.58
+  },
+  {
+   "palabra": "a",
+   "ini": 16.58,
+   "fin": 16.76
+  },
+  {
+   "palabra": "fabricar",
+   "ini": 16.76,
+   "fin": 17.2
+  },
+  {
+   "palabra": "una",
+   "ini": 17.2,
+   "fin": 17.34
+  },
+  {
+   "palabra": "bomba",
+   "ini": 17.34,
+   "fin": 17.7
+  },
+  {
+   "palabra": "todavía",
+   "ini": 17.7,
+   "fin": 18.0
+  },
+  {
+   "palabra": "más",
+   "ini": 18.0,
+   "fin": 18.36
+  },
+  {
+   "palabra": "destructiva,",
+   "ini": 18.36,
+   "fin": 18.96
+  },
+  {
+   "palabra": "la",
+   "ini": 19.18,
+   "fin": 19.28
+  },
+  {
+   "palabra": "de",
+   "ini": 19.28,
+   "fin": 19.38
+  },
+  {
+   "palabra": "hidrógeno.",
+   "ini": 19.38,
+   "fin": 19.96
+  },
+  {
+   "palabra": "Era",
+   "ini": 20.06,
+   "fin": 20.24
+  },
+  {
+   "palabra": "1954.",
+   "ini": 20.24,
+   "fin": 21.04
+  },
+  {
+   "palabra": "En",
+   "ini": 22.14,
+   "fin": 22.26
+  },
+  {
+   "palabra": "Estados",
+   "ini": 22.26,
+   "fin": 22.52
+  },
+  {
+   "palabra": "Unidos",
+   "ini": 22.52,
+   "fin": 22.9
+  },
+  {
+   "palabra": "había",
+   "ini": 22.9,
+   "fin": 23.24
+  },
+  {
+   "palabra": "pánico",
+   "ini": 23.24,
+   "fin": 23.74
+  },
+  {
+   "palabra": "a",
+   "ini": 23.74,
+   "fin": 23.84
+  },
+  {
+   "palabra": "los",
+   "ini": 23.84,
+   "fin": 23.96
+  },
+  {
+   "palabra": "espías",
+   "ini": 23.96,
+   "fin": 24.3
+  },
+  {
+   "palabra": "comunistas.",
+   "ini": 24.3,
+   "fin": 24.86
+  },
+  {
+   "palabra": "Y",
+   "ini": 25.14,
+   "fin": 25.24
+  },
+  {
+   "palabra": "a",
+   "ini": 25.24,
+   "fin": 25.32
+  },
+  {
+   "palabra": "Oppenheimer",
+   "ini": 25.32,
+   "fin": 25.86
+  },
+  {
+   "palabra": "lo",
+   "ini": 25.86,
+   "fin": 26.06
+  },
+  {
+   "palabra": "sometieron",
+   "ini": 26.06,
+   "fin": 26.54
+  },
+  {
+   "palabra": "a",
+   "ini": 26.54,
+   "fin": 26.74
+  },
+  {
+   "palabra": "una",
+   "ini": 26.74,
+   "fin": 26.88
+  },
+  {
+   "palabra": "audiencia",
+   "ini": 26.88,
+   "fin": 27.28
+  },
+  {
+   "palabra": "secreta.",
+   "ini": 27.28,
+   "fin": 27.84
+  },
+  {
+   "palabra": "Cuatro",
+   "ini": 27.84,
+   "fin": 28.24
+  },
+  {
+   "palabra": "semanas",
+   "ini": 28.24,
+   "fin": 28.56
+  },
+  {
+   "palabra": "de",
+   "ini": 28.56,
+   "fin": 28.82
+  },
+  {
+   "palabra": "preguntas",
+   "ini": 28.82,
+   "fin": 29.16
+  },
+  {
+   "palabra": "a",
+   "ini": 29.16,
+   "fin": 29.44
+  },
+  {
+   "palabra": "puerta",
+   "ini": 29.44,
+   "fin": 29.6
+  },
+  {
+   "palabra": "cerrada.",
+   "ini": 29.6,
+   "fin": 30.14
+  },
+  {
+   "palabra": "El",
+   "ini": 30.42,
+   "fin": 30.46
+  },
+  {
+   "palabra": "veredicto",
+   "ini": 30.46,
+   "fin": 30.98
+  },
+  {
+   "palabra": "fue",
+   "ini": 30.98,
+   "fin": 31.14
+  },
+  {
+   "palabra": "extraño:",
+   "ini": 31.14,
+   "fin": 31.66
+  },
+  {
+   "palabra": "era",
+   "ini": 31.78,
+   "fin": 31.96
+  },
+  {
+   "palabra": "leal",
+   "ini": 31.96,
+   "fin": 32.3
+  },
+  {
+   "palabra": "y",
+   "ini": 32.3,
+   "fin": 32.42
+  },
+  {
+   "palabra": "sabía",
+   "ini": 32.42,
+   "fin": 32.72
+  },
+  {
+   "palabra": "guardar",
+   "ini": 32.72,
+   "fin": 33.14
+  },
+  {
+   "palabra": "secretos…",
+   "ini": 33.14,
+   "fin": 33.7
+  },
+  {
+   "palabra": "pero",
+   "ini": 33.94,
+   "fin": 33.96
+  },
+  {
+   "palabra": "aun",
+   "ini": 33.96,
+   "fin": 34.12
+  },
+  {
+   "palabra": "así",
+   "ini": 34.12,
+   "fin": 34.36
+  },
+  {
+   "palabra": "le",
+   "ini": 34.36,
+   "fin": 34.48
+  },
+  {
+   "palabra": "quitaron",
+   "ini": 34.48,
+   "fin": 34.92
+  },
+  {
+   "palabra": "el",
+   "ini": 34.92,
+   "fin": 35.02
+  },
+  {
+   "palabra": "permiso",
+   "ini": 35.02,
+   "fin": 35.4
+  },
+  {
+   "palabra": "de",
+   "ini": 35.4,
+   "fin": 35.52
+  },
+  {
+   "palabra": "seguridad.",
+   "ini": 35.52,
+   "fin": 35.96
+  },
+  {
+   "palabra": "Nunca",
+   "ini": 36.22,
+   "fin": 36.5
+  },
+  {
+   "palabra": "lo",
+   "ini": 36.5,
+   "fin": 36.62
+  },
+  {
+   "palabra": "acusaron",
+   "ini": 36.62,
+   "fin": 37.06
+  },
+  {
+   "palabra": "de",
+   "ini": 37.06,
+   "fin": 37.2
+  },
+  {
+   "palabra": "filtrar",
+   "ini": 37.2,
+   "fin": 37.58
+  },
+  {
+   "palabra": "nada.",
+   "ini": 37.58,
+   "fin": 37.86
+  },
+  {
+   "palabra": "Pero",
+   "ini": 38.16,
+   "fin": 38.2
+  },
+  {
+   "palabra": "su",
+   "ini": 38.2,
+   "fin": 38.36
+  },
+  {
+   "palabra": "carrera",
+   "ini": 38.36,
+   "fin": 38.74
+  },
+  {
+   "palabra": "en",
+   "ini": 38.74,
+   "fin": 38.84
+  },
+  {
+   "palabra": "el",
+   "ini": 38.84,
+   "fin": 38.94
+  },
+  {
+   "palabra": "gobierno",
+   "ini": 38.94,
+   "fin": 39.18
+  },
+  {
+   "palabra": "se",
+   "ini": 39.18,
+   "fin": 39.5
+  },
+  {
+   "palabra": "acabó.",
+   "ini": 39.5,
+   "fin": 39.84
+  },
+  {
+   "palabra": "Murió",
+   "ini": 40.02,
+   "fin": 40.28
+  },
+  {
+   "palabra": "en",
+   "ini": 40.28,
+   "fin": 40.42
+  },
+  {
+   "palabra": "1967",
+   "ini": 40.42,
+   "fin": 41.36
+  },
+  {
+   "palabra": "sin",
+   "ini": 41.36,
+   "fin": 42.24
+  },
+  {
+   "palabra": "recuperarlo.",
+   "ini": 42.24,
+   "fin": 42.92
+  },
+  {
+   "palabra": "Hasta",
+   "ini": 43.06,
+   "fin": 43.24
+  },
+  {
+   "palabra": "que,",
+   "ini": 43.24,
+   "fin": 43.48
+  },
+  {
+   "palabra": "en",
+   "ini": 43.72,
+   "fin": 43.82
+  },
+  {
+   "palabra": "2022,",
+   "ini": 43.82,
+   "fin": 44.42
+  },
+  {
+   "palabra": "el",
+   "ini": 44.94,
+   "fin": 45.02
+  },
+  {
+   "palabra": "gobierno",
+   "ini": 45.02,
+   "fin": 45.22
+  },
+  {
+   "palabra": "admitió",
+   "ini": 45.22,
+   "fin": 45.9
+  },
+  {
+   "palabra": "que",
+   "ini": 45.9,
+   "fin": 46.06
+  },
+  {
+   "palabra": "el",
+   "ini": 46.06,
+   "fin": 46.18
+  },
+  {
+   "palabra": "proceso",
+   "ini": 46.18,
+   "fin": 46.5
+  },
+  {
+   "palabra": "estuvo",
+   "ini": 46.5,
+   "fin": 46.94
+  },
+  {
+   "palabra": "mal",
+   "ini": 46.94,
+   "fin": 47.18
+  },
+  {
+   "palabra": "hecho",
+   "ini": 47.18,
+   "fin": 47.44
+  },
+  {
+   "palabra": "y",
+   "ini": 47.44,
+   "fin": 47.68
+  },
+  {
+   "palabra": "que",
+   "ini": 47.68,
+   "fin": 47.78
+  },
+  {
+   "palabra": "todo",
+   "ini": 47.78,
+   "fin": 47.98
+  },
+  {
+   "palabra": "apuntaba",
+   "ini": 47.98,
+   "fin": 48.6
+  },
+  {
+   "palabra": "a",
+   "ini": 48.6,
+   "fin": 48.7
+  },
+  {
+   "palabra": "motivos",
+   "ini": 48.7,
+   "fin": 49.14
+  },
+  {
+   "palabra": "políticos.",
+   "ini": 49.14,
+   "fin": 49.7
+  },
+  {
+   "palabra": "55",
+   "ini": 49.92,
+   "fin": 50.32
+  },
+  {
+   "palabra": "años",
+   "ini": 50.32,
+   "fin": 50.94
+  },
+  {
+   "palabra": "tarde.",
+   "ini": 50.94,
+   "fin": 51.34
+  },
+  {
+   "palabra": "Síguenos",
+   "ini": 51.48,
+   "fin": 51.9
+  },
+  {
+   "palabra": "para",
+   "ini": 51.9,
+   "fin": 52.14
+  },
+  {
+   "palabra": "la",
+   "ini": 52.14,
+   "fin": 52.28
+  },
+  {
+   "palabra": "tercera",
+   "ini": 52.28,
+   "fin": 52.62
+  },
+  {
+   "palabra": "parte.",
+   "ini": 52.62,
+   "fin": 52.94
+  },
+  {
+   "palabra": "Porque",
+   "ini": 53.18,
+   "fin": 53.34
+  },
+  {
+   "palabra": "le",
+   "ini": 53.34,
+   "fin": 53.5
+  },
+  {
+   "palabra": "dio",
+   "ini": 53.5,
+   "fin": 53.7
+  },
+  {
+   "palabra": "a",
+   "ini": 53.7,
+   "fin": 53.8
+  },
+  {
+   "palabra": "su",
+   "ini": 53.8,
+   "fin": 53.94
+  },
+  {
+   "palabra": "país",
+   "ini": 53.94,
+   "fin": 54.2
+  },
+  {
+   "palabra": "la",
+   "ini": 54.2,
+   "fin": 54.38
+  },
+  {
+   "palabra": "bomba…",
+   "ini": 54.38,
+   "fin": 54.74
+  },
+  {
+   "palabra": "y",
+   "ini": 54.74,
+   "fin": 54.92
+  },
+  {
+   "palabra": "su",
+   "ini": 54.92,
+   "fin": 55.06
+  },
+  {
+   "palabra": "país",
+   "ini": 55.06,
+   "fin": 55.34
+  },
+  {
+   "palabra": "le",
+   "ini": 55.34,
+   "fin": 55.5
+  },
+  {
+   "palabra": "dio",
+   "ini": 55.5,
+   "fin": 55.66
+  },
+  {
+   "palabra": "la",
+   "ini": 55.66,
+   "fin": 55.8
+  },
+  {
+   "palabra": "espalda.",
+   "ini": 55.8,
+   "fin": 56.24
+  }
+ ]
+}
