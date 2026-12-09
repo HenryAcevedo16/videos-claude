@@ -185,3 +185,13 @@ Lo que vamos aprendiendo al construir.
 - Personajes con el molde de `motor2d/personajes/` usados en Hyperframes: `preparar.py` los junta con esbuild en `personajes.js` (global `PJ`) y se redibujan en cada cuadro desde la línea de tiempo.
 - El barrido de los cortes se quedaba pegado encima de todo: ocultarlo con `visibility` antes y después de cada pasada.
 - Pedido del dueño: **el render final se hace con Opus** (se para y se espera el cambio).
+
+## Sonic.exe · el creepypasta que se volvió juego (Hyperframes + three.js, estilo Ricks Clips, 60 fps) — v1 aprobado
+- Primer video al **estilo Ricks Clips** (regla 18): mundo 3D con personajes 2D, cámara sin cortes, una palabra a la vez, sin «síguenos». El dueño pidió hacerlo **en Hyperframes, no en Blender**: el 3D sale de three.js dentro de la página.
+- Guion nuevo: empieza con el hecho raro (Tom recibe el CD con «destrúyelo»), sigue con «Verás,» y termina en el giro que vuelve al principio (el disco que había que destruir acabó copiado en muchos juegos).
+- **En vertical la lente tiene que ir ancha (55–72°).** Con 30–46° el dueño lo vio «en formato de PC»: cada toma llenaba la pantalla con un solo objeto. Para acercarse, se mueve la cámara.
+- La cámara se calcula en cada cuadro desde la tabla `TOMAS`; con tweens de GSAP, al saltar a un segundo suelto la cámara salía en otro lugar.
+- Personajes 2D sobre el 3D: se proyecta el punto de los pies y el de la cabeza para sacar el tamaño. Hay que **ocultar a quien queda detrás de la cámara**; si no, aparece una cabeza gigante en el borde.
+- Dos palabras con el mismo tiempo («a internet») dejaban la primera pegada en pantalla hasta el final: cada palabra empieza al menos 0,06 s después de la anterior.
+- Revisar que la cámara no quede dentro de un objeto (una palmera, el rizo delante del letrero del cielo).
+- Render: 62 s a 60 fps en unos 13 minutos (GPU por software). Volumen medio −18,3 dB.

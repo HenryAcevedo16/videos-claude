@@ -274,3 +274,14 @@ Al terminar cada video se añade al final de `historias/<tema>.md` una sección 
 4. Se renderiza **primero solo el gancho** para que el dueño lo apruebe; después el resto.
 5. Estilo oscuro aprobado en Mokap (negro profundo, rojo y cian; brillo medio 48), por debajo del 100–140 de la regla 7.3. Vale cuando el dueño pide ese estilo.
 6. Voz usada: Fish «Rico anime puech», modelo gratis `s2.1-pro-free`.
+
+## 18. Estilo «Ricks Clips»: personajes 2D en un mundo 3D (pedido del dueño, diciembre de 2026, desde Sonic.exe; Brawl Stars se rehace así)
+Base: `investigacion/hoja_de_reglas_ricksclips.md`. Esta regla manda sobre las anteriores cuando chocan.
+1. **Mundo 3D de verdad en Hyperframes** (three.js dentro de la página; pedido del dueño: «es con hyperframe») (atardecer, cielos con nubes, desenfoque de fondo, brillo, colores muy saturados: naranjas y rojos contra azul). **Personajes 2D** de cabeza blanca (los de `motor2d/personajes/`), dibujados cuadro a cuadro y puestos en el mundo como planos que miran a la cámara. El personaje está **en el mismo lugar donde pasa el dato**.
+2. **Cámara que nunca corta:** vuela y gira por el escenario; cambia de lugar o encuadre cada **3–4 s**. 6 de cada 10 momentos va suave; el resto, acercamientos, giros o caídas rápidas.
+2b. **Lente ancha en vertical** (pedido del dueño, Sonic.exe: «hay partes que tienen mucho zoom»): en 9:16 la cámara ve poco a lo ancho, así que el campo de visión va entre **55° y 72°** y nunca se llena la pantalla con un solo objeto: siempre se ve el lugar alrededor. Para acercarse se mueve la cámara, no se cierra la lente.
+3. **Letras: una palabra a la vez**, blanca en negrita con borde oscuro, abajo en el centro, al ritmo de la voz. Casi ningún otro texto en pantalla.
+4. **Guion:** 60–67 s, **220–235 palabras**. La **primera frase es un hecho raro sobre el protagonista** (sin pregunta ni presentación), la segunda empieza con **«Verás,»** y explica. La **última frase es el giro** y el video **corta ahí**, con la imagen de remate. **Sin «síguenos» ni llamado a la acción** (reemplaza las reglas 2.3 y 2.5 en este estilo).
+5. Lo inventado o dudoso se sigue diciendo como tal en la voz (regla 2.6).
+6. **Cómo se arma** (ejemplo aprobado: `hyperframes/sonic_exe/mundo.js`, Sonic.exe v1): `entrada.mjs` junta three.js y los personajes en `libs.js`; cada lugar es un grupo 3D separado (a 100 unidades del otro) y solo se ve el lugar de la toma; la cámara sale de una tabla `TOMAS` (tiempo de la palabra, lugar, posición, a dónde mira, lente, tipo) calculada en cada cuadro, nunca con tweens; los personajes 2D se dibujan en SVG encima, en el punto 3D de sus pies proyectado a la pantalla. Para cambiar de lugar se usa un **barrido** (desenfoque y corrimiento de 0,3 s) o un **destello** blanco al entrar o salir de una pantalla. Render: unos 13 minutos para 62 s a 60 fps.
+

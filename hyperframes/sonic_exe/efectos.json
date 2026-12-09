@@ -1,0 +1,9 @@
+[
+  { "tipo": "silencio", "t": 0, "dura": 6.1 },
+  { "tipo": "vuelo", "t": 1.25, "dura": 0.5 },
+  { "tipo": "vuelo", "t": 1.95, "dura": 0.6 },
+  { "tipo": "golpe", "t": 4.06 },
+  { "tipo": "vuelo", "t": 4.45, "dura": 0.6 },
+  { "tipo": "golpe", "t": 5.3 },
+  { "tipo": "bit8", "t": 5.6 }
+]
