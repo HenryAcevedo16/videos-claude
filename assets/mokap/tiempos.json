@@ -1,0 +1,960 @@
+{
+ "duracion": 55.167,
+ "palabras": [
+  {
+   "palabra": "¿Cuál",
+   "ini": 0.0,
+   "fin": 0.24
+  },
+  {
+   "palabra": "es",
+   "ini": 0.24,
+   "fin": 0.38
+  },
+  {
+   "palabra": "el",
+   "ini": 0.38,
+   "fin": 0.48
+  },
+  {
+   "palabra": "personaje",
+   "ini": 0.48,
+   "fin": 0.9
+  },
+  {
+   "palabra": "más",
+   "ini": 0.9,
+   "fin": 1.18
+  },
+  {
+   "palabra": "raro",
+   "ini": 1.18,
+   "fin": 1.48
+  },
+  {
+   "palabra": "de",
+   "ini": 1.48,
+   "fin": 1.64
+  },
+  {
+   "palabra": "Mortal",
+   "ini": 1.64,
+   "fin": 1.88
+  },
+  {
+   "palabra": "Kombat?",
+   "ini": 1.88,
+   "fin": 2.28
+  },
+  {
+   "palabra": "No",
+   "ini": 2.52,
+   "fin": 2.64
+  },
+  {
+   "palabra": "es",
+   "ini": 2.64,
+   "fin": 2.76
+  },
+  {
+   "palabra": "un",
+   "ini": 2.76,
+   "fin": 2.88
+  },
+  {
+   "palabra": "dios",
+   "ini": 2.88,
+   "fin": 3.06
+  },
+  {
+   "palabra": "ni",
+   "ini": 3.06,
+   "fin": 3.24
+  },
+  {
+   "palabra": "un",
+   "ini": 3.24,
+   "fin": 3.34
+  },
+  {
+   "palabra": "monstruo",
+   "ini": 3.34,
+   "fin": 3.74
+  },
+  {
+   "palabra": "de",
+   "ini": 3.74,
+   "fin": 3.84
+  },
+  {
+   "palabra": "4",
+   "ini": 3.84,
+   "fin": 4.04
+  },
+  {
+   "palabra": "brazos.",
+   "ini": 4.04,
+   "fin": 4.48
+  },
+  {
+   "palabra": "Es",
+   "ini": 4.64,
+   "fin": 4.78
+  },
+  {
+   "palabra": "un",
+   "ini": 4.78,
+   "fin": 4.92
+  },
+  {
+   "palabra": "tipo",
+   "ini": 4.92,
+   "fin": 5.1
+  },
+  {
+   "palabra": "con",
+   "ini": 5.1,
+   "fin": 5.34
+  },
+  {
+   "palabra": "un",
+   "ini": 5.34,
+   "fin": 5.44
+  },
+  {
+   "palabra": "traje",
+   "ini": 5.44,
+   "fin": 5.7
+  },
+  {
+   "palabra": "lleno",
+   "ini": 5.7,
+   "fin": 6.0
+  },
+  {
+   "palabra": "de",
+   "ini": 6.0,
+   "fin": 6.14
+  },
+  {
+   "palabra": "bolitas.",
+   "ini": 6.14,
+   "fin": 6.54
+  },
+  {
+   "palabra": "Se",
+   "ini": 6.74,
+   "fin": 6.94
+  },
+  {
+   "palabra": "llama",
+   "ini": 6.94,
+   "fin": 7.2
+  },
+  {
+   "palabra": "Mokap.",
+   "ini": 7.2,
+   "fin": 7.7
+  },
+  {
+   "palabra": "Aparece",
+   "ini": 7.88,
+   "fin": 8.26
+  },
+  {
+   "palabra": "en",
+   "ini": 8.26,
+   "fin": 8.34
+  },
+  {
+   "palabra": "2002,",
+   "ini": 8.34,
+   "fin": 8.82
+  },
+  {
+   "palabra": "en",
+   "ini": 8.82,
+   "fin": 9.16
+  },
+  {
+   "palabra": "Deadly",
+   "ini": 9.16,
+   "fin": 9.5
+  },
+  {
+   "palabra": "Alliance,",
+   "ini": 9.5,
+   "fin": 9.82
+  },
+  {
+   "palabra": "como",
+   "ini": 9.82,
+   "fin": 10.2
+  },
+  {
+   "palabra": "personaje",
+   "ini": 10.2,
+   "fin": 10.66
+  },
+  {
+   "palabra": "secreto.",
+   "ini": 10.66,
+   "fin": 11.3
+  },
+  {
+   "palabra": "Sin",
+   "ini": 11.48,
+   "fin": 11.64
+  },
+  {
+   "palabra": "capa,",
+   "ini": 11.64,
+   "fin": 12.08
+  },
+  {
+   "palabra": "sin",
+   "ini": 12.22,
+   "fin": 12.32
+  },
+  {
+   "palabra": "armas",
+   "ini": 12.32,
+   "fin": 12.62
+  },
+  {
+   "palabra": "y",
+   "ini": 12.62,
+   "fin": 12.94
+  },
+  {
+   "palabra": "sin",
+   "ini": 12.94,
+   "fin": 13.08
+  },
+  {
+   "palabra": "venganza.",
+   "ini": 13.08,
+   "fin": 13.58
+  },
+  {
+   "palabra": "Según",
+   "ini": 13.8,
+   "fin": 14.08
+  },
+  {
+   "palabra": "su",
+   "ini": 14.08,
+   "fin": 14.2
+  },
+  {
+   "palabra": "biografía,",
+   "ini": 14.2,
+   "fin": 14.78
+  },
+  {
+   "palabra": "era",
+   "ini": 14.9,
+   "fin": 15.04
+  },
+  {
+   "palabra": "maestro",
+   "ini": 15.04,
+   "fin": 15.4
+  },
+  {
+   "palabra": "de",
+   "ini": 15.4,
+   "fin": 15.58
+  },
+  {
+   "palabra": "artes",
+   "ini": 15.58,
+   "fin": 15.84
+  },
+  {
+   "palabra": "marciales",
+   "ini": 15.84,
+   "fin": 16.3
+  },
+  {
+   "palabra": "en",
+   "ini": 16.3,
+   "fin": 16.4
+  },
+  {
+   "palabra": "Chicago.",
+   "ini": 16.4,
+   "fin": 16.68
+  },
+  {
+   "palabra": "Johnny",
+   "ini": 17.0,
+   "fin": 17.16
+  },
+  {
+   "palabra": "Cage",
+   "ini": 17.16,
+   "fin": 17.48
+  },
+  {
+   "palabra": "lo",
+   "ini": 17.48,
+   "fin": 17.7
+  },
+  {
+   "palabra": "llama",
+   "ini": 17.7,
+   "fin": 17.88
+  },
+  {
+   "palabra": "a",
+   "ini": 17.88,
+   "fin": 18.04
+  },
+  {
+   "palabra": "Hollywood",
+   "ini": 18.04,
+   "fin": 18.34
+  },
+  {
+   "palabra": "para",
+   "ini": 18.34,
+   "fin": 18.6
+  },
+  {
+   "palabra": "grabar",
+   "ini": 18.6,
+   "fin": 18.9
+  },
+  {
+   "palabra": "su",
+   "ini": 18.9,
+   "fin": 19.04
+  },
+  {
+   "palabra": "película",
+   "ini": 19.04,
+   "fin": 19.42
+  },
+  {
+   "palabra": "con",
+   "ini": 19.42,
+   "fin": 19.68
+  },
+  {
+   "palabra": "captura",
+   "ini": 19.68,
+   "fin": 20.02
+  },
+  {
+   "palabra": "de",
+   "ini": 20.02,
+   "fin": 20.16
+  },
+  {
+   "palabra": "movimiento.",
+   "ini": 20.16,
+   "fin": 20.52
+  },
+  {
+   "palabra": "Pero",
+   "ini": 20.86,
+   "fin": 21.06
+  },
+  {
+   "palabra": "Mokap",
+   "ini": 21.06,
+   "fin": 21.42
+  },
+  {
+   "palabra": "está",
+   "ini": 21.42,
+   "fin": 21.74
+  },
+  {
+   "palabra": "basado",
+   "ini": 21.74,
+   "fin": 22.1
+  },
+  {
+   "palabra": "en",
+   "ini": 22.1,
+   "fin": 22.22
+  },
+  {
+   "palabra": "una",
+   "ini": 22.22,
+   "fin": 22.36
+  },
+  {
+   "palabra": "persona",
+   "ini": 22.36,
+   "fin": 22.72
+  },
+  {
+   "palabra": "real:",
+   "ini": 22.72,
+   "fin": 23.04
+  },
+  {
+   "palabra": "Carlos",
+   "ini": 23.26,
+   "fin": 23.48
+  },
+  {
+   "palabra": "Pesina.",
+   "ini": 23.48,
+   "fin": 24.0
+  },
+  {
+   "palabra": "Carlos",
+   "ini": 24.22,
+   "fin": 24.5
+  },
+  {
+   "palabra": "fue",
+   "ini": 24.5,
+   "fin": 24.74
+  },
+  {
+   "palabra": "Raiden",
+   "ini": 24.74,
+   "fin": 25.06
+  },
+  {
+   "palabra": "en",
+   "ini": 25.06,
+   "fin": 25.26
+  },
+  {
+   "palabra": "los",
+   "ini": 25.26,
+   "fin": 25.36
+  },
+  {
+   "palabra": "primeros",
+   "ini": 25.36,
+   "fin": 25.78
+  },
+  {
+   "palabra": "juegos.",
+   "ini": 25.78,
+   "fin": 26.02
+  },
+  {
+   "palabra": "Y",
+   "ini": 26.32,
+   "fin": 26.44
+  },
+  {
+   "palabra": "trabajó",
+   "ini": 26.44,
+   "fin": 26.8
+  },
+  {
+   "palabra": "en",
+   "ini": 26.8,
+   "fin": 26.9
+  },
+  {
+   "palabra": "Midway",
+   "ini": 26.9,
+   "fin": 27.22
+  },
+  {
+   "palabra": "como",
+   "ini": 27.22,
+   "fin": 27.44
+  },
+  {
+   "palabra": "animador",
+   "ini": 27.44,
+   "fin": 27.86
+  },
+  {
+   "palabra": "y",
+   "ini": 27.86,
+   "fin": 28.0
+  },
+  {
+   "palabra": "artista",
+   "ini": 28.0,
+   "fin": 28.36
+  },
+  {
+   "palabra": "de",
+   "ini": 28.36,
+   "fin": 28.5
+  },
+  {
+   "palabra": "captura",
+   "ini": 28.5,
+   "fin": 28.86
+  },
+  {
+   "palabra": "de",
+   "ini": 28.86,
+   "fin": 28.98
+  },
+  {
+   "palabra": "movimiento.",
+   "ini": 28.98,
+   "fin": 29.3
+  },
+  {
+   "palabra": "Su",
+   "ini": 29.76,
+   "fin": 29.86
+  },
+  {
+   "palabra": "hermano",
+   "ini": 29.86,
+   "fin": 30.2
+  },
+  {
+   "palabra": "Daniel",
+   "ini": 30.2,
+   "fin": 30.44
+  },
+  {
+   "palabra": "era",
+   "ini": 30.44,
+   "fin": 30.8
+  },
+  {
+   "palabra": "Scorpion,",
+   "ini": 30.8,
+   "fin": 31.32
+  },
+  {
+   "palabra": "Sub-Zero",
+   "ini": 31.46,
+   "fin": 31.96
+  },
+  {
+   "palabra": "y",
+   "ini": 31.96,
+   "fin": 32.16
+  },
+  {
+   "palabra": "Johnny",
+   "ini": 32.16,
+   "fin": 32.38
+  },
+  {
+   "palabra": "Cage",
+   "ini": 32.38,
+   "fin": 32.72
+  },
+  {
+   "palabra": "en",
+   "ini": 32.72,
+   "fin": 32.94
+  },
+  {
+   "palabra": "el",
+   "ini": 32.94,
+   "fin": 33.06
+  },
+  {
+   "palabra": "primer",
+   "ini": 33.06,
+   "fin": 33.3
+  },
+  {
+   "palabra": "juego.",
+   "ini": 33.3,
+   "fin": 33.64
+  },
+  {
+   "palabra": "Así",
+   "ini": 33.8,
+   "fin": 33.96
+  },
+  {
+   "palabra": "que",
+   "ini": 33.96,
+   "fin": 34.12
+  },
+  {
+   "palabra": "los",
+   "ini": 34.12,
+   "fin": 34.24
+  },
+  {
+   "palabra": "creadores",
+   "ini": 34.24,
+   "fin": 34.64
+  },
+  {
+   "palabra": "pusieron",
+   "ini": 34.64,
+   "fin": 35.1
+  },
+  {
+   "palabra": "a",
+   "ini": 35.1,
+   "fin": 35.22
+  },
+  {
+   "palabra": "su",
+   "ini": 35.22,
+   "fin": 35.34
+  },
+  {
+   "palabra": "propio",
+   "ini": 35.34,
+   "fin": 35.52
+  },
+  {
+   "palabra": "actor",
+   "ini": 35.52,
+   "fin": 35.8
+  },
+  {
+   "palabra": "de",
+   "ini": 35.8,
+   "fin": 35.98
+  },
+  {
+   "palabra": "captura",
+   "ini": 35.98,
+   "fin": 36.34
+  },
+  {
+   "palabra": "de",
+   "ini": 36.34,
+   "fin": 36.46
+  },
+  {
+   "palabra": "movimiento",
+   "ini": 36.46,
+   "fin": 36.9
+  },
+  {
+   "palabra": "como",
+   "ini": 36.9,
+   "fin": 37.18
+  },
+  {
+   "palabra": "personaje",
+   "ini": 37.18,
+   "fin": 37.62
+  },
+  {
+   "palabra": "secreto.",
+   "ini": 37.62,
+   "fin": 38.24
+  },
+  {
+   "palabra": "Un",
+   "ini": 38.32,
+   "fin": 38.46
+  },
+  {
+   "palabra": "homenaje.",
+   "ini": 38.46,
+   "fin": 38.96
+  },
+  {
+   "palabra": "Y",
+   "ini": 39.2,
+   "fin": 39.26
+  },
+  {
+   "palabra": "en",
+   "ini": 39.26,
+   "fin": 39.36
+  },
+  {
+   "palabra": "la",
+   "ini": 39.36,
+   "fin": 39.44
+  },
+  {
+   "palabra": "historia,",
+   "ini": 39.44,
+   "fin": 39.74
+  },
+  {
+   "palabra": "Mokap",
+   "ini": 39.98,
+   "fin": 40.3
+  },
+  {
+   "palabra": "pelea",
+   "ini": 40.3,
+   "fin": 40.6
+  },
+  {
+   "palabra": "del",
+   "ini": 40.6,
+   "fin": 40.72
+  },
+  {
+   "palabra": "lado",
+   "ini": 40.72,
+   "fin": 40.9
+  },
+  {
+   "palabra": "del",
+   "ini": 40.9,
+   "fin": 41.08
+  },
+  {
+   "palabra": "bien…",
+   "ini": 41.08,
+   "fin": 41.3
+  },
+  {
+   "palabra": "aunque",
+   "ini": 41.52,
+   "fin": 41.7
+  },
+  {
+   "palabra": "no",
+   "ini": 41.7,
+   "fin": 41.9
+  },
+  {
+   "palabra": "cambia",
+   "ini": 41.9,
+   "fin": 42.24
+  },
+  {
+   "palabra": "el",
+   "ini": 42.24,
+   "fin": 42.28
+  },
+  {
+   "palabra": "resultado.",
+   "ini": 42.28,
+   "fin": 42.7
+  },
+  {
+   "palabra": "El",
+   "ini": 43.02,
+   "fin": 43.14
+  },
+  {
+   "palabra": "personaje",
+   "ini": 43.14,
+   "fin": 43.54
+  },
+  {
+   "palabra": "más",
+   "ini": 43.54,
+   "fin": 43.82
+  },
+  {
+   "palabra": "bizarro",
+   "ini": 43.82,
+   "fin": 44.24
+  },
+  {
+   "palabra": "de",
+   "ini": 44.24,
+   "fin": 44.34
+  },
+  {
+   "palabra": "Mortal",
+   "ini": 44.34,
+   "fin": 44.56
+  },
+  {
+   "palabra": "Kombat",
+   "ini": 44.56,
+   "fin": 45.02
+  },
+  {
+   "palabra": "no",
+   "ini": 45.02,
+   "fin": 45.26
+  },
+  {
+   "palabra": "nació",
+   "ini": 45.26,
+   "fin": 45.56
+  },
+  {
+   "palabra": "de",
+   "ini": 45.56,
+   "fin": 45.68
+  },
+  {
+   "palabra": "un",
+   "ini": 45.68,
+   "fin": 45.76
+  },
+  {
+   "palabra": "monstruo.",
+   "ini": 45.76,
+   "fin": 46.28
+  },
+  {
+   "palabra": "Nació",
+   "ini": 46.36,
+   "fin": 46.64
+  },
+  {
+   "palabra": "de",
+   "ini": 46.64,
+   "fin": 46.78
+  },
+  {
+   "palabra": "la",
+   "ini": 46.78,
+   "fin": 46.86
+  },
+  {
+   "palabra": "persona",
+   "ini": 46.86,
+   "fin": 47.18
+  },
+  {
+   "palabra": "que",
+   "ini": 47.18,
+   "fin": 47.4
+  },
+  {
+   "palabra": "movía",
+   "ini": 47.4,
+   "fin": 47.74
+  },
+  {
+   "palabra": "a",
+   "ini": 47.74,
+   "fin": 47.8
+  },
+  {
+   "palabra": "los",
+   "ini": 47.8,
+   "fin": 47.9
+  },
+  {
+   "palabra": "demás.",
+   "ini": 47.9,
+   "fin": 48.16
+  },
+  {
+   "palabra": "Si",
+   "ini": 48.46,
+   "fin": 48.56
+  },
+  {
+   "palabra": "quieres",
+   "ini": 48.56,
+   "fin": 48.8
+  },
+  {
+   "palabra": "otro",
+   "ini": 48.8,
+   "fin": 49.04
+  },
+  {
+   "palabra": "secreto",
+   "ini": 49.04,
+   "fin": 49.5
+  },
+  {
+   "palabra": "de",
+   "ini": 49.5,
+   "fin": 49.58
+  },
+  {
+   "palabra": "Mortal",
+   "ini": 49.58,
+   "fin": 49.8
+  },
+  {
+   "palabra": "Kombat,",
+   "ini": 49.8,
+   "fin": 50.28
+  },
+  {
+   "palabra": "sigue",
+   "ini": 50.46,
+   "fin": 50.66
+  },
+  {
+   "palabra": "la",
+   "ini": 50.66,
+   "fin": 50.84
+  },
+  {
+   "palabra": "cuenta.",
+   "ini": 50.84,
+   "fin": 51.12
+  },
+  {
+   "palabra": "¿Y",
+   "ini": 51.44,
+   "fin": 51.56
+  },
+  {
+   "palabra": "tú",
+   "ini": 51.56,
+   "fin": 51.68
+  },
+  {
+   "palabra": "sabías",
+   "ini": 51.68,
+   "fin": 52.08
+  },
+  {
+   "palabra": "que",
+   "ini": 52.08,
+   "fin": 52.24
+  },
+  {
+   "palabra": "el",
+   "ini": 52.24,
+   "fin": 52.32
+  },
+  {
+   "palabra": "personaje",
+   "ini": 52.32,
+   "fin": 52.64
+  },
+  {
+   "palabra": "más",
+   "ini": 52.64,
+   "fin": 52.96
+  },
+  {
+   "palabra": "raro",
+   "ini": 52.96,
+   "fin": 53.24
+  },
+  {
+   "palabra": "de",
+   "ini": 53.24,
+   "fin": 53.36
+  },
+  {
+   "palabra": "Mortal",
+   "ini": 53.36,
+   "fin": 53.6
+  },
+  {
+   "palabra": "Kombat",
+   "ini": 53.6,
+   "fin": 54.06
+  },
+  {
+   "palabra": "existe",
+   "ini": 54.06,
+   "fin": 54.38
+  },
+  {
+   "palabra": "de",
+   "ini": 54.38,
+   "fin": 54.68
+  },
+  {
+   "palabra": "verdad?",
+   "ini": 54.68,
+   "fin": 54.96
+  }
+ ]
+}

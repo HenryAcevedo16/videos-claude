@@ -256,3 +256,18 @@ y lo que el dueño del canal aprobó o pidió cambiar. Lo aprobado como **nivel 
 4. Grabar: `ZELDA_CUADROS=<carpeta> node motor2d/grabar.mjs escenas2d/zelda.mjs short salidas/zelda_v1.mp4 --fps 30`.
 5. **Pedido del dueño:** que salga en pantalla **todo (o casi todo) lo que se menciona**.
 6. Nada oficial del juego del que se habla: personajes, objetos y carátulas de diseño propio.
+
+## 16. Videos de terror de videojuegos en Blender (pedido del dueño, Poppy Playtime, diciembre de 2026)
+1. **Estilo terror puro** (no el de cabeza blanca): 3D estilizado oscuro, formas redondeadas, texturas de masa, metal oxidado, plástico y concreto. Paleta **verde azulado y magenta con negros profundos**. Luz principal de color + luz de contorno magenta + neones que parpadean.
+2. **60 fps**, Eevee, 1080x1920. Todo sale de Blender: un solo script `motor3d/<tema>.py` (una colección por escena, cámara con claves Bezier y marcadores de cámara), letras en una escena aparte «Letras» (cámara ortográfica) sumada en el compositor, y el audio en el Video Sequencer. Compositor: bloom, aberración cromática en los sustos, **frame de impacto de 2 cuadros en blanco y negro** en cada golpe, viñeta y grano.
+3. Voz de esta serie: Fish **«Rico anime puech»** `ad19d86e04b34fc0a6bfaddd78b35408`.
+4. Se renderiza **primero solo el gancho** para que el dueño lo apruebe; después el resto.
+5. Comando: `blender --background --factory-startup --python motor3d/poppy.py -- <salida.mp4 o carpeta> [--hasta seg] [--fotos 0,15,45] [--muestras 64] [--pct 100] [--blend ruta]`.
+
+## 17. Videos en Hyperframes, HTML a video (short de Mokap v1 aprobado, diciembre de 2026)
+1. Todo 2D: escenas en capas SVG con parallax, cámara continua dentro de cada escena y personajes con articulaciones. Todo lo mueve la línea de tiempo de GSAP (nada de relojes ni azar sin semilla).
+2. Proyecto en `hyperframes/<tema>/`. **1080x1920 a 60 fps**, render con el procesador (`--no-browser-gpu`).
+3. Orden: `python -I hyperframes/<tema>/preparar.py` (audios) → `npx --no-install hyperframes lint` → `snapshot --at ...` (fotos) → `render --fps 60 --quality high --no-browser-gpu --output <ruta completa>`.
+4. Se renderiza **primero solo el gancho** para que el dueño lo apruebe; después el resto.
+5. Estilo oscuro aprobado en Mokap (negro profundo, rojo y cian; brillo medio 48), por debajo del 100–140 de la regla 7.3. Vale cuando el dueño pide ese estilo.
+6. Voz usada: Fish «Rico anime puech», modelo gratis `s2.1-pro-free`.

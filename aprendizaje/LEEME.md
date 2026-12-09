@@ -157,3 +157,21 @@ Lo que vamos aprendiendo al construir.
 - Las letras van a un 66 % de la altura: al encuadrar cada toma hay que calcular que **no tapen caras** (subir o bajar el punto al que mira la cámara).
 - Un letrero de pantalla (arriba) y un letrero 3D de la escena se pisan: en esas tomas se quita uno de los dos.
 - En Blender, algo cercano a la cámara se ve enorme y se corta: el público de primer plano se acerca más al centro.
+
+## Poppy Playtime · el amigo hecho de 3 niños (Blender, terror, 60 fps) — gancho aprobado
+- Primer video de **terror puro** (pedido del dueño): sin cabeza blanca, paleta verde azulado + magenta y negros profundos. Todo sale de Blender: `motor3d/poppy.py` (10 colecciones, 31 tomas con marcadores de cámara, letras en una escena «Letras» ortográfica sumada en el compositor, voz en el Video Sequencer).
+- Voz «Rico anime puech» con el modelo gratis de Fish: 45,4 s (el guion estimaba 55 s). No se alargó sin permiso.
+- **Blender 5.3:** cada shape key nueva **empieza en 1**, no en 0. Si no se pone a 0, todas las caras se mezclan (la mascota salía triste y con la boca en forma de ojo). Se usa `clave_nueva()`.
+- **Vertical:** en un plano de 22 mm el ancho que se ve es la mitad del alto. Tres luces puestas en fila horizontal quedaban fuera del cuadro: en vertical se apilan **de arriba abajo**.
+- Una luz detrás de una pared no entra por una «ventana» pintada: la sala salía negra. Hace falta una luz de área dentro.
+- Lo que se pega a un hueso (grietas, objetos) se crea **antes** de mover el personaje; si no, queda corrido a un lado.
+- Pedido del dueño: brillo bajo a propósito (terror), pero la piel tiene que verse como piel: la luz principal de las caras va casi blanca, el color va en el contorno y el fondo.
+- Render: unos 3,3 s por cuadro (Eevee 64 muestras, niebla volumétrica, motion blur). Los cuadros se guardan en PNG para poder seguir si se corta, y después ffmpeg los une con la voz.
+
+## Mokap (primer video en Hyperframes, HTML a video)
+- Proyecto en `hyperframes/mokap/`: `index.html` + `actor.js` (rig con articulaciones), `gancho.js`, `resto.js`, `datos.js`.
+- Render en CPU: `npx --no-install hyperframes render hyperframes/mokap --fps 60 --quality high --no-browser-gpu --output <ruta completa>.mp4`. Revisar: `hyperframes lint` y `hyperframes snapshot --at 1,2,3`.
+- GSAP copiado al proyecto (no depende de internet). Escenas ocultas con `visibility`, no con `display`.
+- Ocultar SIEMPRE el último grupo de subtítulos de cada bloque (se quedaba pegado).
+- Un `<svg>` anidado hereda `overflow: visible`: para recortar hay que poner `style="overflow:hidden"`.
+- Volumen: voz 0.58, efectos 0.27, música 0.13 da una media de unos −16 dB.

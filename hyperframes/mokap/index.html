@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #05040a; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: Montserrat, sans-serif; font-weight: 900; }
+      .llena { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+      .llena svg { display: block; overflow: visible; }
+      #temblor { transform-origin: 540px 960px; }
+      #mundo { transform-origin: 540px 960px; }
+      #fondo, #medio, #personaje, #frente { transform-origin: 0 0; }
+      #fondo { filter: blur(2px); }
+      #frente { filter: blur(4px); }
+      #vineta { background: radial-gradient(ellipse 75% 62% at 50% 48%, rgba(0,0,0,0) 45%, rgba(0,0,0,.82) 100%); }
+      #grano { position: absolute; left: -100px; top: -100px; width: 1280px; height: 2120px; opacity: .07; mix-blend-mode: overlay; }
+      #rojo { background: radial-gradient(ellipse at 50% 48%, rgba(255,20,50,0) 30%, rgba(255,20,50,.95) 100%); opacity: 0; mix-blend-mode: screen; }
+      #lineas { opacity: 0; visibility: hidden; transform-origin: 540px 900px; }
+      .letra { color: #fff; -webkit-text-stroke: 16px #08060c; paint-order: stroke fill; text-shadow: 0 10px 24px rgba(0,0,0,.75); }
+      #titulo { position: absolute; left: 40px; width: 1000px; top: 190px; text-align: center; line-height: 1.04; font-size: 92px; transform-origin: 500px 160px; }
+      #titulo .raro { display: inline-block; color: #ff2d3f; font-size: 128px; vertical-align: -6px; }
+      #etiqueta { position: absolute; left: 44px; top: 70px; padding: 12px 26px; font-size: 34px; letter-spacing: 5px; color: #05040a; background: #19e6ff; border-radius: 8px; box-shadow: 0 0 30px rgba(25,230,255,.7); }
+      #sello4 { position: absolute; left: 790px; top: 400px; width: 230px; height: 230px; border-radius: 50%; background: #ff2d3f; border: 12px solid #fff; color: #fff; font-size: 160px; line-height: 200px; text-align: center; }
+      .grupo { position: absolute; left: 30px; width: 1020px; top: 1430px; text-align: center; font-size: 96px; line-height: 1.1; }
+      .grupo span { display: inline-block; margin: 0 8px; color: #fff; -webkit-text-stroke: 18px #08060c; paint-order: stroke fill; text-shadow: 0 10px 24px rgba(0,0,0,.8); }
+      .grupo span.clave { color: #ff2d3f; font-size: 120px; }
+      .escena, .escena > div { transform-origin: 0 0; }
+      .escena { transform-origin: 540px 960px; }
+      .c-fondo { filter: blur(2px); }
+      .c-frente { filter: blur(4px); }
+      .rot { position: absolute; left: 90px; width: 900px; text-align: center; font-size: 84px; line-height: 1.08; color: #fff; -webkit-text-stroke: 14px #08060c; paint-order: stroke fill; }
+      .rot b { color: #ff2d3f; }
+      .rot.caja { -webkit-text-stroke: 0; }
+      .rot.caja span { display: inline-block; padding: 16px 40px; background: #ff2d3f; border: 8px solid #fff; border-radius: 16px; box-shadow: 0 14px 40px rgba(0,0,0,.6); }
+      .rot.cian span { background: #19e6ff; color: #05040a; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="55.167" data-width="1080" data-height="1920">
+      <svg width="0" height="0" style="position:absolute">
+        <radialGradient id="halo"><stop offset="0" stop-color="#bff8ff" stop-opacity=".75"/><stop offset="1" stop-color="#19e6ff" stop-opacity="0"/></radialGradient>
+        <filter id="ca" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+          <feColorMatrix in="SourceGraphic" type="matrix" values="1 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0" result="r" />
+          <feOffset in="r" dx="-16" result="ro" />
+          <feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0  0 1 0 0 0  0 0 0 0 0  0 0 0 1 0" result="g" />
+          <feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 1 0 0  0 0 0 1 0" result="b" />
+          <feOffset in="b" dx="16" result="bo" />
+          <feBlend in="ro" in2="g" mode="screen" result="rg" />
+          <feBlend in="rg" in2="bo" mode="screen" />
+        </filter>
+      </svg>
+
+      <div id="temblor" class="llena">
+        <div id="mundo" class="llena">
+          <div id="e0" class="llena">
+          <div id="fondo" class="llena"></div>
+          <div id="medio" class="llena"></div>
+          <div id="personaje" class="llena"></div>
+          <div id="frente" class="llena"></div>
+          </div>
+        </div>
+      </div>
+      <div id="lineas" class="llena"></div>
+      <div id="rojo" class="llena"></div>
+      <div id="vineta" class="llena"></div>
+      <div id="grano"></div>
+
+      <div id="etiqueta">CONFLICTO</div>
+      <div id="titulo" class="letra">EL PERSONAJE<br />MÁS <span class="raro">RARO</span> DE<br />MORTAL KOMBAT</div>
+      <div id="sello4">4</div>
+      <div id="rotulos"></div>
+      <div id="subs"></div>
+
+      <audio id="voz" data-start="0" data-duration="55.167" data-track-index="1" data-volume="0.58" src="voz.wav"></audio>
+      <audio id="musica" data-start="0" data-duration="55.167" data-track-index="3" data-volume="0.13" src="musica.wav"></audio>
+      <audio id="efectos" data-start="0" data-duration="55.167" data-track-index="2" data-volume="0.27" src="efectos.wav"></audio>
+    </div>
+    <script src="actor.js"></script>
+    <script src="gancho.js"></script>
+    <script src="datos.js"></script>
+    <script src="resto.js"></script>
+  </body>
+</html>
