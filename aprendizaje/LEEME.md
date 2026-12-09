@@ -158,7 +158,7 @@ Lo que vamos aprendiendo al construir.
 - Un letrero de pantalla (arriba) y un letrero 3D de la escena se pisan: en esas tomas se quita uno de los dos.
 - En Blender, algo cercano a la cámara se ve enorme y se corta: el público de primer plano se acerca más al centro.
 
-## Poppy Playtime · el amigo hecho de 3 niños (Blender, terror, 60 fps) — gancho aprobado
+## Poppy Playtime · el amigo hecho de 3 niños (Blender, terror, 60 fps) — v1 aprobado
 - Primer video de **terror puro** (pedido del dueño): sin cabeza blanca, paleta verde azulado + magenta y negros profundos. Todo sale de Blender: `motor3d/poppy.py` (10 colecciones, 31 tomas con marcadores de cámara, letras en una escena «Letras» ortográfica sumada en el compositor, voz en el Video Sequencer).
 - Voz «Rico anime puech» con el modelo gratis de Fish: 45,4 s (el guion estimaba 55 s). No se alargó sin permiso.
 - **Blender 5.3:** cada shape key nueva **empieza en 1**, no en 0. Si no se pone a 0, todas las caras se mezclan (la mascota salía triste y con la boca en forma de ojo). Se usa `clave_nueva()`.
@@ -167,6 +167,8 @@ Lo que vamos aprendiendo al construir.
 - Lo que se pega a un hueso (grietas, objetos) se crea **antes** de mover el personaje; si no, queda corrido a un lado.
 - Pedido del dueño: brillo bajo a propósito (terror), pero la piel tiene que verse como piel: la luz principal de las caras va casi blanca, el color va en el contorno y el fondo.
 - Render: unos 3,3 s por cuadro (Eevee 64 muestras, niebla volumétrica, motion blur). Los cuadros se guardan en PNG para poder seguir si se corta, y después ffmpeg los une con la voz.
+- **v1 aprobado** tal como salió: 45,6 s, 2.736 cuadros en unas 2 h 20 min. El dueño lo aceptó sin música ni efectos de sonido.
+- Defecto que quedó: el plano de la cuba de masa en sepia (20,5–23 s) sale quemado de luz y tan cerca que parece papel doblado. En un flashback sepia se baja la luz y la cámara se aleja para que se vea la máquina entera; hay que revisarlo en las fotos antes del render final.
 
 ## Mokap (primer video en Hyperframes, HTML a video)
 - Proyecto en `hyperframes/mokap/`: `index.html` + `actor.js` (rig con articulaciones), `gancho.js`, `resto.js`, `datos.js`.
