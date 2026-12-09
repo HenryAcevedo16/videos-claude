@@ -14,7 +14,7 @@ y lo que el dueño del canal aprobó o pidió cambiar. Lo aprobado como **nivel 
 3. Siempre se le **enseña** el resultado: fotos de las tomas, una imagen de **antes y después** y el video (copia `_movil.mp4` de menos de 30 MB para que le llegue al teléfono).
 4. Se dice con honestidad **qué salió mal o qué falta**, aunque haya dicho que le gusta.
 5. Nada se instala, se publica ni se sube sin preguntarle primero.
-6. **Al empezar una sesión nueva, lo primero es preguntar qué modelo se va a usar.** Si el modelo puesto es Opus, se pregunta: "¿Seguimos con Opus o usamos Sonnet?" y se espera su respuesta antes de hacer nada más. Si el modelo puesto es Sonnet, no hace falta preguntar, pero **antes de renderizar** se le avisa por si quiere cambiar a Opus.
+6. **Al empezar una sesión nueva, lo primero es preguntar qué modelo se va a usar.** Si el modelo puesto es Opus, se pregunta: "¿Seguimos con Opus o usamos Sonnet?" y se espera su respuesta antes de hacer nada más. Si el modelo puesto es Sonnet, no hace falta preguntar, pero **antes de renderizar el video completo se para y se espera a que cambie a Opus** (pedido del dueño, Brawl Stars).
 
 ## 1. Orden de trabajo (siempre el mismo)
 | # | Paso | Sale | Quién aprueba |

@@ -175,3 +175,11 @@ Lo que vamos aprendiendo al construir.
 - Ocultar SIEMPRE el último grupo de subtítulos de cada bloque (se quedaba pegado).
 - Un `<svg>` anidado hereda `overflow: visible`: para recortar hay que poner `style="overflow:hidden"`.
 - Volumen: voz 0.58, efectos 0.27, música 0.13 da una media de unos −16 dB.
+
+## Brawl Stars · los niños perdidos de Starr Park (Hyperframes, 60 fps)
+- Comprobar datos: el plan decía «casi todos son huérfanos… y es canon» y era falso. Se vio el video del inversor (copia de fans) cuadro a cuadro con el navegador; Fandom no deja leerse automáticamente (402).
+- Al dueño no le gustó el primer final: se le dieron 3 finales a elegir. Pidió alargar a 55–60 s: se añadieron frases comprobadas y se aceleró la voz un 1,5 %.
+- La voz gratis de Fish cambia de tono entre frases (el dueño oyó «otra voz»): se graban 3 tomas y se elige la más pareja midiendo el tono cada 2 s.
+- Personajes con el molde de `motor2d/personajes/` usados en Hyperframes: `preparar.py` los junta con esbuild en `personajes.js` (global `PJ`) y se redibujan en cada cuadro desde la línea de tiempo.
+- El barrido de los cortes se quedaba pegado encima de todo: ocultarlo con `visibility` antes y después de cada pasada.
+- Pedido del dueño: **el render final se hace con Opus** (se para y se espera el cambio).

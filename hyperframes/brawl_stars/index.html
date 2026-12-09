@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #120a24; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: Montserrat, sans-serif; font-weight: 900; }
+      .llena { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+      .llena svg { display: block; overflow: visible; }
+      #temblor { transform-origin: 540px 960px; }
+      #mundo { transform-origin: 540px 1150px; }
+      #fondo { filter: blur(2px); }
+      #frente { filter: blur(4px); }
+      #vineta { background: radial-gradient(ellipse 80% 66% at 50% 52%, rgba(0,0,0,0) 55%, rgba(10,4,24,.7) 100%); }
+      #grano { position: absolute; left: -100px; top: -100px; width: 1280px; height: 2120px; opacity: .08; mix-blend-mode: overlay; }
+      .escena { transform-origin: 0 0; }
+      .c-f { filter: blur(2px); }
+      .c-d { filter: blur(3px); }
+      #barrido { position: absolute; left: -200px; top: 0; width: 1480px; height: 1920px; background: linear-gradient(100deg, transparent 15%, rgba(255,255,255,.85) 45%, #ffd23f 55%, transparent 85%); visibility: hidden; }
+      #cartela { position: absolute; left: 90px; width: 900px; top: 130px; text-align: center; font-size: 46px; color: #fff; opacity: 0; visibility: hidden; }
+      #cartela span { display: inline-block; padding: 16px 34px; background: #1b1030; border: 7px solid #ffd23f; border-radius: 16px; }
+      #destello { background: #fff; opacity: 0; }
+      #titulo { position: absolute; left: 40px; width: 1000px; top: 140px; text-align: center; font-size: 90px; line-height: 1.06; color: #fff; -webkit-text-stroke: 18px #1b1030; paint-order: stroke fill; text-shadow: 0 10px 24px rgba(0,0,0,.5); transform-origin: 500px 100px; }
+      #titulo b { display: inline-block; color: #ffd23f; font-size: 108px; }
+      .grupo { position: absolute; left: 90px; width: 900px; top: 1550px; text-align: center; font-size: 92px; line-height: 1.12; }
+      .grupo span { display: inline-block; margin: 0 10px; color: #fff; -webkit-text-stroke: 18px #1b1030; paint-order: stroke fill; text-shadow: 0 10px 24px rgba(0,0,0,.7); }
+      .grupo span.clave { color: #ff4d6a; font-size: 112px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="59.8" data-width="1080" data-height="1920">
+      <div id="temblor" class="llena">
+        <div id="mundo" class="llena">
+          <div id="fondo" class="llena"></div>
+          <div id="medio" class="llena"></div>
+          <div id="personajes" class="llena"></div>
+          <div id="frente" class="llena"></div>
+        </div>
+      </div>
+      <div id="vineta" class="llena"></div>
+      <div id="destello" class="llena"></div>
+      <div id="grano">
+        <svg width="1280" height="2120"><filter id="ruido"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" seed="5" /><feColorMatrix type="saturate" values="0" /></filter><rect width="1280" height="2120" filter="url(#ruido)" /></svg>
+      </div>
+      <div id="titulo">LOS NIÑOS <b>PERDIDOS</b><br />DE BRAWL STARS</div>
+      <div id="cartela"><span>VIDEO PARA INVERSORES</span></div>
+      <div id="barrido"></div>
+      <div id="subs"></div>
+
+      <audio id="voz" data-start="0" data-duration="59.8" data-track-index="1" data-volume="0.58" src="voz.wav"></audio>
+      <audio id="musica" data-start="0" data-duration="59.8" data-track-index="3" data-volume="0.13" src="musica.wav"></audio>
+      <audio id="efectos" data-start="0" data-duration="59.8" data-track-index="2" data-volume="0.27" src="efectos.wav"></audio>
+    </div>
+    <script src="personajes.js"></script>
+    <script src="gancho.js"></script>
+    <script src="resto.js"></script>
+  </body>
+</html>

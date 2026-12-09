@@ -1,0 +1,1125 @@
+{
+ "duracion": 59.8,
+ "palabras": [
+  {
+   "palabra": "¿Qué",
+   "ini": 0.0,
+   "fin": 0.2
+  },
+  {
+   "palabra": "pasaría",
+   "ini": 0.2,
+   "fin": 0.58
+  },
+  {
+   "palabra": "si",
+   "ini": 0.58,
+   "fin": 0.74
+  },
+  {
+   "palabra": "el",
+   "ini": 0.74,
+   "fin": 0.84
+  },
+  {
+   "palabra": "parque",
+   "ini": 0.84,
+   "fin": 1.1
+  },
+  {
+   "palabra": "más",
+   "ini": 1.1,
+   "fin": 1.28
+  },
+  {
+   "palabra": "alegre",
+   "ini": 1.28,
+   "fin": 1.64
+  },
+  {
+   "palabra": "de",
+   "ini": 1.64,
+   "fin": 1.76
+  },
+  {
+   "palabra": "Brawl",
+   "ini": 1.76,
+   "fin": 2.08
+  },
+  {
+   "palabra": "Stars",
+   "ini": 2.08,
+   "fin": 2.28
+  },
+  {
+   "palabra": "hiciera",
+   "ini": 2.28,
+   "fin": 2.8
+  },
+  {
+   "palabra": "desaparecer",
+   "ini": 2.8,
+   "fin": 3.4
+  },
+  {
+   "palabra": "a",
+   "ini": 3.4,
+   "fin": 3.5
+  },
+  {
+   "palabra": "los",
+   "ini": 3.5,
+   "fin": 3.66
+  },
+  {
+   "palabra": "padres",
+   "ini": 3.66,
+   "fin": 3.86
+  },
+  {
+   "palabra": "de",
+   "ini": 3.86,
+   "fin": 4.06
+  },
+  {
+   "palabra": "los",
+   "ini": 4.06,
+   "fin": 4.18
+  },
+  {
+   "palabra": "niños?",
+   "ini": 4.18,
+   "fin": 4.42
+  },
+  {
+   "palabra": "En",
+   "ini": 4.76,
+   "fin": 4.9
+  },
+  {
+   "palabra": "el",
+   "ini": 4.9,
+   "fin": 5.02
+  },
+  {
+   "palabra": "video",
+   "ini": 5.02,
+   "fin": 5.26
+  },
+  {
+   "palabra": "para",
+   "ini": 5.26,
+   "fin": 5.46
+  },
+  {
+   "palabra": "inversores",
+   "ini": 5.46,
+   "fin": 5.88
+  },
+  {
+   "palabra": "de",
+   "ini": 5.88,
+   "fin": 6.08
+  },
+  {
+   "palabra": "Starr",
+   "ini": 6.08,
+   "fin": 6.32
+  },
+  {
+   "palabra": "Park,",
+   "ini": 6.32,
+   "fin": 6.62
+  },
+  {
+   "palabra": "una",
+   "ini": 6.74,
+   "fin": 6.86
+  },
+  {
+   "palabra": "familia",
+   "ini": 6.86,
+   "fin": 7.26
+  },
+  {
+   "palabra": "se",
+   "ini": 7.26,
+   "fin": 7.46
+  },
+  {
+   "palabra": "sube",
+   "ini": 7.46,
+   "fin": 7.68
+  },
+  {
+   "palabra": "a",
+   "ini": 7.68,
+   "fin": 7.76
+  },
+  {
+   "palabra": "una",
+   "ini": 7.76,
+   "fin": 7.88
+  },
+  {
+   "palabra": "atracción.",
+   "ini": 7.88,
+   "fin": 8.34
+  },
+  {
+   "palabra": "Arranca.",
+   "ini": 8.58,
+   "fin": 8.98
+  },
+  {
+   "palabra": "Y",
+   "ini": 9.2,
+   "fin": 9.26
+  },
+  {
+   "palabra": "cuando",
+   "ini": 9.26,
+   "fin": 9.46
+  },
+  {
+   "palabra": "vuelve,",
+   "ini": 9.46,
+   "fin": 9.86
+  },
+  {
+   "palabra": "los",
+   "ini": 9.98,
+   "fin": 10.08
+  },
+  {
+   "palabra": "padres",
+   "ini": 10.08,
+   "fin": 10.34
+  },
+  {
+   "palabra": "ya",
+   "ini": 10.34,
+   "fin": 10.52
+  },
+  {
+   "palabra": "no",
+   "ini": 10.52,
+   "fin": 10.64
+  },
+  {
+   "palabra": "están:",
+   "ini": 10.64,
+   "fin": 10.88
+  },
+  {
+   "palabra": "solo",
+   "ini": 11.1,
+   "fin": 11.26
+  },
+  {
+   "palabra": "quedan",
+   "ini": 11.26,
+   "fin": 11.6
+  },
+  {
+   "palabra": "una",
+   "ini": 11.6,
+   "fin": 11.76
+  },
+  {
+   "palabra": "niña",
+   "ini": 11.76,
+   "fin": 12.1
+  },
+  {
+   "palabra": "y",
+   "ini": 12.1,
+   "fin": 12.26
+  },
+  {
+   "palabra": "un",
+   "ini": 12.26,
+   "fin": 12.4
+  },
+  {
+   "palabra": "niño",
+   "ini": 12.4,
+   "fin": 12.62
+  },
+  {
+   "palabra": "de",
+   "ini": 12.62,
+   "fin": 12.78
+  },
+  {
+   "palabra": "sudadera",
+   "ini": 12.78,
+   "fin": 13.2
+  },
+  {
+   "palabra": "verde.",
+   "ini": 13.2,
+   "fin": 13.46
+  },
+  {
+   "palabra": "Una",
+   "ini": 13.76,
+   "fin": 13.92
+  },
+  {
+   "palabra": "empleada",
+   "ini": 13.92,
+   "fin": 14.3
+  },
+  {
+   "palabra": "se",
+   "ini": 14.3,
+   "fin": 14.46
+  },
+  {
+   "palabra": "acerca",
+   "ini": 14.46,
+   "fin": 14.76
+  },
+  {
+   "palabra": "a",
+   "ini": 14.76,
+   "fin": 14.9
+  },
+  {
+   "palabra": "ellos,",
+   "ini": 14.9,
+   "fin": 15.08
+  },
+  {
+   "palabra": "y",
+   "ini": 15.26,
+   "fin": 15.34
+  },
+  {
+   "palabra": "el",
+   "ini": 15.34,
+   "fin": 15.46
+  },
+  {
+   "palabra": "presentador",
+   "ini": 15.46,
+   "fin": 15.96
+  },
+  {
+   "palabra": "sigue",
+   "ini": 15.96,
+   "fin": 16.22
+  },
+  {
+   "palabra": "sonriendo",
+   "ini": 16.22,
+   "fin": 16.74
+  },
+  {
+   "palabra": "mientras",
+   "ini": 16.74,
+   "fin": 16.94
+  },
+  {
+   "palabra": "dice",
+   "ini": 16.94,
+   "fin": 17.3
+  },
+  {
+   "palabra": "que",
+   "ini": 17.3,
+   "fin": 17.52
+  },
+  {
+   "palabra": "sus",
+   "ini": 17.52,
+   "fin": 17.66
+  },
+  {
+   "palabra": "atracciones",
+   "ini": 17.66,
+   "fin": 18.18
+  },
+  {
+   "palabra": "llegan",
+   "ini": 18.18,
+   "fin": 18.54
+  },
+  {
+   "palabra": "al",
+   "ini": 18.54,
+   "fin": 18.7
+  },
+  {
+   "palabra": "límite",
+   "ini": 18.7,
+   "fin": 18.94
+  },
+  {
+   "palabra": "de",
+   "ini": 18.94,
+   "fin": 19.08
+  },
+  {
+   "palabra": "la",
+   "ini": 19.08,
+   "fin": 19.18
+  },
+  {
+   "palabra": "seguridad.",
+   "ini": 19.18,
+   "fin": 19.52
+  },
+  {
+   "palabra": "Muchos",
+   "ini": 19.9,
+   "fin": 20.18
+  },
+  {
+   "palabra": "fans",
+   "ini": 20.18,
+   "fin": 20.42
+  },
+  {
+   "palabra": "creen",
+   "ini": 20.42,
+   "fin": 20.72
+  },
+  {
+   "palabra": "que",
+   "ini": 20.72,
+   "fin": 20.82
+  },
+  {
+   "palabra": "son",
+   "ini": 20.82,
+   "fin": 21.0
+  },
+  {
+   "palabra": "Nita",
+   "ini": 21.0,
+   "fin": 21.28
+  },
+  {
+   "palabra": "y",
+   "ini": 21.28,
+   "fin": 21.34
+  },
+  {
+   "palabra": "Leon.",
+   "ini": 21.34,
+   "fin": 21.5
+  },
+  {
+   "palabra": "Y",
+   "ini": 21.78,
+   "fin": 21.9
+  },
+  {
+   "palabra": "ese",
+   "ini": 21.9,
+   "fin": 22.08
+  },
+  {
+   "palabra": "video",
+   "ini": 22.08,
+   "fin": 22.36
+  },
+  {
+   "palabra": "hoy",
+   "ini": 22.36,
+   "fin": 22.7
+  },
+  {
+   "palabra": "está",
+   "ini": 22.7,
+   "fin": 22.9
+  },
+  {
+   "palabra": "oculto:",
+   "ini": 22.9,
+   "fin": 23.4
+  },
+  {
+   "palabra": "solo",
+   "ini": 23.54,
+   "fin": 23.72
+  },
+  {
+   "palabra": "quedan",
+   "ini": 23.72,
+   "fin": 24.04
+  },
+  {
+   "palabra": "copias",
+   "ini": 24.04,
+   "fin": 24.36
+  },
+  {
+   "palabra": "subidas",
+   "ini": 24.36,
+   "fin": 24.7
+  },
+  {
+   "palabra": "por",
+   "ini": 24.7,
+   "fin": 24.9
+  },
+  {
+   "palabra": "fans.",
+   "ini": 24.9,
+   "fin": 25.14
+  },
+  {
+   "palabra": "Lo",
+   "ini": 25.44,
+   "fin": 25.54
+  },
+  {
+   "palabra": "que",
+   "ini": 25.54,
+   "fin": 25.66
+  },
+  {
+   "palabra": "se",
+   "ini": 25.66,
+   "fin": 25.76
+  },
+  {
+   "palabra": "sabe",
+   "ini": 25.76,
+   "fin": 25.98
+  },
+  {
+   "palabra": "es",
+   "ini": 25.98,
+   "fin": 26.12
+  },
+  {
+   "palabra": "que",
+   "ini": 26.12,
+   "fin": 26.2
+  },
+  {
+   "palabra": "Nita",
+   "ini": 26.2,
+   "fin": 26.44
+  },
+  {
+   "palabra": "y",
+   "ini": 26.44,
+   "fin": 26.54
+  },
+  {
+   "palabra": "Leon",
+   "ini": 26.54,
+   "fin": 26.74
+  },
+  {
+   "palabra": "son",
+   "ini": 26.74,
+   "fin": 27.02
+  },
+  {
+   "palabra": "hijos",
+   "ini": 27.02,
+   "fin": 27.28
+  },
+  {
+   "palabra": "adoptivos",
+   "ini": 27.28,
+   "fin": 27.78
+  },
+  {
+   "palabra": "de",
+   "ini": 27.78,
+   "fin": 27.94
+  },
+  {
+   "palabra": "Bo.",
+   "ini": 27.94,
+   "fin": 28.1
+  },
+  {
+   "palabra": "Pero",
+   "ini": 28.26,
+   "fin": 28.44
+  },
+  {
+   "palabra": "que",
+   "ini": 28.44,
+   "fin": 28.58
+  },
+  {
+   "palabra": "sus",
+   "ini": 28.58,
+   "fin": 28.76
+  },
+  {
+   "palabra": "padres",
+   "ini": 28.76,
+   "fin": 28.98
+  },
+  {
+   "palabra": "murieron",
+   "ini": 28.98,
+   "fin": 29.46
+  },
+  {
+   "palabra": "en",
+   "ini": 29.46,
+   "fin": 29.62
+  },
+  {
+   "palabra": "el",
+   "ini": 29.62,
+   "fin": 29.76
+  },
+  {
+   "palabra": "parque",
+   "ini": 29.76,
+   "fin": 30.04
+  },
+  {
+   "palabra": "sigue",
+   "ini": 30.04,
+   "fin": 30.34
+  },
+  {
+   "palabra": "siendo",
+   "ini": 30.34,
+   "fin": 30.64
+  },
+  {
+   "palabra": "una",
+   "ini": 30.64,
+   "fin": 30.84
+  },
+  {
+   "palabra": "teoría.",
+   "ini": 30.84,
+   "fin": 31.32
+  },
+  {
+   "palabra": "Y",
+   "ini": 31.52,
+   "fin": 31.62
+  },
+  {
+   "palabra": "no",
+   "ini": 31.62,
+   "fin": 31.74
+  },
+  {
+   "palabra": "son",
+   "ini": 31.74,
+   "fin": 31.9
+  },
+  {
+   "palabra": "los",
+   "ini": 31.9,
+   "fin": 32.04
+  },
+  {
+   "palabra": "únicos.",
+   "ini": 32.04,
+   "fin": 32.36
+  },
+  {
+   "palabra": "A",
+   "ini": 32.68,
+   "fin": 32.87
+  },
+  {
+   "palabra": "Janet",
+   "ini": 32.87,
+   "fin": 33.06
+  },
+  {
+   "palabra": "y",
+   "ini": 33.06,
+   "fin": 33.25
+  },
+  {
+   "palabra": "Bonnie,",
+   "ini": 33.25,
+   "fin": 33.44
+  },
+  {
+   "palabra": "las",
+   "ini": 33.66,
+   "fin": 33.74
+  },
+  {
+   "palabra": "hermanas",
+   "ini": 33.74,
+   "fin": 34.08
+  },
+  {
+   "palabra": "del",
+   "ini": 34.08,
+   "fin": 34.3
+  },
+  {
+   "palabra": "show",
+   "ini": 34.3,
+   "fin": 34.48
+  },
+  {
+   "palabra": "de",
+   "ini": 34.48,
+   "fin": 34.6
+  },
+  {
+   "palabra": "acrobacias,",
+   "ini": 34.6,
+   "fin": 35.12
+  },
+  {
+   "palabra": "las",
+   "ini": 35.28,
+   "fin": 35.4
+  },
+  {
+   "palabra": "cuida",
+   "ini": 35.4,
+   "fin": 35.66
+  },
+  {
+   "palabra": "Stu,",
+   "ini": 35.66,
+   "fin": 35.94
+  },
+  {
+   "palabra": "un",
+   "ini": 36.22,
+   "fin": 36.34
+  },
+  {
+   "palabra": "robot",
+   "ini": 36.34,
+   "fin": 36.56
+  },
+  {
+   "palabra": "que",
+   "ini": 36.56,
+   "fin": 36.76
+  },
+  {
+   "palabra": "es",
+   "ini": 36.76,
+   "fin": 36.9
+  },
+  {
+   "palabra": "como",
+   "ini": 36.9,
+   "fin": 37.06
+  },
+  {
+   "palabra": "su",
+   "ini": 37.06,
+   "fin": 37.2
+  },
+  {
+   "palabra": "papá.",
+   "ini": 37.2,
+   "fin": 37.56
+  },
+  {
+   "palabra": "Y",
+   "ini": 37.74,
+   "fin": 37.84
+  },
+  {
+   "palabra": "Gus,",
+   "ini": 37.84,
+   "fin": 38.08
+  },
+  {
+   "palabra": "según",
+   "ini": 38.26,
+   "fin": 38.42
+  },
+  {
+   "palabra": "su",
+   "ini": 38.42,
+   "fin": 38.6
+  },
+  {
+   "palabra": "primera",
+   "ini": 38.6,
+   "fin": 38.84
+  },
+  {
+   "palabra": "descripción,",
+   "ini": 38.84,
+   "fin": 39.46
+  },
+  {
+   "palabra": "es",
+   "ini": 39.64,
+   "fin": 39.74
+  },
+  {
+   "palabra": "un",
+   "ini": 39.74,
+   "fin": 39.86
+  },
+  {
+   "palabra": "niño",
+   "ini": 39.86,
+   "fin": 40.04
+  },
+  {
+   "palabra": "que",
+   "ini": 40.04,
+   "fin": 40.22
+  },
+  {
+   "palabra": "se",
+   "ini": 40.22,
+   "fin": 40.36
+  },
+  {
+   "palabra": "perdió",
+   "ini": 40.36,
+   "fin": 40.7
+  },
+  {
+   "palabra": "siguiendo",
+   "ini": 40.7,
+   "fin": 41.04
+  },
+  {
+   "palabra": "un",
+   "ini": 41.04,
+   "fin": 41.16
+  },
+  {
+   "palabra": "perrito",
+   "ini": 41.16,
+   "fin": 41.48
+  },
+  {
+   "palabra": "de",
+   "ini": 41.48,
+   "fin": 41.62
+  },
+  {
+   "palabra": "globo.",
+   "ini": 41.62,
+   "fin": 41.94
+  },
+  {
+   "palabra": "Después",
+   "ini": 42.14,
+   "fin": 42.38
+  },
+  {
+   "palabra": "cambiaron",
+   "ini": 42.38,
+   "fin": 42.92
+  },
+  {
+   "palabra": "esa",
+   "ini": 42.92,
+   "fin": 43.12
+  },
+  {
+   "palabra": "descripción:",
+   "ini": 43.12,
+   "fin": 43.64
+  },
+  {
+   "palabra": "ahora",
+   "ini": 43.86,
+   "fin": 44.1
+  },
+  {
+   "palabra": "solo",
+   "ini": 44.1,
+   "fin": 44.32
+  },
+  {
+   "palabra": "dice",
+   "ini": 44.32,
+   "fin": 44.58
+  },
+  {
+   "palabra": "que",
+   "ini": 44.58,
+   "fin": 44.76
+  },
+  {
+   "palabra": "parece",
+   "ini": 44.76,
+   "fin": 45.0
+  },
+  {
+   "palabra": "tanto",
+   "ini": 45.0,
+   "fin": 45.32
+  },
+  {
+   "palabra": "un",
+   "ini": 45.32,
+   "fin": 45.5
+  },
+  {
+   "palabra": "niño",
+   "ini": 45.5,
+   "fin": 45.66
+  },
+  {
+   "palabra": "fantasma",
+   "ini": 45.66,
+   "fin": 46.2
+  },
+  {
+   "palabra": "que",
+   "ini": 46.2,
+   "fin": 46.4
+  },
+  {
+   "palabra": "muchos",
+   "ini": 46.4,
+   "fin": 46.64
+  },
+  {
+   "palabra": "lo",
+   "ini": 46.64,
+   "fin": 46.84
+  },
+  {
+   "palabra": "confunden",
+   "ini": 46.84,
+   "fin": 47.24
+  },
+  {
+   "palabra": "con",
+   "ini": 47.24,
+   "fin": 47.44
+  },
+  {
+   "palabra": "uno.",
+   "ini": 47.44,
+   "fin": 47.7
+  },
+  {
+   "palabra": "Brawl",
+   "ini": 47.98,
+   "fin": 48.26
+  },
+  {
+   "palabra": "Stars",
+   "ini": 48.26,
+   "fin": 48.44
+  },
+  {
+   "palabra": "parece",
+   "ini": 48.44,
+   "fin": 48.8
+  },
+  {
+   "palabra": "un",
+   "ini": 48.8,
+   "fin": 48.98
+  },
+  {
+   "palabra": "juego",
+   "ini": 48.98,
+   "fin": 49.12
+  },
+  {
+   "palabra": "alegre",
+   "ini": 49.12,
+   "fin": 49.48
+  },
+  {
+   "palabra": "de",
+   "ini": 49.48,
+   "fin": 49.62
+  },
+  {
+   "palabra": "colores,",
+   "ini": 49.62,
+   "fin": 50.0
+  },
+  {
+   "palabra": "pero",
+   "ini": 50.16,
+   "fin": 50.3
+  },
+  {
+   "palabra": "varios",
+   "ini": 50.3,
+   "fin": 50.58
+  },
+  {
+   "palabra": "de",
+   "ini": 50.58,
+   "fin": 50.72
+  },
+  {
+   "palabra": "sus",
+   "ini": 50.72,
+   "fin": 50.86
+  },
+  {
+   "palabra": "niños",
+   "ini": 50.86,
+   "fin": 51.12
+  },
+  {
+   "palabra": "no",
+   "ini": 51.12,
+   "fin": 51.48
+  },
+  {
+   "palabra": "tienen",
+   "ini": 51.48,
+   "fin": 51.7
+  },
+  {
+   "palabra": "a",
+   "ini": 51.7,
+   "fin": 51.88
+  },
+  {
+   "palabra": "sus",
+   "ini": 51.88,
+   "fin": 52.0
+  },
+  {
+   "palabra": "papás.",
+   "ini": 52.0,
+   "fin": 52.34
+  },
+  {
+   "palabra": "Y",
+   "ini": 52.58,
+   "fin": 52.66
+  },
+  {
+   "palabra": "aun",
+   "ini": 52.66,
+   "fin": 52.74
+  },
+  {
+   "palabra": "así",
+   "ini": 52.74,
+   "fin": 52.96
+  },
+  {
+   "palabra": "los",
+   "ini": 52.96,
+   "fin": 53.1
+  },
+  {
+   "palabra": "ves",
+   "ini": 53.1,
+   "fin": 53.28
+  },
+  {
+   "palabra": "peleando",
+   "ini": 53.28,
+   "fin": 53.72
+  },
+  {
+   "palabra": "y",
+   "ini": 53.72,
+   "fin": 53.82
+  },
+  {
+   "palabra": "sonriendo.",
+   "ini": 53.82,
+   "fin": 54.26
+  },
+  {
+   "palabra": "Síguenos",
+   "ini": 54.56,
+   "fin": 54.86
+  },
+  {
+   "palabra": "para",
+   "ini": 54.86,
+   "fin": 55.06
+  },
+  {
+   "palabra": "más",
+   "ini": 55.06,
+   "fin": 55.26
+  },
+  {
+   "palabra": "historias",
+   "ini": 55.26,
+   "fin": 55.68
+  },
+  {
+   "palabra": "así.",
+   "ini": 55.68,
+   "fin": 55.94
+  },
+  {
+   "palabra": "Porque",
+   "ini": 56.1,
+   "fin": 56.3
+  },
+  {
+   "palabra": "en",
+   "ini": 56.3,
+   "fin": 56.46
+  },
+  {
+   "palabra": "Starr",
+   "ini": 56.46,
+   "fin": 56.66
+  },
+  {
+   "palabra": "Park,",
+   "ini": 56.66,
+   "fin": 57.04
+  },
+  {
+   "palabra": "cuando",
+   "ini": 57.14,
+   "fin": 57.28
+  },
+  {
+   "palabra": "termina",
+   "ini": 57.28,
+   "fin": 57.72
+  },
+  {
+   "palabra": "la",
+   "ini": 57.72,
+   "fin": 57.8
+  },
+  {
+   "palabra": "partida…",
+   "ini": 57.8,
+   "fin": 58.24
+  },
+  {
+   "palabra": "nadie",
+   "ini": 58.44,
+   "fin": 58.64
+  },
+  {
+   "palabra": "viene",
+   "ini": 58.64,
+   "fin": 58.88
+  },
+  {
+   "palabra": "a",
+   "ini": 58.88,
+   "fin": 59.0
+  },
+  {
+   "palabra": "recogerlos.",
+   "ini": 59.0,
+   "fin": 59.56
+  }
+ ]
+}
