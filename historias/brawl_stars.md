@@ -72,3 +72,41 @@ Fuentes:
 - Motor recomendado: **Hyperframes** (como Mokap), 1080x1920 a 60 fps, en `hyperframes/brawl_stars/`.
 - Solo narrador, sin Pixel.
 - Nada oficial del juego: personajes, objetos, parque y logos de diseño propio (regla 15.6). Las muertes no se muestran.
+
+## Publicación
+
+### Títulos (recomendado el 1)
+1. ¿Qué les pasó a los PADRES de los niños de Brawl Stars?😳
+2. Los niños PERDIDOS de Brawl Stars… ¿dónde están sus papás?😳
+3. El video OCULTO de Starr Park que nadie te explicó😳
+
+### YouTube Shorts
+**Título:** ¿Qué les pasó a los PADRES de los niños de Brawl Stars?😳 #shorts
+
+**Descripción:**
+En el video para inversores de Starr Park, una familia se sube a una atracción… y solo vuelven los niños. Muchos fans creen que son Nita y Leon.
+
+Lo confirmado: Nita y Leon son hijos adoptivos de Bo, y Stu cuida a Janet y Bonnie como un papá. Lo que es teoría: que los padres de Nita y Leon murieron en el parque. Te contamos qué es dato y qué es teoría de fans.
+
+⚠️ Video de fans hecho con dibujos propios. No es contenido oficial de Supercell.
+
+#brawlstars #starrpark #lorebrawlstars #nita #leon #teoria #shorts
+
+### TikTok
+¿Qué les pasó a los padres de los niños de Brawl Stars? 😳 En el video para inversores de Starr Park solo vuelven los niños… Lo confirmado y lo que es teoría de fans 👀 (dibujos propios, no oficial) #brawlstars #starrpark #brawlstarslore #nita #leon #gus #teoria #fyp #parati
+
+### Facebook (Reels)
+¿Qué les pasó a los padres de los niños de Brawl Stars? 😳
+
+En el video para inversores de Starr Park, una familia se sube a una atracción y solo vuelven los niños. Muchos fans creen que son Nita y Leon. Lo que sí se sabe: son hijos adoptivos de Bo. Que sus padres murieron en el parque sigue siendo una teoría.
+
+¿Tú qué crees? Te leo en los comentarios 👇
+
+(Video de fans con dibujos propios. No es contenido oficial de Supercell.)
+#brawlstars #starrpark #gaming #teoria
+
+### Palabras clave (etiquetas de YouTube)
+brawl stars, brawl stars lore, starr park, historia de brawl stars, teoria brawl stars, nita y leon, padres de nita y leon, bo brawl stars, janet y bonnie, stu brawl stars, gus brawl stars, video inversores starr park, secretos de brawl stars, brawl stars explicado, brawl stars curiosidades
+
+### Prompt para la miniatura (vertical 9:16, 1080×1920)
+Ilustración plana estilo caricatura con contorno negro grueso. Personajes de cabeza redonda blanca, ojos de punto y cuerpo pequeño (diseños originales, NO personajes ni logos de Brawl Stars). De noche, frente a la entrada morada de un parque de diversiones apagado con un letrero rojo vacío, una noria oscura al fondo y banderines de colores. En el centro, dos niños solos y asustados: una niña con gorro de fiesta rosa con estrella amarilla y vestido celeste, que abraza un osito café; y un niño con sudadera verde y la capucha puesta. A sus lados, dos siluetas blancas punteadas de adultos con un gran signo de pregunta. Luz de un farol amarillo sobre los niños, el resto en sombras moradas. Arriba, texto grande en blanco con borde oscuro: «¿Y SUS PADRES?» con «PADRES» en amarillo. Colores vivos, mucho contraste y sin otras letras ni marcas de agua.

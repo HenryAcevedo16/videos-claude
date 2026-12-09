@@ -227,6 +227,9 @@ y lo que el dueño del canal aprobó o pidió cambiar. Lo aprobado como **nivel 
    - en palabras sencillas: qué cambió, qué medidas salieron y qué falta.
 5. Versiones: `_v2`, `_v3`… **Nunca se borra la versión anterior** hasta que el dueño apruebe la nueva.
 
+## 12b. Textos para publicar (pedido del dueño, Brawl Stars)
+Al terminar cada video se añade al final de `historias/<tema>.md` una sección **Publicación** con: 3 títulos (se recomienda uno), descripción para **YouTube Shorts**, **TikTok** y **Facebook**, palabras clave (etiquetas de YouTube) y el **prompt de la miniatura** (vertical 9:16, estilo del canal, sin personajes ni logos oficiales). Los textos no afirman nada que el video diga que es teoría.
+
 ## 13. Guardar y subir a GitHub
 1. Repositorio: `https://github.com/HenryAcevedo16/videos-claude`, rama `main`.
 2. **Nunca se sube:**
