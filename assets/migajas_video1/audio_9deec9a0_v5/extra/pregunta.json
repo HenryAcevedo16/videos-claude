@@ -1,0 +1,80 @@
+{
+ "duracion": 5.224,
+ "palabras": [
+  {
+   "palabra": "¿Y",
+   "ini": 0.0,
+   "fin": 0.16
+  },
+  {
+   "palabra": "qué",
+   "ini": 0.16,
+   "fin": 0.28
+  },
+  {
+   "palabra": "pasó",
+   "ini": 0.28,
+   "fin": 0.6
+  },
+  {
+   "palabra": "con",
+   "ini": 0.6,
+   "fin": 0.8
+  },
+  {
+   "palabra": "los",
+   "ini": 0.8,
+   "fin": 0.94
+  },
+  {
+   "palabra": "setecientos",
+   "ini": 0.94,
+   "fin": 1.7
+  },
+  {
+   "palabra": "mil",
+   "ini": 1.7,
+   "fin": 1.86
+  },
+  {
+   "palabra": "cartuchos",
+   "ini": 1.86,
+   "fin": 2.48
+  },
+  {
+   "palabra": "que",
+   "ini": 2.48,
+   "fin": 2.62
+  },
+  {
+   "palabra": "faltan?",
+   "ini": 2.62,
+   "fin": 3.12
+  },
+  {
+   "palabra": "Te",
+   "ini": 3.62,
+   "fin": 3.7
+  },
+  {
+   "palabra": "leo",
+   "ini": 3.7,
+   "fin": 4.02
+  },
+  {
+   "palabra": "en",
+   "ini": 4.02,
+   "fin": 4.12
+  },
+  {
+   "palabra": "los",
+   "ini": 4.12,
+   "fin": 4.24
+  },
+  {
+   "palabra": "comentarios.",
+   "ini": 4.24,
+   "fin": 4.68
+  }
+ ]
+}

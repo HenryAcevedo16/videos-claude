@@ -24,3 +24,7 @@ Thumbs.db
 desktop.ini
 *.log
 .env
+
+# Audios descartados y copias que preparar.py vuelve a crear (Migajas)
+assets/migajas_video1/audio_9deec9a0_v[1-4]/
+remotion/migajas/public/

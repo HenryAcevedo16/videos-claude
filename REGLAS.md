@@ -234,7 +234,7 @@ Al terminar cada video se añade al final de `historias/<tema>.md` una sección 
 1. Repositorio: `https://github.com/HenryAcevedo16/videos-claude`, rama `main`.
 2. **Nunca se sube:**
    - videos de otros canales (`investigacion/videos/`);
-   - archivos `.mp4`;
+   - archivos `.mp4`, **salvo** los videos finales aprobados y los clips del paquete de un video, cuando el dueño pide subirlos (Migajas Video 1). Se añaden con `git add -f`. Ojo: el repositorio es **público**;
    - `node_modules/`;
    - claves o `.env`.
 

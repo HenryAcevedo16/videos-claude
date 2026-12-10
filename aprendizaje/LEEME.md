@@ -204,3 +204,18 @@ Lo que vamos aprendiendo al construir.
 - La prueba de estilo «maqueta» (`hyperframes/maqueta_prueba`) se mostró y el dueño prefirió seguir con el estilo de siempre.
 - Medidas: 56,8 s · 21 tomas · 60 fps · audio −17,7 dB de media y −2,2 de pico · 62 MB; copia móvil 25 MB. Grabar tardó 385 s.
 - Quedó flojo: el calendario de semanas se corta arriba en una toma y el sello RETIRADO queda un momento detrás de las letras.
+
+## MigajasGaming · Video 1, Shorts de fotos (Remotion, vertical 30 fps) — 3 Shorts terminados
+- Canal distinto: documental con fotos reales, no dibujos. De REGLAS.md solo aplican voz (3) y música (4). Todo está en `remotion/migajas/` (`preparar.py` + `Short.jsx`).
+- Voz Adam (`9deec9a0…`) con `s2.1-pro-free`: con el texto entero **balbucea**; hay que grabar **párrafo a párrafo** y oír cada uno con Whisper. A velocidad 0,86 el dueño la oyó robótica: **velocidad 1.0 y pausas naturales**.
+- **La voz leyó la coma de "E.T.," como la palabra "coma".** Mi revisión la dejó pasar porque solo contaba fallos de 3 palabras o más. Ahora busco palabras sueltas como «coma» y «punto», y a la voz le paso «E.T. El juego» (el guion no cambia).
+- Los Shorts se atan a **posiciones de palabra** del guion, no a segundos: así sobreviven a que se regrabe un párrafo.
+- Gancho visual: la primera foto entra de golpe (zoom 1,35→1) con un sello («¿LEYENDA?»). El desierto no enganchaba; la consola Atari sí.
+- Fotos horizontales: llenan el ancho y se pasean despacio. Las que tienen texto (periódico, mapa, titulares) **se recortan a lo que se lee**: el titular, Alamogordo y El Paso. Las capturas con un crédito pegado abajo se recortan, porque el crédito ya va debajo de la foto.
+- Cierre: **no mandar al video largo mientras no esté publicado.** El Short 1 (v6, aprobado) cierra con «¿Y dónde están los 700.000 que faltan? Te leo en los comentarios», en voz y en un sello, y corta en seco.
+- **No cortar palabras:** el alineado marca el fin de la palabra antes de tiempo. Cada trozo de voz suena hasta la palabra siguiente (máx. 0,6 s) con un fundido de 15 ms; se comprueba transcribiendo el audio final.
+- **Shorts de 45–50 s:** los guiones largos (80 s) no sirven para Shorts. Polybius y Nintendo se reescribieron a ~105–125 palabras y se grabaron frase a frase con Adam (45 s y 48 s). Antes de grabar se revisan los datos: la revisión externa traía fechas falsas (1984, «ese mismo año», «Nintendo la presentó»).
+- Cada Short funciona solo: nada de «parte 2» ni «está en el canal»; cierra con una pregunta, y Polybius y Nintendo terminan en la misma imagen con la que empiezan.
+- Sello rojo: derecho (sin inclinar) y justo debajo del título (top 268). Un sello se quita cuando entra el siguiente. El aviso de IA va abajo a la izquierda, algo transparente.
+- El dueño eligió la edición del **v3** del Short 1 (abre con la consola Atari, periódico y mapa enteros).
+- Drive: el conector solo sube archivos de ~7 MB y Chrome 10 MB; los videos finales los sube el dueño arrastrándolos.

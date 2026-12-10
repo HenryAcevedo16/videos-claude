@@ -1,0 +1,70 @@
+{
+ "duracion": 4.702,
+ "palabras": [
+  {
+   "palabra": "¿Y",
+   "ini": 0.0,
+   "fin": 0.16
+  },
+  {
+   "palabra": "dónde",
+   "ini": 0.16,
+   "fin": 0.38
+  },
+  {
+   "palabra": "están",
+   "ini": 0.38,
+   "fin": 0.72
+  },
+  {
+   "palabra": "los",
+   "ini": 0.72,
+   "fin": 0.94
+  },
+  {
+   "palabra": "setecientos",
+   "ini": 0.94,
+   "fin": 1.72
+  },
+  {
+   "palabra": "mil",
+   "ini": 1.72,
+   "fin": 1.88
+  },
+  {
+   "palabra": "que",
+   "ini": 1.88,
+   "fin": 2.1
+  },
+  {
+   "palabra": "faltan?",
+   "ini": 2.1,
+   "fin": 2.64
+  },
+  {
+   "palabra": "Te",
+   "ini": 3.02,
+   "fin": 3.14
+  },
+  {
+   "palabra": "leo",
+   "ini": 3.14,
+   "fin": 3.46
+  },
+  {
+   "palabra": "en",
+   "ini": 3.46,
+   "fin": 3.56
+  },
+  {
+   "palabra": "los",
+   "ini": 3.56,
+   "fin": 3.68
+  },
+  {
+   "palabra": "comentarios.",
+   "ini": 3.68,
+   "fin": 4.18
+  }
+ ]
+}

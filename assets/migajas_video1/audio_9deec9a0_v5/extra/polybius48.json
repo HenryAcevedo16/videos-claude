@@ -1,0 +1,530 @@
+{
+ "duracion": 44.819,
+ "palabras": [
+  {
+   "palabra": "Polybius",
+   "ini": 0.0,
+   "fin": 0.58
+  },
+  {
+   "palabra": "nunca",
+   "ini": 0.58,
+   "fin": 1.04
+  },
+  {
+   "palabra": "existió.",
+   "ini": 1.04,
+   "fin": 1.8
+  },
+  {
+   "palabra": "O",
+   "ini": 2.2,
+   "fin": 2.38
+  },
+  {
+   "palabra": "eso",
+   "ini": 2.38,
+   "fin": 2.6
+  },
+  {
+   "palabra": "dicen.",
+   "ini": 2.6,
+   "fin": 3.0
+  },
+  {
+   "palabra": "En",
+   "ini": 3.32,
+   "fin": 3.5
+  },
+  {
+   "palabra": "mil",
+   "ini": 3.5,
+   "fin": 3.7
+  },
+  {
+   "palabra": "novecientos",
+   "ini": 3.7,
+   "fin": 4.46
+  },
+  {
+   "palabra": "ochenta",
+   "ini": 4.46,
+   "fin": 4.84
+  },
+  {
+   "palabra": "y",
+   "ini": 4.84,
+   "fin": 5.04
+  },
+  {
+   "palabra": "uno,",
+   "ini": 5.04,
+   "fin": 5.3
+  },
+  {
+   "palabra": "según",
+   "ini": 5.52,
+   "fin": 5.78
+  },
+  {
+   "palabra": "la",
+   "ini": 5.78,
+   "fin": 6.0
+  },
+  {
+   "palabra": "leyenda,",
+   "ini": 6.0,
+   "fin": 6.48
+  },
+  {
+   "palabra": "apareció",
+   "ini": 6.82,
+   "fin": 7.36
+  },
+  {
+   "palabra": "en",
+   "ini": 7.36,
+   "fin": 7.48
+  },
+  {
+   "palabra": "los",
+   "ini": 7.48,
+   "fin": 7.62
+  },
+  {
+   "palabra": "arcades",
+   "ini": 7.62,
+   "fin": 8.1
+  },
+  {
+   "palabra": "de",
+   "ini": 8.1,
+   "fin": 8.34
+  },
+  {
+   "palabra": "Portland",
+   "ini": 8.34,
+   "fin": 8.72
+  },
+  {
+   "palabra": "una",
+   "ini": 8.72,
+   "fin": 9.22
+  },
+  {
+   "palabra": "máquina",
+   "ini": 9.22,
+   "fin": 9.58
+  },
+  {
+   "palabra": "misteriosa.",
+   "ini": 9.58,
+   "fin": 10.38
+  },
+  {
+   "palabra": "Decían",
+   "ini": 10.72,
+   "fin": 11.14
+  },
+  {
+   "palabra": "que",
+   "ini": 11.14,
+   "fin": 11.32
+  },
+  {
+   "palabra": "quienes",
+   "ini": 11.32,
+   "fin": 11.56
+  },
+  {
+   "palabra": "la",
+   "ini": 11.56,
+   "fin": 11.8
+  },
+  {
+   "palabra": "jugaban",
+   "ini": 11.8,
+   "fin": 12.2
+  },
+  {
+   "palabra": "tenían",
+   "ini": 12.2,
+   "fin": 12.56
+  },
+  {
+   "palabra": "pesadillas",
+   "ini": 12.56,
+   "fin": 13.3
+  },
+  {
+   "palabra": "y",
+   "ini": 13.3,
+   "fin": 13.48
+  },
+  {
+   "palabra": "amnesia,",
+   "ini": 13.48,
+   "fin": 14.08
+  },
+  {
+   "palabra": "y",
+   "ini": 14.34,
+   "fin": 14.46
+  },
+  {
+   "palabra": "que",
+   "ini": 14.46,
+   "fin": 14.6
+  },
+  {
+   "palabra": "hombres",
+   "ini": 14.6,
+   "fin": 14.86
+  },
+  {
+   "palabra": "de",
+   "ini": 14.86,
+   "fin": 15.08
+  },
+  {
+   "palabra": "negro",
+   "ini": 15.08,
+   "fin": 15.36
+  },
+  {
+   "palabra": "venían",
+   "ini": 15.36,
+   "fin": 15.84
+  },
+  {
+   "palabra": "a",
+   "ini": 15.84,
+   "fin": 15.98
+  },
+  {
+   "palabra": "recogerla.",
+   "ini": 15.98,
+   "fin": 16.66
+  },
+  {
+   "palabra": "Pero",
+   "ini": 16.88,
+   "fin": 17.08
+  },
+  {
+   "palabra": "ningún",
+   "ini": 17.08,
+   "fin": 17.4
+  },
+  {
+   "palabra": "periódico",
+   "ini": 17.4,
+   "fin": 18.12
+  },
+  {
+   "palabra": "de",
+   "ini": 18.12,
+   "fin": 18.26
+  },
+  {
+   "palabra": "la",
+   "ini": 18.26,
+   "fin": 18.36
+  },
+  {
+   "palabra": "época",
+   "ini": 18.36,
+   "fin": 18.7
+  },
+  {
+   "palabra": "la",
+   "ini": 18.7,
+   "fin": 18.94
+  },
+  {
+   "palabra": "menciona.",
+   "ini": 18.94,
+   "fin": 19.6
+  },
+  {
+   "palabra": "Ninguno.",
+   "ini": 20.0,
+   "fin": 20.56
+  },
+  {
+   "palabra": "Lo",
+   "ini": 20.9,
+   "fin": 21.08
+  },
+  {
+   "palabra": "que",
+   "ini": 21.08,
+   "fin": 21.22
+  },
+  {
+   "palabra": "sí",
+   "ini": 21.22,
+   "fin": 21.4
+  },
+  {
+   "palabra": "pasó:",
+   "ini": 21.4,
+   "fin": 21.7
+  },
+  {
+   "palabra": "ese",
+   "ini": 22.3,
+   "fin": 22.58
+  },
+  {
+   "palabra": "año,",
+   "ini": 22.58,
+   "fin": 22.94
+  },
+  {
+   "palabra": "en",
+   "ini": 23.18,
+   "fin": 23.36
+  },
+  {
+   "palabra": "Portland,",
+   "ini": 23.36,
+   "fin": 23.8
+  },
+  {
+   "palabra": "un",
+   "ini": 23.8,
+   "fin": 24.54
+  },
+  {
+   "palabra": "jugador",
+   "ini": 24.54,
+   "fin": 25.0
+  },
+  {
+   "palabra": "se",
+   "ini": 25.0,
+   "fin": 25.18
+  },
+  {
+   "palabra": "sintió",
+   "ini": 25.18,
+   "fin": 25.6
+  },
+  {
+   "palabra": "mal",
+   "ini": 25.6,
+   "fin": 25.82
+  },
+  {
+   "palabra": "intentando",
+   "ini": 25.82,
+   "fin": 26.54
+  },
+  {
+   "palabra": "jugar",
+   "ini": 26.54,
+   "fin": 26.78
+  },
+  {
+   "palabra": "veintiocho",
+   "ini": 26.78,
+   "fin": 27.56
+  },
+  {
+   "palabra": "horas",
+   "ini": 27.56,
+   "fin": 27.82
+  },
+  {
+   "palabra": "seguidas",
+   "ini": 27.82,
+   "fin": 28.36
+  },
+  {
+   "palabra": "a",
+   "ini": 28.36,
+   "fin": 28.52
+  },
+  {
+   "palabra": "Asteroids,",
+   "ini": 28.52,
+   "fin": 29.16
+  },
+  {
+   "palabra": "y",
+   "ini": 29.54,
+   "fin": 29.62
+  },
+  {
+   "palabra": "otro",
+   "ini": 29.62,
+   "fin": 29.84
+  },
+  {
+   "palabra": "sufrió",
+   "ini": 29.84,
+   "fin": 30.3
+  },
+  {
+   "palabra": "una",
+   "ini": 30.3,
+   "fin": 30.5
+  },
+  {
+   "palabra": "migraña",
+   "ini": 30.5,
+   "fin": 31.0
+  },
+  {
+   "palabra": "jugando",
+   "ini": 31.0,
+   "fin": 31.48
+  },
+  {
+   "palabra": "Tempest.",
+   "ini": 31.48,
+   "fin": 32.08
+  },
+  {
+   "palabra": "Días",
+   "ini": 32.48,
+   "fin": 32.74
+  },
+  {
+   "palabra": "después,",
+   "ini": 32.74,
+   "fin": 33.14
+  },
+  {
+   "palabra": "el",
+   "ini": 33.58,
+   "fin": 33.7
+  },
+  {
+   "palabra": "FBI",
+   "ini": 33.7,
+   "fin": 34.14
+  },
+  {
+   "palabra": "allanó",
+   "ini": 34.14,
+   "fin": 34.66
+  },
+  {
+   "palabra": "varios",
+   "ini": 34.66,
+   "fin": 34.96
+  },
+  {
+   "palabra": "arcades",
+   "ini": 34.96,
+   "fin": 35.56
+  },
+  {
+   "palabra": "de",
+   "ini": 35.56,
+   "fin": 35.72
+  },
+  {
+   "palabra": "la",
+   "ini": 35.72,
+   "fin": 35.84
+  },
+  {
+   "palabra": "ciudad.",
+   "ini": 35.84,
+   "fin": 36.14
+  },
+  {
+   "palabra": "¿El",
+   "ini": 36.68,
+   "fin": 36.8
+  },
+  {
+   "palabra": "motivo?",
+   "ini": 36.8,
+   "fin": 37.16
+  },
+  {
+   "palabra": "Máquinas",
+   "ini": 37.74,
+   "fin": 38.1
+  },
+  {
+   "palabra": "usadas",
+   "ini": 38.1,
+   "fin": 38.58
+  },
+  {
+   "palabra": "para",
+   "ini": 38.58,
+   "fin": 38.88
+  },
+  {
+   "palabra": "apuestas",
+   "ini": 38.88,
+   "fin": 39.38
+  },
+  {
+   "palabra": "ilegales.",
+   "ini": 39.38,
+   "fin": 40.06
+  },
+  {
+   "palabra": "¿Se",
+   "ini": 40.42,
+   "fin": 40.52
+  },
+  {
+   "palabra": "la",
+   "ini": 40.52,
+   "fin": 40.64
+  },
+  {
+   "palabra": "llevaron,",
+   "ini": 40.64,
+   "fin": 41.08
+  },
+  {
+   "palabra": "o",
+   "ini": 41.42,
+   "fin": 41.54
+  },
+  {
+   "palabra": "nunca",
+   "ini": 41.54,
+   "fin": 41.82
+  },
+  {
+   "palabra": "existió?",
+   "ini": 41.82,
+   "fin": 42.42
+  },
+  {
+   "palabra": "Te",
+   "ini": 43.06,
+   "fin": 43.26
+  },
+  {
+   "palabra": "leo",
+   "ini": 43.26,
+   "fin": 43.58
+  },
+  {
+   "palabra": "en",
+   "ini": 43.58,
+   "fin": 43.66
+  },
+  {
+   "palabra": "los",
+   "ini": 43.66,
+   "fin": 43.76
+  },
+  {
+   "palabra": "comentarios.",
+   "ini": 43.76,
+   "fin": 44.28
+  }
+ ]
+}

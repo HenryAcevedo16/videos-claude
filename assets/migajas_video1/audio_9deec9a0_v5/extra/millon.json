@@ -1,0 +1,65 @@
+{
+ "duracion": 4.754,
+ "palabras": [
+  {
+   "palabra": "¿Tú",
+   "ini": 0.0,
+   "fin": 0.2
+  },
+  {
+   "palabra": "habrías",
+   "ini": 0.2,
+   "fin": 0.6
+  },
+  {
+   "palabra": "aceptado",
+   "ini": 0.6,
+   "fin": 1.2
+  },
+  {
+   "palabra": "el",
+   "ini": 1.2,
+   "fin": 1.32
+  },
+  {
+   "palabra": "millón",
+   "ini": 1.32,
+   "fin": 1.74
+  },
+  {
+   "palabra": "doscientos",
+   "ini": 1.74,
+   "fin": 2.36
+  },
+  {
+   "palabra": "mil?",
+   "ini": 2.36,
+   "fin": 2.58
+  },
+  {
+   "palabra": "Te",
+   "ini": 3.04,
+   "fin": 3.2
+  },
+  {
+   "palabra": "leo",
+   "ini": 3.2,
+   "fin": 3.52
+  },
+  {
+   "palabra": "en",
+   "ini": 3.52,
+   "fin": 3.62
+  },
+  {
+   "palabra": "los",
+   "ini": 3.62,
+   "fin": 3.74
+  },
+  {
+   "palabra": "comentarios.",
+   "ini": 3.74,
+   "fin": 4.14
+  }
+ ]
+}

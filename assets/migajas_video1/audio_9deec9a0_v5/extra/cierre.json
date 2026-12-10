@@ -1,0 +1,70 @@
+{
+ "duracion": 4.65,
+ "palabras": [
+  {
+   "palabra": "La",
+   "ini": 0.0,
+   "fin": 0.16
+  },
+  {
+   "palabra": "historia",
+   "ini": 0.16,
+   "fin": 0.5
+  },
+  {
+   "palabra": "completa,",
+   "ini": 0.5,
+   "fin": 1.16
+  },
+  {
+   "palabra": "y",
+   "ini": 1.52,
+   "fin": 1.6
+  },
+  {
+   "palabra": "dos",
+   "ini": 1.6,
+   "fin": 1.78
+  },
+  {
+   "palabra": "misterios",
+   "ini": 1.78,
+   "fin": 2.36
+  },
+  {
+   "palabra": "más,",
+   "ini": 2.36,
+   "fin": 2.6
+  },
+  {
+   "palabra": "están",
+   "ini": 2.92,
+   "fin": 3.2
+  },
+  {
+   "palabra": "en",
+   "ini": 3.2,
+   "fin": 3.4
+  },
+  {
+   "palabra": "el",
+   "ini": 3.4,
+   "fin": 3.5
+  },
+  {
+   "palabra": "video",
+   "ini": 3.5,
+   "fin": 3.8
+  },
+  {
+   "palabra": "del",
+   "ini": 3.8,
+   "fin": 4.02
+  },
+  {
+   "palabra": "canal.",
+   "ini": 4.02,
+   "fin": 4.3
+  }
+ ]
+}

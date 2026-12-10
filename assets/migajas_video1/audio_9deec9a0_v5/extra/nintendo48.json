@@ -1,0 +1,635 @@
+{
+ "duracion": 48.248,
+ "palabras": [
+  {
+   "palabra": "Es",
+   "ini": 0.0,
+   "fin": 0.18
+  },
+  {
+   "palabra": "una",
+   "ini": 0.18,
+   "fin": 0.36
+  },
+  {
+   "palabra": "consola",
+   "ini": 0.36,
+   "fin": 0.88
+  },
+  {
+   "palabra": "que",
+   "ini": 0.88,
+   "fin": 1.06
+  },
+  {
+   "palabra": "no",
+   "ini": 1.06,
+   "fin": 1.26
+  },
+  {
+   "palabra": "debía",
+   "ini": 1.26,
+   "fin": 1.6
+  },
+  {
+   "palabra": "existir.",
+   "ini": 1.6,
+   "fin": 2.2
+  },
+  {
+   "palabra": "A",
+   "ini": 2.46,
+   "fin": 2.58
+  },
+  {
+   "palabra": "finales",
+   "ini": 2.58,
+   "fin": 3.04
+  },
+  {
+   "palabra": "de",
+   "ini": 3.04,
+   "fin": 3.14
+  },
+  {
+   "palabra": "los",
+   "ini": 3.14,
+   "fin": 3.26
+  },
+  {
+   "palabra": "ochenta,",
+   "ini": 3.26,
+   "fin": 3.8
+  },
+  {
+   "palabra": "Nintendo",
+   "ini": 4.2,
+   "fin": 4.58
+  },
+  {
+   "palabra": "y",
+   "ini": 4.58,
+   "fin": 4.92
+  },
+  {
+   "palabra": "Sony",
+   "ini": 4.92,
+   "fin": 5.22
+  },
+  {
+   "palabra": "se",
+   "ini": 5.22,
+   "fin": 5.46
+  },
+  {
+   "palabra": "aliaron:",
+   "ini": 5.46,
+   "fin": 5.94
+  },
+  {
+   "palabra": "Sony",
+   "ini": 6.42,
+   "fin": 6.8
+  },
+  {
+   "palabra": "haría",
+   "ini": 6.8,
+   "fin": 7.16
+  },
+  {
+   "palabra": "un",
+   "ini": 7.16,
+   "fin": 7.36
+  },
+  {
+   "palabra": "lector",
+   "ini": 7.36,
+   "fin": 7.74
+  },
+  {
+   "palabra": "de",
+   "ini": 7.74,
+   "fin": 7.88
+  },
+  {
+   "palabra": "discos",
+   "ini": 7.88,
+   "fin": 8.34
+  },
+  {
+   "palabra": "para",
+   "ini": 8.34,
+   "fin": 8.54
+  },
+  {
+   "palabra": "la",
+   "ini": 8.54,
+   "fin": 8.68
+  },
+  {
+   "palabra": "Super",
+   "ini": 8.68,
+   "fin": 8.98
+  },
+  {
+   "palabra": "Nintendo,",
+   "ini": 8.98,
+   "fin": 9.58
+  },
+  {
+   "palabra": "y",
+   "ini": 9.94,
+   "fin": 10.18
+  },
+  {
+   "palabra": "lo",
+   "ini": 10.18,
+   "fin": 10.28
+  },
+  {
+   "palabra": "llamó",
+   "ini": 10.28,
+   "fin": 10.62
+  },
+  {
+   "palabra": "PlayStation.",
+   "ini": 10.62,
+   "fin": 11.04
+  },
+  {
+   "palabra": "Sony",
+   "ini": 11.78,
+   "fin": 12.12
+  },
+  {
+   "palabra": "lo",
+   "ini": 12.12,
+   "fin": 12.3
+  },
+  {
+   "palabra": "presentó",
+   "ini": 12.3,
+   "fin": 12.88
+  },
+  {
+   "palabra": "en",
+   "ini": 12.88,
+   "fin": 13.02
+  },
+  {
+   "palabra": "el",
+   "ini": 13.02,
+   "fin": 13.16
+  },
+  {
+   "palabra": "CES",
+   "ini": 13.16,
+   "fin": 13.54
+  },
+  {
+   "palabra": "de",
+   "ini": 13.54,
+   "fin": 13.7
+  },
+  {
+   "palabra": "mil",
+   "ini": 13.7,
+   "fin": 13.9
+  },
+  {
+   "palabra": "novecientos",
+   "ini": 13.9,
+   "fin": 14.72
+  },
+  {
+   "palabra": "noventa",
+   "ini": 14.72,
+   "fin": 15.2
+  },
+  {
+   "palabra": "y",
+   "ini": 15.2,
+   "fin": 15.34
+  },
+  {
+   "palabra": "uno.",
+   "ini": 15.34,
+   "fin": 15.54
+  },
+  {
+   "palabra": "Al",
+   "ini": 16.08,
+   "fin": 16.28
+  },
+  {
+   "palabra": "día",
+   "ini": 16.28,
+   "fin": 16.42
+  },
+  {
+   "palabra": "siguiente,",
+   "ini": 16.42,
+   "fin": 16.9
+  },
+  {
+   "palabra": "Nintendo",
+   "ini": 17.38,
+   "fin": 17.7
+  },
+  {
+   "palabra": "anunció",
+   "ini": 17.7,
+   "fin": 18.38
+  },
+  {
+   "palabra": "que",
+   "ini": 18.38,
+   "fin": 18.52
+  },
+  {
+   "palabra": "se",
+   "ini": 18.52,
+   "fin": 18.68
+  },
+  {
+   "palabra": "iba",
+   "ini": 18.68,
+   "fin": 18.88
+  },
+  {
+   "palabra": "con",
+   "ini": 18.88,
+   "fin": 19.14
+  },
+  {
+   "palabra": "Philips,",
+   "ini": 19.14,
+   "fin": 19.64
+  },
+  {
+   "palabra": "la",
+   "ini": 19.88,
+   "fin": 19.98
+  },
+  {
+   "palabra": "competencia.",
+   "ini": 19.98,
+   "fin": 20.7
+  },
+  {
+   "palabra": "Sony",
+   "ini": 21.0,
+   "fin": 21.38
+  },
+  {
+   "palabra": "siguió",
+   "ini": 21.38,
+   "fin": 21.82
+  },
+  {
+   "palabra": "sola,",
+   "ini": 21.82,
+   "fin": 22.18
+  },
+  {
+   "palabra": "y",
+   "ini": 22.48,
+   "fin": 22.64
+  },
+  {
+   "palabra": "en",
+   "ini": 22.64,
+   "fin": 22.78
+  },
+  {
+   "palabra": "mil",
+   "ini": 22.78,
+   "fin": 22.94
+  },
+  {
+   "palabra": "novecientos",
+   "ini": 22.94,
+   "fin": 23.72
+  },
+  {
+   "palabra": "noventa",
+   "ini": 23.72,
+   "fin": 24.14
+  },
+  {
+   "palabra": "y",
+   "ini": 24.14,
+   "fin": 24.24
+  },
+  {
+   "palabra": "cuatro",
+   "ini": 24.24,
+   "fin": 24.52
+  },
+  {
+   "palabra": "lanzó",
+   "ini": 24.52,
+   "fin": 25.08
+  },
+  {
+   "palabra": "su",
+   "ini": 25.08,
+   "fin": 25.26
+  },
+  {
+   "palabra": "propia",
+   "ini": 25.26,
+   "fin": 25.66
+  },
+  {
+   "palabra": "PlayStation.",
+   "ini": 25.66,
+   "fin": 26.18
+  },
+  {
+   "palabra": "Del",
+   "ini": 26.92,
+   "fin": 27.06
+  },
+  {
+   "palabra": "prototipo",
+   "ini": 27.06,
+   "fin": 27.72
+  },
+  {
+   "palabra": "no",
+   "ini": 27.72,
+   "fin": 27.88
+  },
+  {
+   "palabra": "quedó",
+   "ini": 27.88,
+   "fin": 28.16
+  },
+  {
+   "palabra": "rastro,",
+   "ini": 28.16,
+   "fin": 28.74
+  },
+  {
+   "palabra": "hasta",
+   "ini": 28.92,
+   "fin": 29.14
+  },
+  {
+   "palabra": "que",
+   "ini": 29.14,
+   "fin": 29.34
+  },
+  {
+   "palabra": "en",
+   "ini": 29.34,
+   "fin": 29.5
+  },
+  {
+   "palabra": "dos",
+   "ini": 29.5,
+   "fin": 29.62
+  },
+  {
+   "palabra": "mil",
+   "ini": 29.62,
+   "fin": 29.86
+  },
+  {
+   "palabra": "quince",
+   "ini": 29.86,
+   "fin": 30.34
+  },
+  {
+   "palabra": "apareció",
+   "ini": 30.34,
+   "fin": 30.9
+  },
+  {
+   "palabra": "en",
+   "ini": 30.9,
+   "fin": 31.02
+  },
+  {
+   "palabra": "fotos:",
+   "ini": 31.02,
+   "fin": 31.34
+  },
+  {
+   "palabra": "un",
+   "ini": 31.84,
+   "fin": 31.96
+  },
+  {
+   "palabra": "hombre",
+   "ini": 31.96,
+   "fin": 32.26
+  },
+  {
+   "palabra": "lo",
+   "ini": 32.26,
+   "fin": 32.46
+  },
+  {
+   "palabra": "había",
+   "ini": 32.46,
+   "fin": 32.7
+  },
+  {
+   "palabra": "comprado",
+   "ini": 32.7,
+   "fin": 33.22
+  },
+  {
+   "palabra": "en",
+   "ini": 33.22,
+   "fin": 33.38
+  },
+  {
+   "palabra": "dos",
+   "ini": 33.38,
+   "fin": 33.56
+  },
+  {
+   "palabra": "mil",
+   "ini": 33.56,
+   "fin": 33.78
+  },
+  {
+   "palabra": "nueve,",
+   "ini": 33.78,
+   "fin": 34.28
+  },
+  {
+   "palabra": "en",
+   "ini": 34.52,
+   "fin": 34.62
+  },
+  {
+   "palabra": "una",
+   "ini": 34.62,
+   "fin": 34.78
+  },
+  {
+   "palabra": "subasta",
+   "ini": 34.78,
+   "fin": 35.24
+  },
+  {
+   "palabra": "de",
+   "ini": 35.24,
+   "fin": 35.4
+  },
+  {
+   "palabra": "quiebra,",
+   "ini": 35.4,
+   "fin": 35.86
+  },
+  {
+   "palabra": "por",
+   "ini": 36.12,
+   "fin": 36.24
+  },
+  {
+   "palabra": "setenta",
+   "ini": 36.24,
+   "fin": 36.66
+  },
+  {
+   "palabra": "y",
+   "ini": 36.66,
+   "fin": 36.78
+  },
+  {
+   "palabra": "cinco",
+   "ini": 36.78,
+   "fin": 37.08
+  },
+  {
+   "palabra": "dólares.",
+   "ini": 37.08,
+   "fin": 37.52
+  },
+  {
+   "palabra": "Rechazó",
+   "ini": 38.02,
+   "fin": 38.6
+  },
+  {
+   "palabra": "un",
+   "ini": 38.6,
+   "fin": 38.86
+  },
+  {
+   "palabra": "millón",
+   "ini": 38.86,
+   "fin": 39.28
+  },
+  {
+   "palabra": "doscientos",
+   "ini": 39.28,
+   "fin": 39.92
+  },
+  {
+   "palabra": "mil.",
+   "ini": 39.92,
+   "fin": 40.14
+  },
+  {
+   "palabra": "En",
+   "ini": 40.78,
+   "fin": 40.94
+  },
+  {
+   "palabra": "dos",
+   "ini": 40.94,
+   "fin": 41.12
+  },
+  {
+   "palabra": "mil",
+   "ini": 41.12,
+   "fin": 41.32
+  },
+  {
+   "palabra": "veinte",
+   "ini": 41.32,
+   "fin": 41.78
+  },
+  {
+   "palabra": "se",
+   "ini": 41.78,
+   "fin": 42.16
+  },
+  {
+   "palabra": "subastó",
+   "ini": 42.16,
+   "fin": 42.74
+  },
+  {
+   "palabra": "por",
+   "ini": 42.74,
+   "fin": 42.92
+  },
+  {
+   "palabra": "trescientos",
+   "ini": 42.92,
+   "fin": 43.6
+  },
+  {
+   "palabra": "sesenta",
+   "ini": 43.6,
+   "fin": 43.96
+  },
+  {
+   "palabra": "mil.",
+   "ini": 43.96,
+   "fin": 44.26
+  },
+  {
+   "palabra": "¿Error",
+   "ini": 44.54,
+   "fin": 44.96
+  },
+  {
+   "palabra": "o",
+   "ini": 44.96,
+   "fin": 45.24
+  },
+  {
+   "palabra": "jugada",
+   "ini": 45.24,
+   "fin": 45.64
+  },
+  {
+   "palabra": "maestra?",
+   "ini": 45.64,
+   "fin": 46.14
+  },
+  {
+   "palabra": "Te",
+   "ini": 46.52,
+   "fin": 46.68
+  },
+  {
+   "palabra": "leo",
+   "ini": 46.68,
+   "fin": 46.96
+  },
+  {
+   "palabra": "en",
+   "ini": 46.96,
+   "fin": 47.06
+  },
+  {
+   "palabra": "los",
+   "ini": 47.06,
+   "fin": 47.16
+  },
+  {
+   "palabra": "comentarios.",
+   "ini": 47.16,
+   "fin": 47.68
+  }
+ ]
+}
