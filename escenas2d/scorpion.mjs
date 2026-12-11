@@ -44,9 +44,10 @@ toma(23.95, { lugar: 'portal', luz: 'atardecer', mira: 'sc', alto: 1400, mov: 'f
 // 7 · la casa en ruinas
 toma(28.7, { lugar: 'casaR', luz: 'nublado', entre: ['scE', 'puerta'], dy: 150, altoDesde: 1900, alto: 1500, mov: 'acercar', fuerza: 0.04, golpes: [28.05] });
 // 8 · torneo: venganza
-toma(29.95, { lugar: 'arena', luz: 'calido', mira: 'sc2.cara', alto: 760, mov: 'acercar', fuerza: 0.05 });
-toma(32.1, { lugar: 'arena', luz: 'calido', entre: ['sc2', 'sz2'], dy: 200, alto: 1700, mov: 'acercar', fuerza: 0.05 });
-toma(33.8, { lugar: 'arena', luz: 'calido', entre: ['sc2', 'sz2'], dy: 200, alto: 1700, mov: 'acercar', fuerza: 0.05, golpes: [33.0] });
+toma(29.95, { lugar: 'arena', luz: 'calido', mira: 'sc2.cara', alto: 760, mov: 'acercar', fuerza: 0.05, zooms: [29.38] });
+toma(31.0, { lugar: 'arena', luz: 'calido', entre: ['sc2', 'sz2'], dy: 200, alto: 1700, mov: 'acercar', fuerza: 0.05 });
+toma(32.1, { lugar: 'arena', luz: 'calido', mira: 'sz2.cara', dx: -150, dy: 120, alto: 1050, mov: 'alejar', fuerza: 0.06 });
+toma(33.8, { lugar: 'arena', luz: 'calido', entre: ['sc2', 'sz2'], dy: 200, alto: 1700, mov: 'acercar', fuerza: 0.05, golpes: [33.0], zooms: [33.0] });
 // 9 · Pixel: ¿Venganza completada?
 toma(36.05, { lugar: 'arenaB', luz: 'calido', mira: 'pixA.cara', dy: 200, alto: 1200, mov: 'acercar', fuerza: 0.05 });
 // 10 · el hechicero
@@ -72,7 +73,23 @@ const entradaGlitch = (...inicios) => (t) => {
   return Math.max(0, g);
 };
 const respira = (k = 0) => (t) => ({ inclinar: Math.sin(t * 1.4 + k) * 1.5 });
-const cae = (t0, y = 60) => (t) => ({ inclinar: t > t0 ? Math.min(85, (t - t0) * 260) : 0, dy: t > t0 ? y * Math.min(1, (t - t0) * 3) : 0 });
+// cae con gravedad (lento al empezar, rápido al final) y un pequeño rebote al tocar el suelo
+const cae = (t0, y = 60) => (t) => {
+  if (t <= t0) return { inclinar: Math.sin(t * 1.4) * 1.5 };
+  const u = Math.min(1, (t - t0) / 0.4), g = u * u, d = t - t0 - 0.4;
+  const rebote = d > 0 ? Math.exp(-d * 9) * Math.sin(d * 30) * 5 : 0;
+  // se aplasta con el golpe y otra vez al tocar el suelo
+  const aplasta = 0.12 * Math.exp(-(t - t0) * 12) + (d > 0 ? 0.15 * Math.exp(-d * 10) : 0);
+  return { inclinar: 85 * g - rebote, dy: y * g, aplasta };
+};
+// embestida: se agacha y va atrás (anticipación), sale disparado estirándose y frena
+const embiste = (t1, k = 0) => (t) => {
+  const r = respira(k)(t), d = t - t1;
+  if (d <= -0.3) return r;
+  if (d < 0) { const u = Math.sin(((d + 0.3) / 0.3) * Math.PI / 2); return { ...r, dx: -40 * u, aplasta: 0.07 * u }; }
+  const u = Math.min(1, d / 0.18);
+  return { ...r, dx: -40 + 160 * (1 - (1 - u) ** 3), aplasta: d < 0.18 ? -0.1 : -0.1 * Math.exp(-(d - 0.18) * 10) };
+};
 
 function personajes() {
   const P = (id, lugar, def, x, y, escala, mira, extra = {}) => ({ id, lugar, def, x, y, escala, mira, ...extra });
@@ -96,8 +113,8 @@ function personajes() {
   // 7 · Scorpion de espaldas ante la casa en ruinas
   L.push(P('scE', 'casaR', scorpionEspalda, 1150, 1740, 1.7, 1, { anim: respira(0.5) }));
   // 8 · torneo
-  L.push(P('sc2', 'arena', scorpion, 1430, 1700, 1.6, 1, { caras: [{ desde: 0, cara: 'enojo' }], poses: [{ desde: 0, pose: 'guardia' }, { desde: 32.8, pose: 'tiende' }, { desde: 33.6, pose: 'guardia' }], anim: respira(0) }));
-  L.push(P('sz2', 'arena', subzero, 1970, 1700, 1.6, -1, { caras: [{ desde: 0, cara: 'enojo' }, { desde: 33.0, cara: 'susto' }], poses: [{ desde: 0, pose: 'guardia' }], anim: cae(33.05) }));
+  L.push(P('sc2', 'arena', scorpion, 1430, 1700, 1.6, 1, { caras: [{ desde: 0, cara: 'enojo' }], poses: [{ desde: 0, pose: 'guardia' }, { desde: 29.3, pose: 'grita' }, { desde: 30.3, pose: 'guardia' }, { desde: 32.8, pose: 'tiende' }, { desde: 33.6, pose: 'guardia' }], anim: embiste(32.8, 0) }));
+  L.push(P('sz2', 'arena', subzero, 1970, 1700, 1.6, -1, { caras: [{ desde: 0, cara: 'enojo' }, { desde: 32.7, cara: 'susto' }], poses: [{ desde: 0, pose: 'guardia' }, { desde: 31.1, pose: 'cruza' }, { desde: 32.6, pose: 'retrocede' }], anim: cae(33.05) }));
   // 9 · Pixel en la arena
   L.push(P('pixA', 'arenaB', pixel, 1700, 1760, 1.9, 1, { caras: [{ desde: 0, cara: 'pensando' }], poses: [{ desde: 0, pose: 'pensar' }], habla: [PIXEL[1]],
     anim: (t) => ({ glitch: entradaGlitch(33.8)(t), dy: Math.sin(t * 2.4) * 14 }) }));

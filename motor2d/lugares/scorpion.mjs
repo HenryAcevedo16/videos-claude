@@ -13,9 +13,10 @@ import { texturizar, manchas, trazos, vetas, hierba, piedras, niebla, rayos, res
 const ANCHO = 3400, ALTO = 1920;
 const ORO = '#e0b440';
 
-const lugar = (nombre, fondo, medio, frente, marcas, brillos = []) => ({
+// Paralaje: cielo 10 %, fondo 40 %, suelo y personajes 100 %, primer plano 150 % del movimiento de la cámara.
+const lugar = (nombre, fondo, medio, frente, marcas, brillos = [], cieloLejano = null) => ({
   nombre, ancho: ANCHO, alto: ALTO, suelo: 1600,
-  capas: [{ nombre: 'fondo', p: 0.7, dibujar: fondo }, { nombre: 'medio', p: 1, dibujar: medio }, { nombre: 'personajes', p: 1 }, { nombre: 'frente', p: 1.3, dibujar: frente }],
+  capas: [...(cieloLejano ? [{ nombre: 'cielo', p: 0.1, dibujar: cieloLejano }] : []), { nombre: 'fondo', p: 0.4, dibujar: fondo }, { nombre: 'medio', p: 1, dibujar: medio }, { nombre: 'personajes', p: 1 }, { nombre: 'frente', p: 1.5, dibujar: frente }],
   marcas: { todo: { x: 1700, y: 1000, capa: 'medio' }, ...marcas }, brillos,
 });
 const grad = (id, stops, x2 = 0, y2 = 1) => `<defs><linearGradient id="${id}" x1="0" y1="0" x2="${x2}" y2="${y2}">${stops.map(([o, c]) => `<stop offset="${o}" stop-color="${c}"/>`).join('')}</linearGradient></defs>`;
@@ -44,7 +45,7 @@ const hoguera = (x0, x1, y, t, hmin, hmax, sem, c1, c2) => {
 const cristalHielo = (x, y, h, r = 0, w = 0.3) => `<g transform="translate(${x} ${y}) rotate(${r})" stroke="${T}" stroke-width="7" stroke-linejoin="round">
   <path d="M${-h * w} 0 L${-h * w * 0.4} ${-h * 0.62} L0 ${-h} L${h * w * 0.5} ${-h * 0.55} L${h * w} 0 Z" fill="#bff0ff"/>
   <path d="M0 ${-h} L${h * w * 0.5} ${-h * 0.55} L${h * w} 0 L${h * 0.04} 0 Z" fill="#7fc8ea"/><path d="M${-h * w * 0.4} ${-h * 0.62} L0 ${-h} L${-h * w * 0.1} ${-h * 0.2}" fill="#fff" opacity=".6" stroke="none"/></g>`;
-const antorcha = (x, y, t, h = 260) => `<g stroke="${T}" stroke-width="8" stroke-linejoin="round"><rect x="${x - 10}" y="${y - h}" width="20" height="${h}" fill="#4a3022"/><rect x="${x - 24}" y="${y - h - 10}" width="48" height="24" rx="6" fill="#2a2024"/></g>${llama(x, y - h - 6, 120, t, x * 0.02)}`;
+export const antorcha = (x, y, t, h = 260) => `<g stroke="${T}" stroke-width="8" stroke-linejoin="round"><rect x="${x - 10}" y="${y - h}" width="20" height="${h}" fill="#4a3022"/><rect x="${x - 24}" y="${y - h - 10}" width="48" height="24" rx="6" fill="#2a2024"/></g>${llama(x, y - h - 6, 120, t, x * 0.02)}`;
 const cuervo = (x, y, t, k) => `<g transform="translate(${x} ${y})" stroke="${T}" stroke-width="4" stroke-linejoin="round"><path d="M-30 0 Q-10 -26 24 -8 L44 -14 L30 6 Q0 24 -30 0 Z" fill="#14101a"/><path d="M-6 -12 Q${(-4 + Math.sin(t * 2 + k) * 4).toFixed(0)} -40 14 -22 Z" fill="#14101a"/></g>`;
 
 // ======================= DUELO (escenas 1, 12 y 13) =======================
@@ -274,8 +275,24 @@ export function portal(op = {}) {
 }
 
 // ======================= ARENA DE TORNEO (escena 8 y 9) =======================
-function arenaFondo(luz, t) {
-  let s = cielo('cAre', [[0, '#080714'], [0.6, '#241830'], [1, '#4a2a38']], 1450) + estrellas(50, 121, t, 500, '#e8e0f0');
+export function arenaCielo(luz, t) {
+  let s = cielo('cAre', [[0, '#080714'], [0.6, '#241830'], [1, '#4a2a38']], 1900) + estrellas(50, 121, t, 700, '#e8e0f0');
+  s += `<circle cx="2350" cy="380" r="150" fill="#e8d8c8" stroke="${T}" stroke-width="8"/><circle cx="2300" cy="350" r="34" fill="#cbb8a8"/><circle cx="2410" cy="440" r="22" fill="#cbb8a8"/>`;
+  // nubes que cruzan despacio
+  for (let i = 0; i < 4; i++) { const x = ((i * 1100 + t * 25) % (ANCHO + 1200)) - 600; s += `<ellipse cx="${x.toFixed(0)}" cy="${300 + i * 90}" rx="${360 + i * 40}" ry="60" fill="#3a2a44" opacity=".55"/>`; }
+  return s;
+}
+// chispas de las antorchas que suben y se apagan
+export function chispas(n, sem, t, x0, w, yBase, alto, r) {
+  const az = azarFijo(sem); let s = '';
+  for (let i = 0; i < n; i++) {
+    const x = x0 + az() * w, vel = 0.12 + az() * 0.18, u = (t * vel + az()) % 1, onda = Math.sin(t * 2 + i) * 30;
+    s += `<circle cx="${(x + onda).toFixed(0)}" cy="${(yBase - u * alto).toFixed(0)}" r="${(r * (1 - u * 0.6)).toFixed(1)}" fill="${i % 3 ? '#ffb040' : '#ffe080'}" opacity="${(0.9 * Math.sin(u * Math.PI)).toFixed(2)}"/>`;
+  }
+  return s;
+}
+export function arenaFondo(luz, t) {
+  let s = '';
   const az = azarFijo(122); // gradas con público en sombra
   for (let f = 0; f < 3; f++) {
     s += `<rect x="-300" y="${820 + f * 150}" width="${ANCHO + 600}" height="150" fill="${['#1c1626', '#241c30', '#2c2238'][f]}" stroke="${T}" stroke-width="7"/>`;
@@ -292,9 +309,15 @@ function arenaMedio(luz, t) {
   s += antorcha(560, 1460, t, 300) + antorcha(2840, 1460, t, 300) + antorcha(1100, 1380, t, 220) + antorcha(2300, 1380, t, 220);
   return s + resplandor(560, 1100, 600, { color: '#ff9a3a', op: 0.4, t }) + resplandor(2840, 1100, 600, { color: '#ff9a3a', op: 0.4, t }) + resplandor(1700, 1650, 900, { color: '#ffb070', op: 0.14, t });
 }
-export const arena = texturizar(lugar('arena', arenaFondo, arenaMedio, (luz, t) => `<g stroke="${T}" stroke-width="10"><path d="M-100 1960 L-60 1740 L200 1700 L320 1960 Z" fill="#2a2230"/><path d="M3150 1960 L3250 1730 L3480 1720 L3520 1960 Z" fill="#2a2230"/></g>` + niebla(1930, 200, { op: 0.35, t, vel: 10 }),
+// primer plano: piedras y un brasero muy cerca de la cámara (salen desenfocados) + chispas y humo
+const arenaFrente = (luz, t) => `<g stroke="${T}" stroke-width="10"><path d="M-100 1960 L-60 1740 L200 1700 L320 1960 Z" fill="#2a2230"/><path d="M3150 1960 L3250 1730 L3480 1720 L3520 1960 Z" fill="#2a2230"/>
+  <path d="M700 2000 L760 1790 L980 1760 L1080 2000 Z" fill="#241c28"/><path d="M2380 2000 L2440 1800 L2600 1780 L2700 2000 Z" fill="#241c28"/>
+  <path d="M1500 2000 L1540 1880 L1680 1870 L1720 2000 Z" fill="#2e2432"/></g>`
+  + humo(560, 1300, t, { op: 0.25 }) + humo(2840, 1300, t, { op: 0.25 })
+  + chispas(26, 127, t, 200, 3000, 1900, 1300, 9) + niebla(1930, 200, { op: 0.35, t, vel: 10 });
+export const arena = texturizar(lugar('arena', arenaFondo, arenaMedio, arenaFrente,
   { centro: { x: 1700, y: 1650, capa: 'medio' }, banderas: { x: 1700, y: 540, capa: 'fondo' }, publico: { x: 1700, y: 950, capa: 'fondo' } },
-  [{ x: 560, y: 1100, r: 600, capa: 'medio' }, { x: 2840, y: 1100, r: 600, capa: 'medio' }]), {
+  [{ x: 560, y: 1100, r: 600, capa: 'medio' }, { x: 2840, y: 1100, r: 600, capa: 'medio' }], arenaCielo), {
   fondo: () => manchas({ x: -300, y: -300, w: ANCHO + 600, h: 1300 }, { n: 28, op: 0.3, tam: 300, semilla: 123, claras: 0.2 }),
   medio: (luz, t) => manchas({ x: -300, y: 1260, w: ANCHO + 600, h: 800 }, { n: 36, op: 0.3, tam: 220, semilla: 124 }) + piedras({ x: 500, y: 1560, w: 2400, h: 340 }, { n: 22, semilla: 125, color: '#8a8088' }) + trazos({ x: 500, y: 1580, w: 2400, h: 300 }, { n: 120, op: 0.22, largo: 70, ang: -4, ancho: 6, semilla: 126, color: '#2a2024' }) + polvo({ x: 1000, y: 1100, w: 1400, h: 500 }, t, { n: 24 }),
 });

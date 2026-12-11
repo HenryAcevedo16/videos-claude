@@ -1,0 +1,1010 @@
+{
+ "duracion": 64.862,
+ "palabras": [
+  {
+   "palabra": "Usaron",
+   "ini": 0.0,
+   "fin": 0.28
+  },
+  {
+   "palabra": "las",
+   "ini": 0.28,
+   "fin": 0.48
+  },
+  {
+   "palabra": "nubes",
+   "ini": 0.48,
+   "fin": 0.82
+  },
+  {
+   "palabra": "de",
+   "ini": 0.82,
+   "fin": 0.96
+  },
+  {
+   "palabra": "una",
+   "ini": 0.96,
+   "fin": 1.14
+  },
+  {
+   "palabra": "foto…",
+   "ini": 1.14,
+   "fin": 1.48
+  },
+  {
+   "palabra": "para",
+   "ini": 1.48,
+   "fin": 1.82
+  },
+  {
+   "palabra": "encontrar",
+   "ini": 1.82,
+   "fin": 2.16
+  },
+  {
+   "palabra": "un",
+   "ini": 2.16,
+   "fin": 2.4
+  },
+  {
+   "palabra": "mundo",
+   "ini": 2.4,
+   "fin": 2.62
+  },
+  {
+   "palabra": "perdido.",
+   "ini": 2.62,
+   "fin": 3.18
+  },
+  {
+   "palabra": "Has",
+   "ini": 3.34,
+   "fin": 3.44
+  },
+  {
+   "palabra": "visto",
+   "ini": 3.44,
+   "fin": 3.66
+  },
+  {
+   "palabra": "esta",
+   "ini": 3.66,
+   "fin": 3.9
+  },
+  {
+   "palabra": "imagen",
+   "ini": 3.9,
+   "fin": 4.2
+  },
+  {
+   "palabra": "mil",
+   "ini": 4.2,
+   "fin": 4.44
+  },
+  {
+   "palabra": "veces:",
+   "ini": 4.44,
+   "fin": 4.78
+  },
+  {
+   "palabra": "es",
+   "ini": 5.06,
+   "fin": 5.66
+  },
+  {
+   "palabra": "pack.png,",
+   "ini": 5.66,
+   "fin": 6.26
+  },
+  {
+   "palabra": "el",
+   "ini": 6.62,
+   "fin": 6.74
+  },
+  {
+   "palabra": "icono",
+   "ini": 6.74,
+   "fin": 7.04
+  },
+  {
+   "palabra": "que",
+   "ini": 7.04,
+   "fin": 7.14
+  },
+  {
+   "palabra": "sale",
+   "ini": 7.14,
+   "fin": 7.32
+  },
+  {
+   "palabra": "por",
+   "ini": 7.32,
+   "fin": 7.5
+  },
+  {
+   "palabra": "defecto",
+   "ini": 7.5,
+   "fin": 7.94
+  },
+  {
+   "palabra": "en",
+   "ini": 7.94,
+   "fin": 8.0
+  },
+  {
+   "palabra": "los",
+   "ini": 8.0,
+   "fin": 8.12
+  },
+  {
+   "palabra": "paquetes",
+   "ini": 8.12,
+   "fin": 8.58
+  },
+  {
+   "palabra": "de",
+   "ini": 8.58,
+   "fin": 8.68
+  },
+  {
+   "palabra": "texturas",
+   "ini": 8.68,
+   "fin": 9.08
+  },
+  {
+   "palabra": "y",
+   "ini": 9.08,
+   "fin": 9.22
+  },
+  {
+   "palabra": "servidores",
+   "ini": 9.22,
+   "fin": 9.62
+  },
+  {
+   "palabra": "del",
+   "ini": 9.62,
+   "fin": 9.88
+  },
+  {
+   "palabra": "videojuego",
+   "ini": 9.88,
+   "fin": 10.38
+  },
+  {
+   "palabra": "Minecraft.",
+   "ini": 10.38,
+   "fin": 10.74
+  },
+  {
+   "palabra": "Es",
+   "ini": 11.1,
+   "fin": 11.24
+  },
+  {
+   "palabra": "una",
+   "ini": 11.24,
+   "fin": 11.38
+  },
+  {
+   "palabra": "captura",
+   "ini": 11.38,
+   "fin": 11.74
+  },
+  {
+   "palabra": "de",
+   "ini": 11.74,
+   "fin": 11.92
+  },
+  {
+   "palabra": "un",
+   "ini": 11.92,
+   "fin": 12.04
+  },
+  {
+   "palabra": "mundo",
+   "ini": 12.04,
+   "fin": 12.22
+  },
+  {
+   "palabra": "real",
+   "ini": 12.22,
+   "fin": 12.48
+  },
+  {
+   "palabra": "del",
+   "ini": 12.48,
+   "fin": 12.66
+  },
+  {
+   "palabra": "juego,",
+   "ini": 12.66,
+   "fin": 12.98
+  },
+  {
+   "palabra": "de",
+   "ini": 12.98,
+   "fin": 13.2
+  },
+  {
+   "palabra": "2010.",
+   "ini": 13.2,
+   "fin": 13.78
+  },
+  {
+   "palabra": "Pero",
+   "ini": 14.3,
+   "fin": 14.52
+  },
+  {
+   "palabra": "nadie",
+   "ini": 14.52,
+   "fin": 14.72
+  },
+  {
+   "palabra": "sabía",
+   "ini": 14.72,
+   "fin": 15.04
+  },
+  {
+   "palabra": "de",
+   "ini": 15.04,
+   "fin": 15.24
+  },
+  {
+   "palabra": "cuál.",
+   "ini": 15.24,
+   "fin": 15.38
+  },
+  {
+   "palabra": "En",
+   "ini": 15.66,
+   "fin": 15.74
+  },
+  {
+   "palabra": "Minecraft,",
+   "ini": 15.74,
+   "fin": 16.1
+  },
+  {
+   "palabra": "cada",
+   "ini": 16.28,
+   "fin": 16.38
+  },
+  {
+   "palabra": "mundo",
+   "ini": 16.38,
+   "fin": 16.64
+  },
+  {
+   "palabra": "nace",
+   "ini": 16.64,
+   "fin": 16.96
+  },
+  {
+   "palabra": "de",
+   "ini": 16.96,
+   "fin": 17.1
+  },
+  {
+   "palabra": "una",
+   "ini": 17.1,
+   "fin": 17.24
+  },
+  {
+   "palabra": "semilla:",
+   "ini": 17.24,
+   "fin": 17.68
+  },
+  {
+   "palabra": "un",
+   "ini": 17.86,
+   "fin": 17.96
+  },
+  {
+   "palabra": "número.",
+   "ini": 17.96,
+   "fin": 18.26
+  },
+  {
+   "palabra": "Y",
+   "ini": 18.52,
+   "fin": 18.56
+  },
+  {
+   "palabra": "hay",
+   "ini": 18.56,
+   "fin": 18.68
+  },
+  {
+   "palabra": "más",
+   "ini": 18.68,
+   "fin": 18.84
+  },
+  {
+   "palabra": "de",
+   "ini": 18.84,
+   "fin": 18.98
+  },
+  {
+   "palabra": "18",
+   "ini": 18.98,
+   "fin": 19.4
+  },
+  {
+   "palabra": "trillones",
+   "ini": 19.4,
+   "fin": 19.84
+  },
+  {
+   "palabra": "posibles.",
+   "ini": 19.84,
+   "fin": 20.4
+  },
+  {
+   "palabra": "¿La",
+   "ini": 20.62,
+   "fin": 20.78
+  },
+  {
+   "palabra": "solución?",
+   "ini": 20.78,
+   "fin": 21.24
+  },
+  {
+   "palabra": "Probar",
+   "ini": 21.42,
+   "fin": 21.64
+  },
+  {
+   "palabra": "billones,",
+   "ini": 21.64,
+   "fin": 22.08
+  },
+  {
+   "palabra": "uno",
+   "ini": 22.28,
+   "fin": 22.48
+  },
+  {
+   "palabra": "por",
+   "ini": 22.48,
+   "fin": 22.7
+  },
+  {
+   "palabra": "uno.",
+   "ini": 22.7,
+   "fin": 22.92
+  },
+  {
+   "palabra": "En",
+   "ini": 23.3,
+   "fin": 23.48
+  },
+  {
+   "palabra": "2020,",
+   "ini": 23.48,
+   "fin": 24.02
+  },
+  {
+   "palabra": "el",
+   "ini": 24.5,
+   "fin": 24.56
+  },
+  {
+   "palabra": "youtuber",
+   "ini": 24.56,
+   "fin": 24.84
+  },
+  {
+   "palabra": "SalC1",
+   "ini": 24.84,
+   "fin": 25.64
+  },
+  {
+   "palabra": "lanzó",
+   "ini": 25.64,
+   "fin": 26.04
+  },
+  {
+   "palabra": "el",
+   "ini": 26.04,
+   "fin": 26.14
+  },
+  {
+   "palabra": "reto,",
+   "ini": 26.14,
+   "fin": 26.44
+  },
+  {
+   "palabra": "y",
+   "ini": 26.62,
+   "fin": 26.68
+  },
+  {
+   "palabra": "voluntarios",
+   "ini": 26.68,
+   "fin": 27.14
+  },
+  {
+   "palabra": "de",
+   "ini": 27.14,
+   "fin": 27.3
+  },
+  {
+   "palabra": "todo",
+   "ini": 27.3,
+   "fin": 27.52
+  },
+  {
+   "palabra": "el",
+   "ini": 27.52,
+   "fin": 27.62
+  },
+  {
+   "palabra": "mundo",
+   "ini": 27.62,
+   "fin": 27.8
+  },
+  {
+   "palabra": "prestaron",
+   "ini": 27.8,
+   "fin": 28.28
+  },
+  {
+   "palabra": "sus",
+   "ini": 28.28,
+   "fin": 28.46
+  },
+  {
+   "palabra": "ordenadores",
+   "ini": 28.46,
+   "fin": 29.0
+  },
+  {
+   "palabra": "al",
+   "ini": 29.0,
+   "fin": 29.2
+  },
+  {
+   "palabra": "proyecto",
+   "ini": 29.2,
+   "fin": 29.5
+  },
+  {
+   "palabra": "Minecraft",
+   "ini": 29.5,
+   "fin": 29.98
+  },
+  {
+   "palabra": "at",
+   "ini": 29.98,
+   "fin": 30.44
+  },
+  {
+   "palabra": "Home.",
+   "ini": 30.44,
+   "fin": 30.9
+  },
+  {
+   "palabra": "Primero",
+   "ini": 30.9,
+   "fin": 31.38
+  },
+  {
+   "palabra": "reconstruyeron",
+   "ini": 31.38,
+   "fin": 31.86
+  },
+  {
+   "palabra": "el",
+   "ini": 31.86,
+   "fin": 31.98
+  },
+  {
+   "palabra": "paisaje",
+   "ini": 31.98,
+   "fin": 32.36
+  },
+  {
+   "palabra": "bloque",
+   "ini": 32.36,
+   "fin": 32.62
+  },
+  {
+   "palabra": "a",
+   "ini": 32.62,
+   "fin": 32.8
+  },
+  {
+   "palabra": "bloque,",
+   "ini": 32.8,
+   "fin": 33.06
+  },
+  {
+   "palabra": "solo",
+   "ini": 33.26,
+   "fin": 33.5
+  },
+  {
+   "palabra": "a",
+   "ini": 33.5,
+   "fin": 33.66
+  },
+  {
+   "palabra": "partir",
+   "ini": 33.66,
+   "fin": 33.88
+  },
+  {
+   "palabra": "de",
+   "ini": 33.88,
+   "fin": 34.06
+  },
+  {
+   "palabra": "los",
+   "ini": 34.06,
+   "fin": 34.18
+  },
+  {
+   "palabra": "píxeles.",
+   "ini": 34.18,
+   "fin": 34.64
+  },
+  {
+   "palabra": "Y",
+   "ini": 34.88,
+   "fin": 35.0
+  },
+  {
+   "palabra": "entonces,",
+   "ini": 35.0,
+   "fin": 35.38
+  },
+  {
+   "palabra": "las",
+   "ini": 35.38,
+   "fin": 35.84
+  },
+  {
+   "palabra": "nubes.",
+   "ini": 35.84,
+   "fin": 36.28
+  },
+  {
+   "palabra": "Con",
+   "ini": 36.64,
+   "fin": 36.8
+  },
+  {
+   "palabra": "su",
+   "ini": 36.8,
+   "fin": 36.94
+  },
+  {
+   "palabra": "posición",
+   "ini": 36.94,
+   "fin": 37.32
+  },
+  {
+   "palabra": "calcularon",
+   "ini": 37.32,
+   "fin": 37.92
+  },
+  {
+   "palabra": "el",
+   "ini": 37.92,
+   "fin": 38.06
+  },
+  {
+   "palabra": "punto",
+   "ini": 38.06,
+   "fin": 38.24
+  },
+  {
+   "palabra": "exacto",
+   "ini": 38.24,
+   "fin": 38.76
+  },
+  {
+   "palabra": "desde",
+   "ini": 38.76,
+   "fin": 38.88
+  },
+  {
+   "palabra": "donde",
+   "ini": 38.88,
+   "fin": 39.16
+  },
+  {
+   "palabra": "se",
+   "ini": 39.16,
+   "fin": 39.36
+  },
+  {
+   "palabra": "tomó",
+   "ini": 39.36,
+   "fin": 39.62
+  },
+  {
+   "palabra": "la",
+   "ini": 39.62,
+   "fin": 39.72
+  },
+  {
+   "palabra": "foto.",
+   "ini": 39.72,
+   "fin": 39.98
+  },
+  {
+   "palabra": "Y",
+   "ini": 40.24,
+   "fin": 40.32
+  },
+  {
+   "palabra": "con",
+   "ini": 40.32,
+   "fin": 40.46
+  },
+  {
+   "palabra": "el",
+   "ini": 40.46,
+   "fin": 40.58
+  },
+  {
+   "palabra": "agua,",
+   "ini": 40.58,
+   "fin": 40.84
+  },
+  {
+   "palabra": "hacia",
+   "ini": 40.84,
+   "fin": 41.2
+  },
+  {
+   "palabra": "dónde",
+   "ini": 41.2,
+   "fin": 41.4
+  },
+  {
+   "palabra": "miraba",
+   "ini": 41.4,
+   "fin": 41.8
+  },
+  {
+   "palabra": "la",
+   "ini": 41.8,
+   "fin": 41.94
+  },
+  {
+   "palabra": "cámara.",
+   "ini": 41.94,
+   "fin": 42.24
+  },
+  {
+   "palabra": "Cada",
+   "ini": 42.5,
+   "fin": 42.64
+  },
+  {
+   "palabra": "semilla",
+   "ini": 42.64,
+   "fin": 43.0
+  },
+  {
+   "palabra": "candidata",
+   "ini": 43.0,
+   "fin": 43.54
+  },
+  {
+   "palabra": "se",
+   "ini": 43.54,
+   "fin": 43.74
+  },
+  {
+   "palabra": "comparaba",
+   "ini": 43.74,
+   "fin": 44.18
+  },
+  {
+   "palabra": "con",
+   "ini": 44.18,
+   "fin": 44.38
+  },
+  {
+   "palabra": "esa",
+   "ini": 44.38,
+   "fin": 44.56
+  },
+  {
+   "palabra": "reconstrucción:",
+   "ini": 44.56,
+   "fin": 45.26
+  },
+  {
+   "palabra": "la",
+   "ini": 45.52,
+   "fin": 45.62
+  },
+  {
+   "palabra": "altura",
+   "ini": 45.62,
+   "fin": 45.86
+  },
+  {
+   "palabra": "del",
+   "ini": 45.86,
+   "fin": 46.1
+  },
+  {
+   "palabra": "terreno",
+   "ini": 46.1,
+   "fin": 46.48
+  },
+  {
+   "palabra": "tenía",
+   "ini": 46.48,
+   "fin": 46.8
+  },
+  {
+   "palabra": "que",
+   "ini": 46.8,
+   "fin": 46.96
+  },
+  {
+   "palabra": "coincidir",
+   "ini": 46.96,
+   "fin": 47.4
+  },
+  {
+   "palabra": "exacta.",
+   "ini": 47.4,
+   "fin": 48.02
+  },
+  {
+   "palabra": "8",
+   "ini": 48.16,
+   "fin": 48.38
+  },
+  {
+   "palabra": "meses",
+   "ini": 48.38,
+   "fin": 48.66
+  },
+  {
+   "palabra": "de",
+   "ini": 48.66,
+   "fin": 48.88
+  },
+  {
+   "palabra": "intentos.",
+   "ini": 48.88,
+   "fin": 49.48
+  },
+  {
+   "palabra": "Y",
+   "ini": 49.48,
+   "fin": 49.66
+  },
+  {
+   "palabra": "ninguna",
+   "ini": 49.66,
+   "fin": 49.92
+  },
+  {
+   "palabra": "señal.",
+   "ini": 49.92,
+   "fin": 50.5
+  },
+  {
+   "palabra": "Hasta",
+   "ini": 50.78,
+   "fin": 50.96
+  },
+  {
+   "palabra": "que,",
+   "ini": 50.96,
+   "fin": 51.14
+  },
+  {
+   "palabra": "en",
+   "ini": 51.14,
+   "fin": 51.26
+  },
+  {
+   "palabra": "el",
+   "ini": 51.26,
+   "fin": 51.36
+  },
+  {
+   "palabra": "último",
+   "ini": 51.36,
+   "fin": 51.58
+  },
+  {
+   "palabra": "5",
+   "ini": 51.58,
+   "fin": 51.9
+  },
+  {
+   "palabra": "%",
+   "ini": 51.9,
+   "fin": 52.24
+  },
+  {
+   "palabra": "de",
+   "ini": 52.24,
+   "fin": 52.5
+  },
+  {
+   "palabra": "las",
+   "ini": 52.5,
+   "fin": 52.64
+  },
+  {
+   "palabra": "semillas…",
+   "ini": 52.64,
+   "fin": 53.04
+  },
+  {
+   "palabra": "El",
+   "ini": 53.36,
+   "fin": 53.46
+  },
+  {
+   "palabra": "5",
+   "ini": 53.46,
+   "fin": 53.7
+  },
+  {
+   "palabra": "de",
+   "ini": 53.7,
+   "fin": 53.86
+  },
+  {
+   "palabra": "septiembre,",
+   "ini": 53.86,
+   "fin": 54.34
+  },
+  {
+   "palabra": "apareció",
+   "ini": 54.48,
+   "fin": 54.96
+  },
+  {
+   "palabra": "el",
+   "ini": 54.96,
+   "fin": 55.08
+  },
+  {
+   "palabra": "número:",
+   "ini": 55.08,
+   "fin": 55.38
+  },
+  {
+   "palabra": "19",
+   "ini": 55.38,
+   "fin": 56.0
+  },
+  {
+   "palabra": "cifras.",
+   "ini": 56.0,
+   "fin": 56.68
+  },
+  {
+   "palabra": "Y",
+   "ini": 56.84,
+   "fin": 56.96
+  },
+  {
+   "palabra": "el",
+   "ini": 56.96,
+   "fin": 57.1
+  },
+  {
+   "palabra": "paisaje",
+   "ini": 57.1,
+   "fin": 57.5
+  },
+  {
+   "palabra": "de",
+   "ini": 57.5,
+   "fin": 57.66
+  },
+  {
+   "palabra": "pack.png",
+   "ini": 57.66,
+   "fin": 58.58
+  },
+  {
+   "palabra": "volvió",
+   "ini": 58.58,
+   "fin": 59.26
+  },
+  {
+   "palabra": "a",
+   "ini": 59.26,
+   "fin": 59.34
+  },
+  {
+   "palabra": "existir.",
+   "ini": 59.34,
+   "fin": 59.84
+  },
+  {
+   "palabra": "Síguenos",
+   "ini": 59.84,
+   "fin": 60.38
+  },
+  {
+   "palabra": "para",
+   "ini": 60.38,
+   "fin": 60.6
+  },
+  {
+   "palabra": "más",
+   "ini": 60.6,
+   "fin": 60.78
+  },
+  {
+   "palabra": "historias",
+   "ini": 60.78,
+   "fin": 61.3
+  },
+  {
+   "palabra": "de",
+   "ini": 61.3,
+   "fin": 61.38
+  },
+  {
+   "palabra": "videojuegos.",
+   "ini": 61.38,
+   "fin": 62.08
+  },
+  {
+   "palabra": "Porque",
+   "ini": 62.22,
+   "fin": 62.4
+  },
+  {
+   "palabra": "todo",
+   "ini": 62.4,
+   "fin": 62.66
+  },
+  {
+   "palabra": "empezó…",
+   "ini": 62.66,
+   "fin": 63.2
+  },
+  {
+   "palabra": "con",
+   "ini": 63.2,
+   "fin": 63.46
+  },
+  {
+   "palabra": "las",
+   "ini": 63.46,
+   "fin": 63.62
+  },
+  {
+   "palabra": "nubes",
+   "ini": 63.62,
+   "fin": 63.96
+  },
+  {
+   "palabra": "de",
+   "ini": 63.96,
+   "fin": 64.08
+  },
+  {
+   "palabra": "una",
+   "ini": 64.08,
+   "fin": 64.22
+  },
+  {
+   "palabra": "foto.",
+   "ini": 64.22,
+   "fin": 64.52
+  }
+ ]
+}

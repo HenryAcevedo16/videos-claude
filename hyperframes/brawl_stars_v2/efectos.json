@@ -1,0 +1,23 @@
+[
+  { "tipo": "vuelo", "t": 3.18, "dura": 1.6 },
+  { "tipo": "golpe", "t": 5.84 },
+  { "tipo": "tenso", "t": 5.9, "dura": 4.0 },
+  { "tipo": "corte", "t": 9.8 },
+  { "tipo": "vuelo", "t": 13.0, "dura": 0.6 },
+  { "tipo": "campana", "t": 16.6, "dura": 2.5 },
+  { "tipo": "pasos", "t": 18.3, "dura": 1.2 },
+  { "tipo": "golpe", "t": 23.4 },
+  { "tipo": "corte", "t": 27.1 },
+  { "tipo": "golpe", "t": 33.56 },
+  { "tipo": "corte", "t": 34.05 },
+  { "tipo": "toldo", "t": 37.8 },
+  { "tipo": "portazo", "t": 39.2 },
+  { "tipo": "corte", "t": 41.23 },
+  { "tipo": "tenso", "t": 41.4, "dura": 13.0 },
+  { "tipo": "golpe", "t": 49.7 },
+  { "tipo": "corte", "t": 50.3 },
+  { "tipo": "golpe", "t": 51.8 },
+  { "tipo": "bit8", "t": 52.5 },
+  { "tipo": "corte", "t": 54.45 },
+  { "tipo": "golpe", "t": 59.74 }
+]

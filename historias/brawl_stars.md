@@ -1,6 +1,6 @@
 # Brawl Stars: los niños perdidos de Starr Park (short, Día 11 del plan)
 
-**Estado: guion A aprobado. Final cambiado por el «Final 2» que eligió el dueño. Voz nueva (59,8 s, acelerada un 1,5 %, Fish «Rico anime puech» gratis, `assets/brawl_stars/voz.wav`). Personajes aprobados. Gancho aprobado. Video completo armado en `hyperframes/brawl_stars/` y revisado en fotos; Renderizado con Opus: `salidas/brawl_stars_v1.mp4` (59,8 s, 60 fps, −18,7 dB) y copia `_movil.mp4`. **v1 aprobado por el dueño.****
+**Estado: v1 aprobado (estilo Carla). El dueño pidió rehacerlo al estilo Ricks Clips (regla 18). Guion v2 pendiente de aprobación; el anterior queda en `assets/brawl_stars/guion_v_carla.txt`.**
 
 Referencia del plan: 1,5 M de vistas, 5,9x el promedio.
 
@@ -30,6 +30,9 @@ Contexto: Ese es el conflicto, porque según el lore de Starr Park, los padres d
 Mensaje: Es como si Starr Park fuera un parque que se queda con los niños y los pone a pelear, y el mensaje es este, Brawl Stars parece un juego alegre de colores, pero casi todos sus niños son huérfanos o niños perdidos, y pelean porque no les queda nadie más.
 
 Llamado a la acción: ¿Qué pasaría si el parque de diversiones más alegre de Brawl Stars se tragara a los padres de los niños? Si quieres más historias así, sigue la cuenta.
+
+## Guion v2, estilo Ricks Clips (226 palabras ≈ 61–64 s)
+Texto exacto en `assets/brawl_stars/guion.txt`. Empieza con el hecho raro (la familia que vuelve sin los padres), sigue con «Verás,», termina en el giro y sin «síguenos». Usa solo datos ya comprobados abajo; lo de Nita y Leon y la muerte de los padres se dice como teoría.
 
 ## Datos
 

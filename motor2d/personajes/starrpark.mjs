@@ -137,3 +137,10 @@ export const empleada = crearPersonaje({
     <path d="M70 92 Q80 26 150 28 Q220 26 230 92 Z" fill="#ffcf3a"/>
     <path d="M60 96 Q150 70 240 96 Q150 106 60 96 Z" fill="#e0a13a"/>`),
 });
+
+// inversor: traje gris, corbata roja y peinado engominado (para la sala del video de inversores)
+export const inversor = crearPersonaje({
+  nombre: 'inversor', color: '#5a6070', mangas: '#5a6070', piernas: '#3a3f4a', zapatos: '#1a1a1a', sombras: true, fase: 1.1,
+  cuerpoExtra: () => g(5, `<path d="M130 238 L150 262 L170 238 Z" fill="#ffffff"/><path d="M144 256 L156 256 L162 330 L150 344 L138 330 Z" fill="#c9364c"/>`),
+  delante: () => g(7, `<path d="M60 120 Q60 46 150 44 Q240 46 240 120 Q228 76 150 80 Q90 80 60 120 Z" fill="#2a2a33"/>`),
+});
