@@ -1,0 +1,330 @@
+{
+ "duracion": 26.334,
+ "palabras": [
+  {
+   "palabra": "En",
+   "ini": 0.0,
+   "fin": 0.14
+  },
+  {
+   "palabra": "mil",
+   "ini": 0.14,
+   "fin": 0.32
+  },
+  {
+   "palabra": "novecientos",
+   "ini": 0.32,
+   "fin": 1.1
+  },
+  {
+   "palabra": "ochenta",
+   "ini": 1.1,
+   "fin": 1.48
+  },
+  {
+   "palabra": "y",
+   "ini": 1.48,
+   "fin": 1.62
+  },
+  {
+   "palabra": "tres,",
+   "ini": 1.62,
+   "fin": 1.9
+  },
+  {
+   "palabra": "Atari",
+   "ini": 2.28,
+   "fin": 2.58
+  },
+  {
+   "palabra": "enterró",
+   "ini": 2.58,
+   "fin": 3.2
+  },
+  {
+   "palabra": "unos",
+   "ini": 3.2,
+   "fin": 3.38
+  },
+  {
+   "palabra": "setecientos",
+   "ini": 3.38,
+   "fin": 4.22
+  },
+  {
+   "palabra": "mil",
+   "ini": 4.22,
+   "fin": 4.4
+  },
+  {
+   "palabra": "cartuchos",
+   "ini": 4.4,
+   "fin": 5.18
+  },
+  {
+   "palabra": "en",
+   "ini": 5.18,
+   "fin": 5.42
+  },
+  {
+   "palabra": "el",
+   "ini": 5.42,
+   "fin": 5.54
+  },
+  {
+   "palabra": "desierto",
+   "ini": 5.54,
+   "fin": 6.02
+  },
+  {
+   "palabra": "de",
+   "ini": 6.02,
+   "fin": 6.22
+  },
+  {
+   "palabra": "Nuevo",
+   "ini": 6.22,
+   "fin": 6.56
+  },
+  {
+   "palabra": "México.",
+   "ini": 6.56,
+   "fin": 7.0
+  },
+  {
+   "palabra": "Treinta",
+   "ini": 7.44,
+   "fin": 7.74
+  },
+  {
+   "palabra": "y",
+   "ini": 7.74,
+   "fin": 7.92
+  },
+  {
+   "palabra": "un",
+   "ini": 7.92,
+   "fin": 8.04
+  },
+  {
+   "palabra": "años",
+   "ini": 8.04,
+   "fin": 8.26
+  },
+  {
+   "palabra": "después,",
+   "ini": 8.26,
+   "fin": 8.74
+  },
+  {
+   "palabra": "fueron",
+   "ini": 9.02,
+   "fin": 9.38
+  },
+  {
+   "palabra": "a",
+   "ini": 9.38,
+   "fin": 9.56
+  },
+  {
+   "palabra": "buscarlos.",
+   "ini": 9.56,
+   "fin": 10.18
+  },
+  {
+   "palabra": "Solo",
+   "ini": 10.7,
+   "fin": 10.92
+  },
+  {
+   "palabra": "sacaron",
+   "ini": 10.92,
+   "fin": 11.46
+  },
+  {
+   "palabra": "unos",
+   "ini": 11.46,
+   "fin": 11.74
+  },
+  {
+   "palabra": "mil",
+   "ini": 11.74,
+   "fin": 12.1
+  },
+  {
+   "palabra": "trescientos.",
+   "ini": 12.1,
+   "fin": 13.02
+  },
+  {
+   "palabra": "Entre",
+   "ini": 13.24,
+   "fin": 13.48
+  },
+  {
+   "palabra": "ellos,",
+   "ini": 13.48,
+   "fin": 13.86
+  },
+  {
+   "palabra": "copias",
+   "ini": 14.24,
+   "fin": 14.58
+  },
+  {
+   "palabra": "de",
+   "ini": 14.58,
+   "fin": 14.8
+  },
+  {
+   "palabra": "E.T.,",
+   "ini": 14.8,
+   "fin": 16.48
+  },
+  {
+   "palabra": "el",
+   "ini": 16.48,
+   "fin": 16.66
+  },
+  {
+   "palabra": "juego",
+   "ini": 16.66,
+   "fin": 16.96
+  },
+  {
+   "palabra": "que",
+   "ini": 16.96,
+   "fin": 17.18
+  },
+  {
+   "palabra": "casi",
+   "ini": 17.18,
+   "fin": 17.46
+  },
+  {
+   "palabra": "hunde",
+   "ini": 17.46,
+   "fin": 17.82
+  },
+  {
+   "palabra": "a",
+   "ini": 17.82,
+   "fin": 17.96
+  },
+  {
+   "palabra": "la",
+   "ini": 17.96,
+   "fin": 18.04
+  },
+  {
+   "palabra": "mayor",
+   "ini": 18.04,
+   "fin": 18.32
+  },
+  {
+   "palabra": "empresa",
+   "ini": 18.32,
+   "fin": 18.82
+  },
+  {
+   "palabra": "de",
+   "ini": 18.82,
+   "fin": 19.02
+  },
+  {
+   "palabra": "videojuegos",
+   "ini": 19.02,
+   "fin": 19.66
+  },
+  {
+   "palabra": "del",
+   "ini": 19.66,
+   "fin": 19.86
+  },
+  {
+   "palabra": "mundo.",
+   "ini": 19.86,
+   "fin": 20.26
+  },
+  {
+   "palabra": "Te",
+   "ini": 20.6,
+   "fin": 20.72
+  },
+  {
+   "palabra": "cuento",
+   "ini": 20.72,
+   "fin": 21.06
+  },
+  {
+   "palabra": "qué",
+   "ini": 21.06,
+   "fin": 21.26
+  },
+  {
+   "palabra": "pasó",
+   "ini": 21.26,
+   "fin": 21.58
+  },
+  {
+   "palabra": "de",
+   "ini": 21.58,
+   "fin": 21.74
+  },
+  {
+   "palabra": "verdad,",
+   "ini": 21.74,
+   "fin": 22.08
+  },
+  {
+   "palabra": "y",
+   "ini": 22.54,
+   "fin": 22.62
+  },
+  {
+   "palabra": "dos",
+   "ini": 22.62,
+   "fin": 22.84
+  },
+  {
+   "palabra": "misterios",
+   "ini": 22.84,
+   "fin": 23.42
+  },
+  {
+   "palabra": "más,",
+   "ini": 23.42,
+   "fin": 23.68
+  },
+  {
+   "palabra": "con",
+   "ini": 24.02,
+   "fin": 24.2
+  },
+  {
+   "palabra": "fechas",
+   "ini": 24.2,
+   "fin": 24.66
+  },
+  {
+   "palabra": "y",
+   "ini": 24.66,
+   "fin": 24.88
+  },
+  {
+   "palabra": "fuentes",
+   "ini": 24.88,
+   "fin": 25.28
+  },
+  {
+   "palabra": "en",
+   "ini": 25.28,
+   "fin": 25.48
+  },
+  {
+   "palabra": "pantalla.",
+   "ini": 25.48,
+   "fin": 25.8
+  }
+ ]
+}

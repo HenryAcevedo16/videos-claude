@@ -219,3 +219,10 @@ Lo que vamos aprendiendo al construir.
 - Sello rojo: derecho (sin inclinar) y justo debajo del título (top 268). Un sello se quita cuando entra el siguiente. El aviso de IA va abajo a la izquierda, algo transparente.
 - El dueño eligió la edición del **v3** del Short 1 (abre con la consola Atari, periódico y mapa enteros).
 - Drive: el conector solo sube archivos de ~7 MB y Chrome 10 MB; los videos finales los sube el dueño arrastrándolos.
+
+## MigajasGaming · Video 1, video largo (Remotion, 1920x1080 30 fps) — en partes
+- Se arma por partes para revisar mejor: `parte1` (gancho + E.T. + crash + excavación, 2:58, aprobada) y `parte2` (Polybius + Nintendo + cierre, 3:26). Componente `remotion/migajas/Largo.jsx`; configuración en `preparar.py`, con fotos y sellos por número de palabra (`'@387'`).
+- Gancho v5 aprobado: en «treinta y un años después» un contador gira de 1983 a 2013 y el **2014 sale una sola vez, ya en rojo** con destello y golpe (el dueño pidió quitar el 2014 blanco). Sello `'CUENTA desde hasta seg [rótulo]'`; también sirve para «de 100 a 400 juegos».
+- Sin subtítulos quemados (van en .srt para YouTube). En pantalla solo cifras, nombres y fuentes. Un sello no se pone encima de un rótulo obligatorio («Juego real…»): si choca, se quita el sello.
+- Gráficos propios en `assets/migajas_video1/graficos/crear_graficos.py`: barras del crash con «CASI −97 %», pérdidas de Atari, y los mensajes de Google Groups con nombre y foto tapados en gris y sin la franja negra.
+- El render 1080p de cada parte pesa ~175 MB (más que el límite de 100 MB de GitHub): a GitHub va la copia de 720p.

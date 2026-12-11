@@ -31,6 +31,15 @@ FOTOS = {  # nombre corto: (archivo en el paquete, credito, rotulo)
     'sala_video': ('116fe12f', 'Video de Pexels (autor por confirmar)', 'Imagen ilustrativa'),
     'pelea_video': ('2197505a', 'Video de Pexels (autor por confirmar)', 'Imagen ilustrativa'),
     'panel_video': ('V1-13c', 'Video: RDNE Stock project (Pexels)', 'Imagen ilustrativa'),
+    'warshaw': ('V1-07-howard', 'Foto: Official GDC, CC BY 2.0, vía Wikimedia Commons (recortada)', None),
+    'atari2': ('V1-06-atari', 'Foto: "Atari 2600, vintage games" (CC0), Wikimedia Commons', None),
+    'perdidas': ('G-perdidas', 'Gráfico propio · Fuente: Wikipedia, «Video game crash of 1983»', None),
+    'crash': ('G-crash-1983', 'Gráfico propio · Fuente: Wikipedia, «Video game crash of 1983»', None),
+    'post2022': ('G-V1-18', 'Google Groups, 2022', None),
+    'post2016': ('G-V1-19', 'Google Groups, 2016', None),
+    'llamasoft': ('V1-20-polybius', 'Llamasoft Ltd.', 'Juego real, no el arcade de 1981'),
+    'caja_ps4': ('V1-21-polybius', 'Llamasoft Ltd. / Limited Run Games', 'Juego real, no el arcade de 1981'),
+    'ahoy': ('V1-22-polybius', 'Ahoy (Stuart Brown)', None),
     'desierto': ('V1-01-desierto', 'Foto: Josh Hild (Unsplash)', None),
     'excav_w': ('V1-05-excavacion-2014-wikimedia', TAYLOR, None),
     'centipede': ('V1-12-centipede', TAYLOR, None),
@@ -43,8 +52,8 @@ FOTOS = {  # nombre corto: (archivo en el paquete, credito, rotulo)
     'smithsonian': ('V1-11-cartucho', 'Smithsonian National Museum of American History (2014.0190.01)', None),
 }
 
-MARCO = {'excav_hf': 1.6, 'vertedero': 1.15}  # fotos impresas con borde blanco: se acercan un poco mas
-ENTERAS = {'recorte', 'mapa', 'cartucho', 'tres', 'gabinete', 'titulo', 'usenet1', 'usenet2', 'rolling', 'heritage', 'ces_tarjeta'}  # con texto o verticales: no se recortan
+MARCO = {'excav_hf': 1.6, 'vertedero': 1.15, 'atari2': 1.7}  # fotos impresas con borde blanco: se acercan un poco mas
+ENTERAS = {'post2022', 'post2016', 'llamasoft', 'caja_ps4', 'ahoy', 'warshaw', 'recorte', 'mapa', 'cartucho', 'tres', 'gabinete', 'titulo', 'usenet1', 'usenet2', 'rolling', 'heritage', 'ces_tarjeta'}  # con texto o verticales: no se recortan
 
 # Cada tramo: (inicio, fin) en el audio aprobado; fotos: (palabra donde entra, foto); sellos: (palabra, texto)
 SHORTS = {
@@ -74,6 +83,52 @@ SHORTS = {
             {'p': (473, 478), 'fotos': [('Unos', 'excavado')], 'sellos': [('ciento', '$120 c/u')]},
             {'p': (495, 517), 'fotos': [('Algunos', 'smithsonian')]},
             {'extra': 'cierre', 'fotos': [('La', 'tres')]},
+        ],
+    },
+    'gancho': {  # video largo, horizontal 1920x1080: solo la seccion 01 para aprobarla
+        'horizontal': True,
+        'titulo': '',
+        # gancho nuevo grabado aparte (extra/gancho2); la seccion 02 se monta sin su primer parrafo
+        'tramos': [{'extra': 'gancho2', 'fotos': [('En', 'atari'), ('desierto', 'desierto'), ('fueron', 'excav_w'),
+                                                  ('Entre', 'cartucho'), ('Te', 'tres')],
+                    'sellos': [('setecientos', '≈ 700.000'), ('Treinta', 'CUENTA 1983 2014 1.6', 4.2), ('Solo', 'SOLO ≈ 1.300')]}],
+    },
+    'parte1': {  # video largo, parte de Atari: gancho nuevo + secciones 02 (sin su 1er parrafo), 03 y 04
+        'horizontal': True,
+        'titulo': '',
+        'tramos': [
+            {'extra': 'gancho2', 'fotos': [('En', 'atari'), ('desierto', 'desierto'), ('fueron', 'excav_w'), ('Entre', 'cartucho'), ('Te', 'tres')],
+             'sellos': [('setecientos', '≈ 700.000'), ('Treinta', 'CUENTA 1983 2014 1.6', 4.2), ('Solo', 'SOLO ≈ 1.300')]},
+            {'p': (115, 517),
+             'fotos': [('@115', 'smithsonian'), ('@133', 'cartucho'), ('@169', 'atari'), ('@212', 'atari2'), ('@241', 'perdidas'), ('@260', 'crash'), ('@297', 'atari'), ('@309', 'vertedero'),
+                       ('@327', 'recorte'), ('@337', 'mapa'), ('@356', 'warshaw'), ('@368', 'excav_w'), ('@387', 'excav_hf'),
+                       ('@401', 'centipede'), ('@412', 'excavado'), ('@426', 'excav_w'), ('@445', 'rolling'), ('@479', 'cartucho'),
+                       ('@495', 'smithsonian'), ('@504', 'excavado')],
+             'sellos': [('@121', '$20–25 MILLONES'), ('@142', '≈ 5 SEMANAS'), ('@165', 'DICIEMBRE 1982'),
+                        ('@204', 'CUENTA 100 400 1.6 MÁS DE 400 JUEGOS', 4),
+                        ('@341', '14–19 CAMIONES'), ('@369', 'ABRIL 2014'), ('@397', '9 METROS'), ('@403', '≈ 1.300'),
+                        ('@420', '1 DE CADA 10 ERA E.T.'), ('@457', '881 JUEGOS'), ('@467', '$107.930'), ('@474', '$120 POR JUEGO'),
+                        ('@492', '+$1.500')]},
+        ],
+    },
+    'parte2': {  # video largo: Polybius (05), Nintendo PlayStation (06) y cierre (07)
+        'horizontal': True,
+        'titulo': '',
+        'tramos': [
+            {'p': (518, 1050),
+             'fotos': [('@518', 'sala_video'), ('@543', 'gabinete'), ('@548', 'titulo'), ('@575', 'panel_video'), ('@586', 'usenet1'),
+                       ('@611', 'sala_video'), ('@620', 'pelea_video'), ('@640', 'panel_video'), ('@658', 'sala_video'),
+                       ('@686', 'titulo'), ('@692', 'gabinete'), ('@696', 'usenet2'), ('@716', 'post2022'), ('@721', 'post2016'),
+                       ('@732', 'llamasoft'), ('@739', 'caja_ps4'), ('@745', 'ahoy'), ('@751', 'titulo'),
+                       ('@763', 'proto'), ('@787', 'proto_mando'), ('@805', 'ces_tarjeta'), ('@818', 'ces_ia'), ('@833', 'ps1'),
+                       ('@844', 'proto'), ('@854', 'diebold_captura'), ('@879', 'proto_mando'), ('@907', 'diebold_captura'),
+                       ('@920', 'proto'), ('@961', 'heritage'), ('@977', 'proto'),
+                       ('@1012', 'tres'), ('@1017', 'excav_w'), ('@1021', 'gabinete'), ('@1026', 'proto'), ('@1033', 'tres')],
+             'sellos': [('@542', 'PORTLAND, 1981'), ('@602', 'COINOP.ORG'), ('@645', 'ASTEROIDS · 28 HORAS'), ('@657', 'TEMPEST'),
+                        ('@664', 'FBI'), ('@750', 'AHOY'),
+                        ('@809', 'CES CHICAGO · 1991'), ('@828', 'PHILIPS'), ('@865', 'REDDIT · JULIO 2015'), ('@888', '$75'),
+                        ('@906', 'ADVANTA'), ('@924', 'BEN HECK'), ('@945', '$1.200.000'), ('@970', 'HERITAGE AUCTIONS'),
+                        ('@974', '$360.000'), ('@1004', '≈ 200 PROTOTIPOS')]},
         ],
     },
     'polybius80': {  # primera version de 80 s con el guion largo; reemplazada por la de 48 s
@@ -129,7 +184,8 @@ NUMEROS = [('mil novecientos ochenta y uno', '1981'), ('mil novecientos noventa 
            ('setecientos mil', '700.000'), ('mil trescientos', '1.300'), ('veintiséis', '26'), ('nueve', '9'), ('sesenta', '60')]
 
 
-RECORTES = {'usenet1': (0.02, 0.2, 0.35, 0.72), 'usenet2': (0.025, 0.0, 0.28, 0.66), 'tres': (0.0, 0.07, 1.0, 0.9)}  # periodico y mapa van enteros, como en el v3 aprobado
+RECORTES = {'recorte': (0.0, 0.0, 1.0, 1110 / 1180),  # quita la franja de credito pegada abajo
+            'usenet1': (0.02, 0.2, 0.35, 0.72), 'usenet2': (0.025, 0.0, 0.28, 0.66), 'tres': (0.0, 0.07, 1.0, 0.9)}  # periodico y mapa van enteros, como en el v3 aprobado
 CON_FRANJA = {'gabinete', 'titulo', 'proto', 'proto_mando', 'diebold_captura'}  # traen un credito pegado abajo; ya lo ponemos nosotros
 
 
@@ -199,12 +255,15 @@ def main(nombre):
         ini, fin = max(antes + 0.02, a - 0.12, 0), min(despues - 0.03, b + 0.6)
         mover = lambda s: s - ini + t
         nuevas = [{**p, 'ini': mover(p['ini']), 'fin': mover(p['fin'])} for p in dentro]
-        busca = lambda w: next(p for p in nuevas if p['palabra'] == w)['ini']
+        base = tramo['p'][0] if 'p' in tramo else 0
+        busca = lambda w: nuevas[int(w[1:]) - base]['ini'] if w.startswith('@') else next(p for p in nuevas if p['palabra'] == w)['ini']
         for w, foto in tramo['fotos']:
             escenas.append({'foto': foto, 'ini': t if not escenas else busca(w) - 0.1})
         for w, texto, *dura in tramo.get('sellos', []):
             sellos.append({'texto': texto, 'ini': busca(w), 'fin': busca(w) + (dura[0] if dura else 2.6)})
             efectos.append({'tipo': 'golpe', 't': busca(w), 'vol': 0.6})
+            if texto.startswith('CUENTA'):  # otro golpe cuando el contador llega al año final
+                efectos.append({'tipo': 'golpe', 't': busca(w) + float(texto.split()[3]), 'vol': 0.8})
         palabras += nuevas
         trozo = fuente[int(ini * SR):int(fin * SR)].copy()
         n = int(0.015 * SR)  # fundido corto para que no chasquee
@@ -233,7 +292,7 @@ def main(nombre):
     usadas = {e['foto'] for e in escenas}
     for corto in usadas:
         prefijo, credito, rotulo = FOTOS[corto]
-        src = next((V1 / 'paquete').rglob(prefijo + '*'))
+        src = next(x for d in ('paquete', 'graficos') for x in (V1 / d).rglob(prefijo + '*'))
         destino = PUB / f'{corto}{src.suffix.lower()}'
         shutil.copy(src, destino)
         if corto in CON_FRANJA:
